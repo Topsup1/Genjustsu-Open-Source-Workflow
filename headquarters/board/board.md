@@ -16,7 +16,7 @@ Maintained by the Chief of Staff. One owner per item. Move items between section
 | Item | Owner | Decision needed |
 |------|-------|-----------------|
 | Fill TBDs in priorities and product context | Founder | Waitlist target, spend cap, audience, pricing |
-| Merge HQ branch to main | Founder | Open PR or keep on branch |
+| Merge HQ to main | Founder | Review and merge PR #1 (https://github.com/Topsup1/Genjustsu-Open-Source-Workflow/pull/1) |
 | Next week's three briefs | Founder | Approve T&S, Growth, Marketing briefs in `out/weekly/2026-11-28.md` |
 
 ## Done
