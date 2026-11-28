@@ -17,7 +17,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "follow" with a `@bunny___gang` placeholder. | Sections 4.3, 5, 6 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "Follow @bunny___gang" (founder's Instagram). | Sections 4.3, 5, 6 |
 | 2 | **BUNNYGANG replaces the BUNNYVERSE title completely.** The ending is a single BUNNYGANG card. | Shot 13, Sections 4.3, 5 and 6 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
