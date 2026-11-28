@@ -9,13 +9,14 @@ Maintained by the Chief of Staff. One owner per item. Move items between section
 ## In progress
 | Item | Owner | Next step | ETA |
 |------|-------|-----------|-----|
-| Consent & disclosure policy + `examples/` consent check | Trust & Safety | Draft policy and per-clip verdicts | 2026-12-04 |
-| Complete scorecard + unit economics | Growth & Analytics | Metrics plan, cost per draft/HD estimate | 2026-12-04 |
-| First launch plan (for Council review) | Marketing | Draft with assumptions flagged | 2026-12-11 |
 
 ## Needs founder review
 | Item | Owner | Decision needed |
 |------|-------|-----------------|
+| **URGENT: all 7 media files in `examples/` BLOCKED** (no consent, apparent public figure, third-party footage) | Trust & Safety | Approve removal from repo, README and git history; get legal counsel. See `out/trust-safety/examples-review.md` |
+| Consent & disclosure policy (DRAFT) | Trust & Safety | Approve; provide takedown contact; name record owner. `out/trust-safety/consent-disclosure-policy.md` |
+| Launch plan (DRAFT) | Marketing | Confirm assumptions A1-A8; then Council review. `out/marketing/launch-plan.md` |
+| Cost data | Growth & Analytics | Send Replicate/Enhancor billing for the 2026-10-06 run; allow replicate.com, enhancor.ai |
 | Fill TBDs in priorities and product context | Founder | Waitlist target, spend cap, audience, pricing |
 | Merge HQ to main | Founder | Review and merge PR #1 (https://github.com/Topsup1/Genjustsu-Open-Source-Workflow/pull/1) |
 
@@ -25,3 +26,7 @@ Maintained by the Chief of Staff. One owner per item. Move items between section
 | HQ structure set up | Chief of Staff | `headquarters/` |
 | First weekly brief | Chief of Staff | `out/weekly/2026-11-28.md` |
 | GitHub baseline metrics | Chief of Staff | `board/scorecard.md` |
+| Consent policy, examples review, consent template | Trust & Safety | `out/trust-safety/` |
+| Metrics plan, unit economics, full scorecard | Growth & Analytics | `out/growth/` |
+| Launch plan draft | Marketing | `out/marketing/launch-plan.md` |
+| Island view of HQ | Chief of Staff | `headquarters/index.html` |
