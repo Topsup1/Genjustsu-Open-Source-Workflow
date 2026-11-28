@@ -136,6 +136,7 @@ I couldn't reach any of the platforms. Searches for these handles returned nothi
 | tiktok.com/@bunnygang | Unknown | **COULD NOT VERIFY** |
 | tiktok.com/@bunnyverse | Unknown | **COULD NOT VERIFY** |
 | instagram.com/bunnygang | Unknown | **COULD NOT VERIFY** |
+| instagram.com/bunny___gang | **Founder's existing account** (founder-reported 2026-11-28) | IN USE BY FOUNDER. The name is already public, so the trademark review in Section 3 is now urgent. |
 | instagram.com/bunnyverse | Unknown | **COULD NOT VERIFY** |
 | youtube.com/@bunnygang | Fetch blocked | **COULD NOT VERIFY** |
 | youtube.com/@bunnyverse | Unknown | **COULD NOT VERIFY** |

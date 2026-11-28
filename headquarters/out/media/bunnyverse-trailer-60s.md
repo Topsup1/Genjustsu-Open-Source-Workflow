@@ -17,7 +17,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "follow" with a `[HANDLE/LINK]` placeholder. | Sections 4.3, 5, 6 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "follow" with a `@bunny___gang` placeholder. | Sections 4.3, 5, 6 |
 | 2 | **BUNNYGANG replaces the BUNNYVERSE title completely.** The ending is a single BUNNYGANG card. | Shot 13, Sections 4.3, 5 and 6 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
@@ -370,7 +370,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **On-screen text: one BUNNYGANG card, 0:55.0–1:00.0:**
   - From 0:55.0: the **BUNNYGANG** wordmark at y about 300–650, in the founder's brush-script style from the teaser.
   - From 0:56.5: the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked line under the wordmark, at y about 680–740.
-  - From 0:58.0: **"Follow [HANDLE/LINK]"** and **"AI-generated animation"** at y about 1150–1400.
+  - From 0:58.0: **"Follow @bunny___gang"** and **"AI-generated animation"** at y about 1150–1400.
 - **Lettering:** the BUNNYGANG lettering doesn't exist yet. The founder makes it on Higgsfield the same way the teaser lettering was made, then it is composited in the edit. Don't ask the video generator to render it in-shot. Whether to keep a crown over one of the letters is the founder's call.
 - **No BUNNYVERSE title card.**
 
@@ -439,7 +439,7 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
 | 0:55.0–1:00 | **BUNNYGANG** wordmark | y around 300–650 |
 | 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 680–740 |
-| 0:58.0–1:00 | **Follow [HANDLE/LINK]** · **AI-generated animation** | y around 1150–1400 |
+| 0:58.0–1:00 | **Follow @bunny___gang** · **AI-generated animation** | y around 1150–1400 |
 
 The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset.
 
@@ -471,7 +471,7 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
 | 0:05.5–0:07.0 | Shot 7 (1.5s) | Vale's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYGANG** card: wordmark from 0:12.0, tagline from 0:12.8, "Follow [HANDLE/LINK]" and the AI label from 0:13.5 |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYGANG** card: wordmark from 0:12.0, tagline from 0:12.8, "Follow @bunny___gang" and the AI label from 0:13.5 |
 
 VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the wordmark hit at 0:12.0. The cutdown reuses the 60s renders and costs no extra credits.
 
@@ -489,14 +489,14 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 **Caption:**
 > From the Roots to the Summit. #18 is coming.
 > BUNNYGANG. Bigger dreams. Higher levels.
-> Follow [HANDLE/LINK].
+> Follow @bunny___gang.
 > AI-generated animation.
 
 **Hashtags (8):** `#Bunnygang #AIAnimation #AIVideo #AIGenerated #3DAnimation #AnimatedSeries #BasketballAnimation #Trailer`
 (Don't use league, team or player hashtags. Don't use #Bunnyverse; it's an internal name only.)
 
 **Pinned comment CTA:**
-> Rook or Vale? Pick a side. Follow [HANDLE/LINK] for Chapter 1.
+> Rook or Vale? Pick a side. Follow @bunny___gang for Chapter 1.
 
 On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-generated", Meta "AI info", YouTube "Altered or synthetic content". These are animated characters and probably exempt in places, but our rule is to label anyway.
 
@@ -552,7 +552,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 4. **BUNNYGANG wordmark lettering (to be made in the style of the teaser lettering):** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use, including use as a logo or trademark.
    - If a crown motif is kept, check that it doesn't closely resemble an existing crown mark.
-5. **The "Bunnygang" name** is public-facing and is the priority for a trademark and social-handle search before publishing and before `[HANDLE/LINK]` is filled in. "Bunnyverse" is internal-only for now, but search it too if it will ever be used publicly.
+5. **The "Bunnygang" name** is public-facing and is the priority for a trademark and social-handle search before publishing and before `@bunny___gang` is filled in. "Bunnyverse" is internal-only for now, but search it too if it will ever be used publicly.
 6. **Teaser, Rook character and teaser audio:** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use of these outputs, and of new generations made from them.
    - Re-check if the plan or Higgsfield's terms change before publishing.
@@ -644,4 +644,4 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 ## 8. Open questions for the founder
 
 1. **Names:** what are your names for the hero #18, the rival captain #1, the coach, the hero's team, the rival team, the city, the lower district and the top arena? Fill them in under "Names to fill in".
-2. **Follow handle/link:** what goes in `[HANDLE/LINK]` on the end card, the caption and the pinned comment? (Run the "Bunnygang" handle and trademark search first; 7.3, item 5.)
+2. **Follow handle/link:** what goes in `@bunny___gang` on the end card, the caption and the pinned comment? (Run the "Bunnygang" handle and trademark search first; 7.3, item 5.)
