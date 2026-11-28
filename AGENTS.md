@@ -33,3 +33,8 @@ Use the same character references, draft-first submission, collection, original-
 Select **Advanced + Face mesh** in the UI or use `workflow.py prepare VIDEO --mode depth_mesh`. This runs the original depth/SAM pipeline, preserves its depth composite, then tracks the face from the original frames and overlays the mesh onto that composite. Landmarks are saved in `face-landmarks.json`. Review BOTH mask coverage and face tracking before approval. All artifacts, including depth, mask, mesh and embedded audio, are bound to review approval. Follow the same draft → approved HD → original-audio restoration flow.
 
 For setup with all three preparation modes, also install Python 3.12 and run `bash setup-face-mesh.sh`. This creates an isolated mesh environment; the main app can retain its existing Python version. A Google Face Landmarker model is downloaded at first use. No SAM/depth inference is used by fast mode. Mesh modes are experimental and currently optimized for one centered speaker.
+
+
+## Headquarters (business operations)
+
+For business requests (marketing, media, launches, community, metrics, strategy) rather than running a video job, follow `.agents/skills/headquarters/SKILL.md` as the Chief of Staff. The org chart, routing table and approval gates are in `headquarters/README.md`; department roles are in `.claude/agents/`. Video production by any department still follows the workflow rules above.

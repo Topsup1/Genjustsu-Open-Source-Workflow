@@ -17,6 +17,7 @@
   <a href="https://enhancor.ai"><strong>Get the Seedance API</strong></a> ·
   <a href="docs/SETUP-AGENT.md">Agent setup</a> ·
   <a href="examples/README.md">Examples</a> ·
+  <a href="headquarters/README.md">Headquarters</a> ·
   <a href="LICENSE">MIT license</a>
 </p>
 

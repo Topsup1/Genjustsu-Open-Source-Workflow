@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TEIN Headquarters</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a building cross-section. Floors stack top to bottom (founder → council & chief of staff → departments); click any seat for its brief. */
+:root{
+  --bg:#fafafb; --surface:#ffffff; --sunk:#f2f2f6; --line:#e4e4ea; --ink:#16181f; --text:#2b2f3a; --muted:#6c7080;
+  --accent:#1f18c0; --accent-soft:#eef0fb; --accent-line:#d9dbf5;
+  --guard:#b4232f; --guard-soft:#fdf0f1;
+  --display:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
+  --body:'Hanken Grotesk',ui-sans-serif,system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101114; --surface:#191a20; --sunk:#14151a; --line:#2c2d36; --ink:#f4f4f7; --text:#d9dae2; --muted:#9a9cab;
+  --accent:#b9b2ff; --accent-soft:#25233a; --accent-line:#3b3860; --guard:#ff8a93; --guard-soft:#2d1c20; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101114; --surface:#191a20; --sunk:#14151a; --line:#2c2d36; --ink:#f4f4f7; --text:#d9dae2; --muted:#9a9cab;
+  --accent:#b9b2ff; --accent-soft:#25233a; --accent-line:#3b3860; --guard:#ff8a93; --guard-soft:#2d1c20; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font:16px/1.55 var(--body);margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-block:28px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);color:var(--ink);letter-spacing:-.03em;text-wrap:balance;margin:0}
+.label{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+header.top h1{font-size:clamp(30px,5vw,44px);font-weight:700;margin-top:8px}
+header.top p{margin:6px 0 0;color:var(--muted);max-width:56ch}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:10px;height:10px;border-radius:3px;border:1.5px solid var(--accent);background:var(--accent-soft)}
+.sw.g{border-color:var(--guard);background:var(--guard-soft)}
+.sw.a{border-style:dashed;background:transparent}
+
+.building{margin-top:28px;display:grid;gap:0}
+.floor{display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:stretch}
+.floor-tag{display:flex;flex-direction:column;gap:6px;padding-top:14px;border-right:1px solid var(--line);padding-right:12px}
+.floor-tag b{font:600 22px/1 var(--display);color:var(--ink)}
+.floor-body{min-width:0;padding-block:12px}
+.riser{height:28px;display:flex;justify-content:center;padding-left:104px}
+.riser i{width:2px;background:var(--accent-line)}
+
+.seat{appearance:none;font:inherit;text-align:left;color:inherit;cursor:pointer;width:100%;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:6px;align-content:start;
+  transition:border-color .15s,transform .15s}
+.seat:hover{border-color:var(--accent)}
+.seat:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.seat[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.seat h3{font-size:17px;font-weight:600}
+.seat p{margin:0;font-size:14px;color:var(--muted)}
+.seat .file{font:12px var(--mono);color:var(--accent);overflow-wrap:anywhere}
+.chip{justify-self:start;font:500 10.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:5px;background:var(--accent-soft);color:var(--accent)}
+.chip.g{background:var(--guard-soft);color:var(--guard)}
+
+.founder{max-width:420px;margin:0 auto;border-color:var(--ink);border-width:1.5px}
+.tier1{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.council{border-style:dashed}
+.seats{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.seats span{font-size:12.5px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--text);background:var(--sunk)}
+.seats span.d{border-color:var(--guard);color:var(--guard)}
+.cos{background:var(--accent-soft);border-color:var(--accent-line)}
+.cos h3{color:var(--accent)}
+.depts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.guard{border-color:var(--guard);background:var(--guard-soft)}
+.guard h3{color:var(--guard)}
+
+.detail{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.detail>div{min-width:0}
+.detail h2{font-size:24px}
+.detail .role{margin:6px 0 0;color:var(--muted)}
+.detail ul{margin:8px 0 0;padding-left:18px;display:grid;gap:4px}
+.detail h4{margin:18px 0 0;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.skills code{font:12px var(--mono);padding:4px 7px;border-radius:5px;background:var(--sunk);border:1px solid var(--line);color:var(--text)}
+.prompt{margin-top:8px;display:flex;gap:8px;align-items:stretch}
+.prompt code{flex:1;min-width:0;font:13px/1.5 var(--mono);padding:10px 12px;border-radius:8px;background:var(--sunk);border:1px solid var(--line);color:var(--ink);overflow-wrap:anywhere;user-select:all}
+.prompt button{font:600 13px var(--body);border:0;border-radius:8px;padding:0 14px;background:var(--accent);color:var(--bg);cursor:pointer}
+.prompt button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.gates li.g{color:var(--guard)}
+
+.lower{margin-top:36px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.lower>section{min-width:0}
+.lower h2{font-size:21px;margin-bottom:12px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--sunk)}
+tr:last-child td{border-bottom:0}
+td .y{color:var(--accent);font-weight:600}
+.gatelist{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:g}
+.gatelist li{counter-increment:g;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px}
+.gatelist li::before{content:counter(g);font:600 12px/24px var(--mono);text-align:center;border-radius:6px;background:var(--guard-soft);color:var(--guard)}
+.rhythm{margin-top:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.rhythm div{padding:12px;border-top:2px solid var(--accent);background:var(--surface);border-radius:0 0 8px 8px}
+.rhythm b{display:block;font:600 14px var(--display);color:var(--ink)}
+.rhythm span{font-size:13px;color:var(--muted)}
+footer{margin-top:40px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+footer code{font:12px var(--mono)}
+
+@media (max-width:860px){
+  .tier1,.detail,.lower{grid-template-columns:1fr}
+  .depts{grid-template-columns:1fr 1fr}
+  .rhythm{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .floor{grid-template-columns:1fr;gap:4px}
+  .floor-tag{flex-direction:row;align-items:baseline;gap:10px;border-right:0;padding:12px 0 0}
+  .riser{padding-left:0}
+  .depts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.seat{transition:none}}
+</style>
+</head><body>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <span class="label">TEIN · Genjustsu</span>
+      <h1>Headquarters</h1>
+      <p>Who decides, who advises, who runs the floor and who does the work. Select any seat to see what it owns and how to call it.</p>
+    </div>
+    <div class="legend" aria-label="Legend">
+      <span><i class="sw"></i>Executes</span>
+      <span><i class="sw a"></i>Advises only</span>
+      <span><i class="sw g"></i>Can block</span>
+    </div>
+  </header>
+
+  <div class="building" id="building">
+    <div class="floor">
+      <div class="floor-tag"><span class="label">Floor</span><b>00</b><span class="label">Decides</span></div>
+      <div class="floor-body"><button class="seat founder" data-id="founder"></button></div>
+    </div>
+    <div class="riser"><i></i></div>
+    <div class="floor">
+      <div class="floor-tag"><span class="label">Floor</span><b>01</b><span class="label">Leads</span></div>
+      <div class="floor-body tier1">
+        <button class="seat council" data-id="council"></button>
+        <button class="seat cos" data-id="cos"></button>
+      </div>
+    </div>
+    <div class="riser"><i></i></div>
+    <div class="floor">
+      <div class="floor-tag"><span class="label">Floor</span><b>02</b><span class="label">Delivers</span></div>
+      <div class="floor-body depts" id="depts"></div>
+    </div>
+  </div>
+
+  <section class="detail" id="detail" aria-live="polite"></section>
+
+  <div class="lower">
+    <section>
+      <h2>Routing</h2>
+      <div class="tbl"><table>
+        <thead><tr><th>Request</th><th>Goes to</th><th>Council first</th></tr></thead>
+        <tbody>
+          <tr><td>Pricing, positioning, launch timing, partner terms</td><td>Council → owning desk</td><td><span class="y">Yes</span></td></tr>
+          <tr><td>Copy, tein.ai pages, email, SEO, social</td><td>Marketing</td><td>No</td></tr>
+          <tr><td>Reels, demos, GIFs, thumbnails</td><td>Media Studio + Trust &amp; Safety if a real person appears</td><td>No</td></tr>
+          <tr><td>Bugs, features, setup, releases</td><td>Product &amp; Engineering</td><td>Big bets only</td></tr>
+          <tr><td>Metrics, funnels, experiments, API cost</td><td>Growth &amp; Analytics</td><td>No</td></tr>
+          <tr><td>Issues, contributors, creators, Enhancor</td><td>Community &amp; Partnerships</td><td>For terms</td></tr>
+          <tr><td>Consent, likeness, claims, licensing</td><td>Trust &amp; Safety</td><td>No</td></tr>
+        </tbody>
+      </table></div>
+      <div class="rhythm" aria-label="Operating rhythm">
+        <div><b>Monday</b><span>Priorities, assign briefs</span></div>
+        <div><b>Daily</b><span>Standup, optional</span></div>
+        <div><b>Friday</b><span>Weekly brief + scorecard</span></div>
+        <div><b>Monthly</b><span>Council reviews bets</span></div>
+      </div>
+    </section>
+    <section>
+      <h2>Founder approval gates</h2>
+      <ol class="gatelist">
+        <li>Spending money: ads, paid generations, 1080p upgrades, tools</li>
+        <li>Publishing anything under the TEIN or Genjustsu name</li>
+        <li>Using any real person's face or voice</li>
+        <li>Changing pricing, partner terms or legal text</li>
+        <li>Pushing to main, tagging a release, deleting data</li>
+      </ol>
+    </section>
+  </div>
+
+  <footer>Source files: <code>headquarters/</code>, <code>.agents/skills/headquarters/SKILL.md</code>, <code>.claude/agents/</code>. Start with: <code>Use the headquarters skill. Chief of Staff: &lt;goal&gt;</code></footer>
+</div>
+
+<script>
+const S={
+ founder:{name:"Founder",chip:"Final say",role:"Sets priorities and approves every gate. Talks to the Chief of Staff, hears the Council.",file:"headquarters/board/priorities.md",
+  owns:["Quarterly bets and the north-star metric","Approval on money, publishing, likeness, releases","Final call on Council recommendations"],skills:[],
+  prompt:"Use the headquarters skill. Chief of Staff: give me this week's HQ brief."},
+ council:{name:"Advisory Council",chip:"Advises only",role:"Five seats pressure-test high-stakes decisions independently, cross-examine, and the Chair returns one verdict.",file:".claude/agents/advisory-council.md",
+  seats:[["Strategist"],["Skeptic","d"],["Customer Advocate"],["Operator"],["Technologist"]],
+  owns:["Pricing, positioning and launch-timing calls","Partnership and roadmap bets","Cheapest test before a big commitment"],skills:["council","marketing-council"],
+  prompt:"Convene the council: should TEIN offer hosted Genjustsu or stay open-source only?"},
+ cos:{name:"Chief of Staff",chip:"Runs the floor",role:"Your single point of contact. Turns goals into briefs, routes them, keeps the board current, reports back.",file:".agents/skills/headquarters/SKILL.md",
+  owns:["Intake and routing","Board, decision log, weekly brief","Enforcing every approval gate"],skills:["headquarters"],
+  prompt:"Use the headquarters skill. Chief of Staff: plan the Genjustsu v1 launch for next month."},
+ marketing:{name:"Marketing",chip:"Department",role:"Positioning, tein.ai waitlist copy, launches, email, SEO and AI search, social, ads strategy.",file:".claude/agents/marketing-director.md",
+  owns:["Messaging and positioning","Launch plans (GitHub, Product Hunt, waitlist)","tein.ai conversion"],skills:["product-marketing","launch","copywriting","cro","emails","ai-seo","social","ads"],
+  prompt:"Use the marketing-director agent to rewrite the tein.ai hero for AI video creators."},
+ media:{name:"Media Studio",chip:"Department",role:"Showcase reels, demos, README GIFs and thumbnails. Runs the Genjustsu workflow under its gates.",file:".claude/agents/media-director.md",
+  owns:["Before/after showcase library","9:16 reels and shorts","Video content calendar"],skills:["tein-video-workflow","video","social","image","ad-creative"],
+  prompt:"Use the media-director agent to script three 15-second reels for the waitlist push."},
+ product:{name:"Product & Engineering",chip:"Department",role:"Roadmap, bugs, tests, releases and one-paste setup that works on macOS, Linux and WSL2.",file:".claude/agents/product-engineering-lead.md",
+  owns:["Roadmap and triage","Tests, doctor.py, SHA256SUMS","Release notes for Marketing"],skills:["tein-video-workflow"],
+  prompt:"Use the product-engineering-lead agent to triage open issues and propose next sprint."},
+ growth:{name:"Growth & Analytics",chip:"Department",role:"Weekly scorecard with sources, funnel, experiments and API cost per approved clip.",file:".claude/agents/growth-analytics-lead.md",
+  owns:["Scorecard and north-star metric","Experiment design","Unit economics behind pricing claims"],skills:["analytics","ab-testing","conversion-tracking","marketing-loops"],
+  prompt:"Use the growth-analytics-lead agent to build a baseline scorecard."},
+ community:{name:"Community & Partnerships",chip:"Department",role:"GitHub community, contributors, creator collaborations and the Enhancor partnership.",file:".claude/agents/community-partnerships-lead.md",
+  owns:["Issue and discussion replies (drafts)","Contributor path","Partner and creator pipeline"],skills:["community-marketing","co-marketing","influencer-marketing","referrals"],
+  prompt:"Use the community-partnerships-lead agent to draft replies to this week's GitHub issues."},
+ trust:{name:"Trust & Safety",chip:"Can block",guard:true,role:"Consent for every face and voice, disclosure of AI media, honest claims, licensing. Escalates straight to the founder.",file:".claude/agents/trust-safety-officer.md",
+  owns:["Likeness consent (source and replacement)","AI-media disclosure","Pricing and capability claims"],skills:[],
+  prompt:"Use the trust-safety-officer agent to review this reel before it is published."}
+};
+const DEPTS=["marketing","media","product","growth","community","trust"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(id,el){const s=S[id];
+  el.innerHTML=`<span class="chip${s.guard?" g":""}">${s.chip}</span><h3>${esc(s.name)}</h3><p>${esc(s.role)}</p>`+
+   (s.seats?`<div class="seats">${s.seats.map(([n,d])=>`<span class="${d||""}">${n}</span>`).join("")}</div>`:"")+
+   `<span class="file">${s.file}</span>`;
+  el.setAttribute("aria-pressed","false");el.addEventListener("click",()=>select(id));}
+const depts=document.getElementById("depts");
+DEPTS.forEach(id=>{const b=document.createElement("button");b.className="seat"+(S[id].guard?" guard":"");b.dataset.id=id;depts.appendChild(b)});
+document.querySelectorAll(".seat").forEach(b=>card(b.dataset.id,b));
+function select(id){const s=S[id];
+  document.querySelectorAll(".seat").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===id?"true":"false"));
+  document.getElementById("detail").innerHTML=`<div><span class="chip${s.guard?" g":""}">${s.chip}</span><h2 style="margin-top:10px">${esc(s.name)}</h2><p class="role">${esc(s.role)}</p>
+   <h4>Owns</h4><ul>${s.owns.map(o=>`<li>${esc(o)}</li>`).join("")}</ul></div>
+   <div><h4 style="margin-top:0">File</h4><div class="skills"><code>${s.file}</code></div>
+   ${s.skills.length?`<h4>Skills it loads</h4><div class="skills">${s.skills.map(k=>`<code>${k}</code>`).join("")}</div>`:""}
+   <h4>Try it</h4><div class="prompt"><code id="pr">${esc(s.prompt)}</code><button type="button" id="cp">Copy</button></div></div>`;
+  document.getElementById("cp").onclick=e=>{const b=e.currentTarget;const t=s.prompt;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent="Copied"},()=>{const r=document.createRange();r.selectNodeContents(document.getElementById("pr"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="Selected"});
+    setTimeout(()=>b.textContent="Copy",1600)};
+  try{localStorage.setItem("hq-seat",id)}catch(e){}
+}
+let start="cos";try{const v=localStorage.getItem("hq-seat");if(v&&S[v])start=v}catch(e){}
+select(start);
+</script>
+</body></html>
