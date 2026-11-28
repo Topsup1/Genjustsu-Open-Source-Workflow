@@ -17,6 +17,7 @@ Maintained by the Chief of Staff. One owner per item. Move items between section
 | Consent & disclosure policy (DRAFT) | Trust & Safety | Approve; provide takedown contact; name record owner. `out/trust-safety/consent-disclosure-policy.md` |
 | Launch plan (DRAFT) | Marketing | Confirm assumptions A1-A8; then Council review. `out/marketing/launch-plan.md` |
 | Bunnyverse 60s trailer script (DRAFT) | Media Studio | Answer 8 open questions; T&S IP review; approve reference-sheet budget. `out/media/bunnyverse-trailer-60s.md` |
+| **BUNNYGANG name BLOCKED**: live US trademark BUNNY GANG (Reg. 6542666, classes 9/25/41) | Trust & Safety | Trademark attorney review or pick 2-3 alternative names; confirm paid Higgsfield plan; name voice tool. `out/trust-safety/bunnyverse-clearance.md` |
 | Cost data | Growth & Analytics | Send Replicate/Enhancor billing for the 2026-10-06 run; allow replicate.com, enhancor.ai |
 | Fill TBDs in priorities and product context | Founder | Waitlist target, spend cap, audience, pricing |
 | Merge HQ to main | Founder | Review and merge PR #1 (https://github.com/Topsup1/Genjustsu-Open-Source-Workflow/pull/1) |
