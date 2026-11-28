@@ -1,15 +1,15 @@
-# BUNNYVERSE — 60s Social Trailer (Higgsfield generation script, vertical-first)
+# BUNNYGANG — 60s Social Trailer (Higgsfield generation script, vertical-first)
 
 > **STATUS: DRAFT - not approved for publishing.**
-> Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised the same day with the founder's decisions (Section 0).
+> Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised twice the same day with the founder's decisions (Section 0).
 > Nothing has been generated, paid for, published or committed. Every clip below is at "script only".
 
-**Brand:** Bunnyverse is its **own brand**. No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
+**Brand:** **BUNNYGANG** is the founder's own brand and the only name on screen and in posts. No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card. **"Bunnyverse"** is kept only as the internal name for the story world in this bible (Section 2). It does not appear in the trailer, captions or hashtags.
 
 **Visual reference:** the founder's 15s teaser (15.07s, 848x478, 16:9, 24 fps, stereo audio). The founder made the teaser, the Rook character, the logo lettering and the audio on Higgsfield. Media Studio has **not** heard the teaser audio, so this document makes no claims about its content.
 Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossover, slow-mo dunk under the rim, team lineup, #18 points up, then the "BUNNYVERSE" brush logo with a crown over the Y and the tagline "BIGGER DREAMS. HIGHER LEVELS."
 
-**Production note:** this is an AI animation made with image-to-video and text-to-video in Higgsfield. No real person appears on screen, so the person-replacement mask/face-mesh review gate doesn't apply. The consent gate still applies to any voice actor, and music needs a licence (Section 7).
+**Production note:** this is an AI animation made with image-to-video and text-to-video in Higgsfield. No real person appears on screen, so the person-replacement mask/face-mesh review gate doesn't apply. The voices are a licensed AI voice (Section 4.1), and the music must be founder-made or licensed (Section 7).
 
 ---
 
@@ -17,18 +17,41 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | Bunnyverse is a standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "follow" with a `[HANDLE/LINK]` placeholder. | Sections 4.3, 5, 6 |
-| 2 | The end card reads **BUNNYGANG**. | Shot 13, Sections 4.3 and 5.3 |
-| 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield Rook character. | Section 2.1, all prompts, Section 7 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "follow" with a `[HANDLE/LINK]` placeholder. | Sections 4.3, 5, 6 |
+| 2 | **BUNNYGANG replaces the BUNNYVERSE title completely.** The ending is a single BUNNYGANG card. | Shot 13, Sections 4.3, 5 and 6 |
+| 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
+| 6 | The founder will supply their own names. Until then, the placeholders stay in the body. | Names table below |
+| 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
+| 8 | **Voiceover is a licensed AI voice.** | Section 4.1 |
+| 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
 
-**Tagline choice:** I kept **"BIGGER DREAMS. HIGHER LEVELS."** It doesn't clash with BUNNYGANG: BUNNYGANG reads as the crew and brand you follow, and the tagline is the promise.
+**Ending:**
+- One **BUNNYGANG** card runs 0:55–1:00. It carries the wordmark, the tagline **"BIGGER DREAMS. HIGHER LEVELS."**, the follow line and the AI label.
+- The tagline still fits: it sits as one short line under the wordmark, inside the vertical safe band.
+- The BUNNYVERSE title card has been removed.
 
-**End sequence:**
-- 0:55–0:58 is the **BUNNYVERSE** title card with the tagline, matching the teaser's title moment.
-- 0:58–1:00 is the **BUNNYGANG** end card with the follow line.
-- If the founder wants BUNNYGANG to *replace* the BUNNYVERSE title entirely, drop the first card and hold BUNNYGANG from 0:55 (open question 5).
+---
+
+## Names to fill in (founder)
+
+Every prompt, VO line, caption, card and post in this file uses the placeholders below exactly as written. To swap in the founder's names, find and replace each placeholder across the whole file (match case: prompts use capitals such as `ROOK`, while the VO and captions use title case such as `Rook`).
+
+| Role | Current placeholder | Search strings | Founder's name |
+|---|---|---|---|
+| Hero #18 | Rook | `ROOK`, `Rook` | ________ |
+| Rival captain #1 | Vale | `VALE`, `Vale` | ________ |
+| Coach / mentor | Coach Hollis | `COACH HOLLIS`, `HOLLIS`, `Hollis` | ________ |
+| Hero's team | Warren City Embers | `Embers` | ________ |
+| Rival team | Frostline Hares | `Frostline` | ________ |
+| City | Warren City | `Warren City` | ________ |
+| Lower district (street courts) | the Roots | `Roots` (includes the card "FROM THE ROOTS" and Vale's VO line) | ________ |
+| Top arena | the Summit / Summit Arena | `Summit` (includes the card "TO THE SUMMIT") | ________ |
+
+**Notes on the swap:**
+- **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" could produce a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
+- **Update the reference names too.** Rename the matching Higgsfield character and reference images so the names stay in sync.
 
 ---
 
@@ -45,18 +68,20 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | **Hook** | 0:00–0:02 | Flash-forward: under-the-rim slow-mo dunk by #18. Stops the scroll before any setup. |
 | **Act 1: Roots** | 0:02–0:17 | Who he is and where he starts. The bottom of the city, the scarred ear, the arena glowing far above, the mentor. |
 | **Act 2: Climb** | 0:17–0:38 | Training montage up the city's levels, the rival's introduction, the arena reveal (beat drop), tip-off. |
-| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BUNNYVERSE title, BUNNYGANG end card. |
+| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BUNNYGANG end card. |
 
 ---
 
 ## 2. Character and world bible (Higgsfield consistency)
+
+Internally, this story world is called **the Bunnyverse**. That name is for this bible only; on screen and in posts the brand is **BUNNYGANG**.
 
 ### 2.1 How consistency works in Higgsfield
 
 1. **Rook:** use the founder's **existing Higgsfield Rook character**. It was built from the teaser's Rook reference images, so it is the identity source for every Rook shot. Use whatever character or identity feature the founder used to make it, and check in Higgsfield whether that feature works for video directly or only for images.
 2. **Keyframe first:** for every shot that features a character, first make a **9:16 still keyframe** in Higgsfield using the Rook character and the keyframe prompt below. Then animate it with **image-to-video** using the video prompt. This is the most reliable way to keep the scar, the number 18 and the wristbands the same across shots. Do it this way for 12 of the 13 shots.
 3. **Text-to-video only** where no character needs to be recognized: Shot 8 (arena crane-down, crowd and teams far away). If the teams drift off-model there, fall back to image-to-video from a keyframe.
-4. **Vale and Hollis don't exist in Higgsfield yet.** Make a reference still for each (front and 3/4, 9:16) from the lock text below. Once the founder approves them, either turn them into Higgsfield characters (check in Higgsfield whether your plan supports more than one) or use them as image references when making keyframes. These stills need the founder's spend approval.
+4. **Vale and Hollis don't exist in Higgsfield yet.** Make a reference still for each (front and 3/4, 9:16) from the lock text below. Once the founder approves them, either turn them into Higgsfield characters (check in Higgsfield whether your plan supports more than one) or use them as image references when making keyframes. These stills come first in the credit plan (Section 7.4).
 5. **Repeat the lock text in every prompt anyway.** The generator has no memory between clips, and the text backs up the reference image.
 6. **Camera motion:** each shot names its move in plain words, such as "crane up", "dolly in" or "slow motion". If Higgsfield offers a camera-motion preset that matches, select it *and* keep the words in the prompt. If no preset matches, the prompt text does the work. Preset names and availability per model: check in Higgsfield.
 7. **Clip lengths:** generate at **5s or 10s** only. Which video model to use, and whether it supports 10s at 9:16, start/end frames, or a negative-prompt field: check in Higgsfield. If the chosen model caps at 5s, split each 10s shot into two 5s clips, using the last frame of the first clip as the keyframe for the second.
@@ -71,7 +96,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 This keeps faces, the ball and the hoop out of the bands that platform UI covers (Section 5.1). Never name a real studio or film in a prompt.
 
-### 2.4 Hero: #18 "ROOK" (PLACEHOLDER NAME, open question)
+### 2.4 Hero: #18 "ROOK" (PLACEHOLDER: see "Names to fill in")
 
 - **Identity source:** the founder's Higgsfield Rook character, built from the teaser references.
 - **Role:** a street baller from the Roots who now plays for the Warren City Embers (placeholder team name). Swagger on the outside, hunger underneath. He never stops looking up.
@@ -88,14 +113,14 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 - **Signature gesture:** one index finger pointed straight up, meaning "higher". This gesture suits a vertical frame because the finger points into the title space.
 - **Roots outfit note:** the Higgsfield Rook character was built in the jersey. Check that the hoodie keyframes keep his face and ear. If the character doesn't hold up in different clothes, keep him in the jersey under an open hoodie.
 
-### 2.5 Rival captain: #1 "VALE" (PLACEHOLDER NAME; redesign is an open question)
+### 2.5 Rival captain: #1 "VALE" (PLACEHOLDER: see "Names to fill in")
 
 - **Role:** captain of the Frostline Hares (placeholder), the white/blue team from the teaser. Born at the Summit and never had to climb. Calm, precise, contemptuous.
-- **Lock text (proposed redesign):**
+- **Lock text (final; the founder approved this redesign on 2026-11-28):**
   > VALE, a rival anthropomorphic hare basketball captain: silver-white fur, long ears with black tips, pale ice-blue eyes, tall and broad-shouldered, calm cold expression, wearing a white jersey with ice-blue trim and an ice-blue number 1, white shorts with ice-blue side stripes, ice-blue unbranded high-top sneakers
-- **Pending founder decision:** in the teaser the white/blue players are grey rabbits. The silver-white hare redesign is an IP precaution (Section 7.3, item 1). If the founder declines it, replace "silver-white fur, long ears with black tips" with the teaser's grey fur, and T&S re-reviews.
+- **Whole rival team:** every rival player is a **silver-white hare with black ear tips**, never the teaser's grey rabbits. This is an IP precaution (Section 7.3, item 1). Grey fur is in the negative prompts for every shot with a rival in it.
 
-### 2.6 Mentor: "COACH HOLLIS" (PLACEHOLDER NAME)
+### 2.6 Mentor: "COACH HOLLIS" (PLACEHOLDER: see "Names to fill in")
 
 - **Role:** a retired legend who once reached the Summit and came back down to run the Roots court. He speaks in short lines and holds a stopwatch.
 - **Lock text:**
@@ -165,9 +190,9 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 | 10 | 0:38.0–0:44.0 | 6.0s | 10s | I2V | Low tracking crossover; the defender stumbles |
 | 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Vale; buzzer |
 | 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | Embers line up behind Rook |
-| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BUNNYVERSE title, BUNNYGANG end card |
+| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BUNNYGANG end card |
 
-**Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Plan for 2–3 draft variations per shot. A variation should start by changing the keyframe, which is cheaper than re-rolling video.
+**Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Variations and retakes are limited by the credit plan in Section 7.4. Where possible, make a variation by changing the keyframe rather than re-rolling the video, after checking the cost of each in Higgsfield.
 
 ---
 
@@ -271,7 +296,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Mode:** **T2V.** No character needs to be recognized here. If the kits drift from black-and-red versus white-and-ice-blue, redo it as I2V from a keyframe.
 - **Video prompt:**
   > Grand establishing shot inside a packed indoor pro basketball arena full of anthropomorphic rabbit fans. Camera: starts on a giant four-sided jumbotron with blank glowing screens, then cranes down and tilts down through deep red stage-light beams and haze to reveal a glossy red-lacquered court with glowing blue boundary lines, where two teams take positions: rabbits in black jerseys with red trim, and silver-white hares in white jerseys with ice-blue trim. Cool blue rim light, crowd camera flashes, epic scale, 24mm lens. Vertical 9:16 frame, centered composition. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
-- **Negative:** base negative + `readable scoreboard numbers, empty seats, daylight, rabbit-head emblem, logo on jumbotron`
+- **Negative:** base negative + `readable scoreboard numbers, empty seats, daylight, rabbit-head emblem, logo on jumbotron, grey rabbit players`
 - **On-screen text:** none. Let the drop land.
 
 ### Shot 9 — 0:34.0–0:38.0 (4.0s)
@@ -285,7 +310,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
   > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black jersey with red trim and a red number 18 outlined in white, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, and VALE, the silver-white hare number 1, leap for the tip-off. Rook reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
-- **Negative:** base negative + `human referee, two balls, characters merging`
+- **Negative:** base negative + `human referee, two balls, characters merging, grey fur on rival`
 - **On-screen text:** none.
 
 ### Shot 10 — 0:38.0–0:44.0 (6.0s)
@@ -299,7 +324,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
   > Low view at ball height on a glossy red-lacquered basketball court with glowing blue lines in a packed arena, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, dribbling low toward the viewer, facing a silver-white hare defender with black-tipped ears in a white jersey with ice-blue trim who is crouched to guard him. Vertical 9:16 frame, Rook centered, generous headroom. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, hits a lightning-fast crossover dribble. The silver-white hare defender lunges the wrong way and stumbles to the floor. Rook drives past toward the camera and the camera whips to follow him. Camera: low tracking shot at ball height, 18mm lens, motion blur on limbs. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
-- **Negative:** base negative + `ball stuck to paw, ball changing size, defender injured, blood`
+- **Negative:** base negative + `ball stuck to paw, ball changing size, defender injured, blood, grey fur on defender`
 - **On-screen text:** none.
 
 ### Shot 11 — 0:44.0–0:50.0 (6.0s) — dunk, buzzer at 0:48.5
@@ -313,7 +338,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
   > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Rook centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > Slow motion. ROOK, the tan rabbit number 18 with the stitched right ear, soars over VALE, the silver-white hare number 1, who leaps to block and misses. Rook slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
-- **Negative:** base negative + `ball missing the hoop, broken backboard, glass shards, readable scoreboard`
+- **Negative:** base negative + `ball missing the hoop, broken backboard, glass shards, readable scoreboard, grey fur on rival`
 - **On-screen text:** none.
 
 ### Shot 12 — 0:50.0–0:54.0 (4.0s)
@@ -327,51 +352,67 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
   > On a glossy red-lacquered basketball court in a packed arena, hoop and deep red stage lights through haze behind, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, walking toward the viewer, three brown rabbit teammates in matching black jerseys with red trim close behind his shoulders in depth, a silver-white hare in a white jersey with ice-blue trim blurred far behind. Vertical 9:16 frame, Rook centered knees-up, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, walks toward camera with swagger as his three teammates in black and red jerseys fall in behind him, chests out. Camera: slow dolly back, 35mm lens, chest height. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
-- **Negative:** base negative + `teammates with number 18, teammates with scarred ears, identical clones`
+- **Negative:** base negative + `teammates with number 18, teammates with scarred ears, identical clones, grey rabbit rival`
 - **On-screen text:** caption "Watch me."
 
-### Shot 13 — 0:54.0–1:00.0 (6.0s) — BUNNYVERSE title, BUNNYGANG end card
+### Shot 13 — 0:54.0–1:00.0 (6.0s) — BUNNYGANG end card
 
-- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The title and end card are composited in the edit.
-- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=900–1150), and his finger reaches up into clean dark space at y=300–700, where the logo sits.
+- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BUNNYGANG card is composited in the edit.
+- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=900–1150). His finger reaches up into clean dark space at y=300–700, where the wordmark sits.
 - **Camera:** slow dolly in, 50mm.
 - **Mode:** I2V. The teaser end frame is the best reference for the pose, so build the 9:16 keyframe from the Rook character with that pose.
-- **Gen:** 10s. **Trim:** use 2.0s–8.0s. The point-up lands at about 0:54.5 in the cut and the hold covers both cards. If the model caps at 5s, use 5s and hold the last 1s as a freeze under the end card.
+- **Gen:** 10s. **Trim:** use 2.0s–8.0s. The point-up lands at about 0:54.5 in the cut and the hold runs under the card. If the model caps at 5s, use 5s and freeze the last 1s under the card.
 - **Keyframe prompt:**
   > Chest-up shot in a packed indoor arena, glowing hoop and deep red stage lights through haze far behind, cool blue rim light, cheering anthropomorphic rabbit fans out of focus. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black wristbands with red and white stripes, looking at the viewer with his arm starting to rise. Vertical 9:16 frame, Rook centered in the lower-middle of frame, large clean dark space in the upper third. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, slowly raises one index finger straight up toward the rafters and holds the pose, breathing hard, as the crowd roars behind him. Camera: slow dolly in, 50mm lens. Vertical 9:16, Rook centered low in frame, clean dark space in the upper third. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, shallow depth of field.
 - **Negative:** base negative + `two fingers, peace sign, fist, rude gesture, title text`
-- **On-screen text:**
-  - 0:55.0–0:58.0 **BUNNYVERSE** logo (founder's brush lettering, crown over the Y) at y=300–650, with the tagline **"BIGGER DREAMS. HIGHER LEVELS."** beneath it.
-  - 0:58.0–1:00.0 **BUNNYGANG** end card: the wordmark in the same brush style at y=300–650, then **"Follow [HANDLE/LINK]"** and **"AI-generated animation"** at y=1150–1400.
-  - The **BUNNYGANG lettering doesn't exist yet.** The founder should make it the same way the BUNNYVERSE lettering was made, so the two match. Don't rely on a video generator to render it in-shot.
+- **On-screen text: one BUNNYGANG card, 0:55.0–1:00.0:**
+  - From 0:55.0: the **BUNNYGANG** wordmark at y about 300–650, in the founder's brush-script style from the teaser.
+  - From 0:56.5: the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked line under the wordmark, at y about 680–740.
+  - From 0:58.0: **"Follow [HANDLE/LINK]"** and **"AI-generated animation"** at y about 1150–1400.
+- **Lettering:** the BUNNYGANG lettering doesn't exist yet. The founder makes it on Higgsfield the same way the teaser lettering was made, then it is composited in the edit. Don't ask the video generator to render it in-shot. Whether to keep a crown over one of the letters is the founder's call.
+- **No BUNNYVERSE title card.**
 
 ---
 
 ## 4. Sound and text
 
-### 4.1 Voiceover script (timed; VO choice still open)
+### 4.1 Voiceover: licensed AI voice (decided)
 
-The VO is sparse so the trailer works muted, and every line is captioned. If the founder chooses no VO, the captions and cards carry the story and the lines below become text only.
+The VO is sparse so the trailer works muted, and every line is captioned. All voices are made in a licensed AI voice tool, mixed in the edit, and not generated inside the video clips. The line timings are fixed. Names in the lines are placeholders; see "Names to fill in".
 
-| Time | Speaker | Line |
+| Time | Voice | Line |
 |---|---|---|
-| 0:03.0–0:06.0 | ROOK (low, close-mic) | "Down here, they tell you to keep your ears low." |
+| 0:03.0–0:06.0 | ROOK | "Down here, they tell you to keep your ears low." |
 | 0:08.0–0:11.0 | ROOK | "Mine never listened." |
-| 0:12.5–0:16.0 | HOLLIS (gravel, slow) | "Every level up costs something, kid. You ready to pay?" |
-| 0:21.5–0:23.0 | ROOK (breathing hard) | "Every day." |
-| 0:25.0–0:28.0 | VALE (quiet, cold) | "Nobody climbs this high from the Roots." |
+| 0:12.5–0:16.0 | HOLLIS | "Every level up costs something, kid. You ready to pay?" |
+| 0:21.5–0:23.0 | ROOK (out of breath) | "Every day." |
+| 0:25.0–0:28.0 | VALE | "Nobody climbs this high from the Roots." |
 | 0:29.0–0:44.0 | — | No VO. Music and crowd carry the arena section. |
 | 0:50.5–0:53.0 | ROOK | "Watch me." |
-| 0:55.0–0:58.0 | NARRATOR (optional, or ROOK) | "Bigger dreams. Higher levels." |
+| 0:56.5–0:59.0 | ROOK (closing line, over the BUNNYGANG card) | "Bigger dreams. Higher levels." |
 
-**Voice options:**
-- A contracted voice actor, with a release on file (T&S gate).
-- A licensed AI voice whose terms allow commercial use.
-- No VO at all.
+I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rook's voice for it means only three voices to design and license.
 
-Don't clone or imitate any real person's voice.
+**Voice-design brief (paste one description per voice into the AI voice tool):**
+
+| Voice | Age / character | Tone | Pace | Mic feel |
+|---|---|---|---|---|
+| **ROOK** | Young adult, early 20s, male-coded | Low-mid register with a light rasp. Confident and contained; hungry underneath, never shouting. A hint of a smile on "Watch me." | Measured, about 2.3 words per second, with a short pause before the last word of a line | Close-mic and intimate: dry, very little room sound, audible breath. On "Every day." the breath is heavy, as if mid-sprint. |
+| **HOLLIS** | Elderly, 70s, male-coded | Deep and gravelly; warm under the gruffness; worn but certain | Slow, about 1.8 words per second, with a beat after "kid" | Close-mic with a faint night-outdoor air. The mixer can add a light street ambience. |
+| **VALE** | Late 20s, male-coded | Smooth and cool with precise diction. Quiet, never raises his voice; mild contempt. | Unhurried, about 2 words per second, with a clipped finish | Medium-close. The mixer adds a short concrete-tunnel reverb. |
+
+**Voice rules:**
+- Design each voice from the description only. **Don't clone, reference or name any real actor, athlete or public figure**, including prompts like "sounds like ...".
+- Generate 2–3 takes per line and choose in the edit. Match line lengths to the timings above, and tell the tool the target duration if it supports that.
+- Export WAV at 48 kHz, one file per line, named `vo_<shot>_<voice>_<take>.wav`.
+
+**Licence gate (founder):** before the VO is used in the final edit, the founder confirms that the AI voice tool's licence or plan covers:
+- commercial use on social platforms (TikTok, Instagram/Reels, YouTube/Shorts), including monetized and boosted posts;
+- that the generated voices aren't clones of real people.
+
+Keep a copy or screenshot of the licence terms and plan with the project files. T&S checks it as part of gate 8. Which tool to use is still open; the founder names it when confirming the licence.
 
 ### 4.2 Music and SFX direction
 
@@ -386,20 +427,21 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | Arena | 0:29–0:38 | **BEAT DROP at 0:29.0** (full beat, brass stabs) | Crowd swell on the drop, PA reverb, whistle and ball toss at tip-off (0:35) |
 | Action | 0:38–0:44 | Beat continues; 808 slide on the crossover | **Sneaker squeaks 0:39–0:41**, defender thud, crowd "OHHH" (0:42) |
 | Dunk | 0:44–0:50 | Music cuts out at takeoff (0:45.0), leaving heartbeat and breath; **biggest hit on impact 0:46.5** | Rim shake, **buzzer at 0:48.5**, **crowd eruption 0:46.5–0:50** |
-| Title / end | 0:50–1:00 | Choir and brass outro; hit on the BUNNYVERSE slam (0:55.0); second, lighter hit on BUNNYGANG (0:58.0); ring out | Crowd chant under, logo whooshes |
+| End card | 0:50–1:00 | Choir and brass outro; **final hit on the BUNNYGANG wordmark slam (0:55.0)**; music ducks under the closing VO line (0:56.5); ring out to 1:00 | Crowd chant under, one logo whoosh |
 
 ### 4.3 Text cards and labels (all added in the edit, 9:16 positions)
 
 | Time | Text | Position (1080x1920) |
 |---|---|---|
 | 0:00–0:03 | **AI-generated animation** (small, white at 80% opacity) | Top-left inside the safe band, around x=200, y=240 |
-| 0:03–0:58 | Captions for each line (white fill, black outline, static, no background pill) | y around 1150–1400 |
+| 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when the follow line uses that space |
 | 0:04.0–0:06.5 | **FROM THE ROOTS** | y around 1150–1300 |
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
-| 0:55.0–0:58.0 | **BUNNYVERSE** logo and **BIGGER DREAMS. HIGHER LEVELS.** | y around 300–750 |
-| 0:58.0–1:00 | **BUNNYGANG** · **Follow [HANDLE/LINK]** · **AI-generated animation** | Wordmark y around 300–650; text y around 1150–1400 |
+| 0:55.0–1:00 | **BUNNYGANG** wordmark | y around 300–650 |
+| 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 680–740 |
+| 0:58.0–1:00 | **Follow [HANDLE/LINK]** · **AI-generated animation** | y around 1150–1400 |
 
-T&S to confirm that "AI-generated animation" is the right label wording for this asset.
+The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset.
 
 ---
 
@@ -412,7 +454,7 @@ T&S to confirm that "AI-generated animation" is the right label wording for this
   - Keep clear 220px at the top, 500px at the bottom, 180px on the left and 180px on the right.
   - All text and key action goes inside the **720x1200 band from x=180–900, y=220–1420**.
 - **Typical positions:**
-  - Logos and wordmarks: y about 300–650.
+  - Wordmark: y about 300–650. Tagline: y about 680–740.
   - Cards and captions: y about 1150–1400.
   - Faces and ball: the middle of the band.
 - **Bottom of the frame:** the lowest 500px is covered by the caption, music and CTA stack on all three apps. The vertical composition lock keeps that area to floor or background only.
@@ -429,17 +471,16 @@ T&S to confirm that "AI-generated animation" is the right label wording for this
 | 0:05.5–0:07.0 | Shot 7 (1.5s) | Vale's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:13.5 | Shot 13 | Point up with BUNNYVERSE and the tagline |
-| 0:13.5–0:15.0 | Shot 13 hold | BUNNYGANG, "Follow [HANDLE/LINK]" and the AI label |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYGANG** card: wordmark from 0:12.0, tagline from 0:12.8, "Follow [HANDLE/LINK]" and the AI label from 0:13.5 |
 
-VO in the cutdown is only "Watch me." (0:08.5) and the tagline. Music uses the same hits, re-timed.
+VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the wordmark hit at 0:12.0. The cutdown reuses the 60s renders and costs no extra credits.
 
 ### 5.3 Optional 16:9 secondary cut (YouTube, X, web)
 
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
-- **Option A (no extra spend):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards and logo to 16:9 positions.
-- **Option B (extra spend, needs founder approval):** re-generate the six key shots (2, 3, 8, 11, 13, plus 10) at 16:9. Make 16:9 keyframes with the same Rook character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
-- In 16:9, the end card can sit the BUNNYVERSE logo and the BUNNYGANG wordmark side by side, or keep them sequential as in the master.
+- **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
+- **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Rook character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
+- The 16:9 end card is the same single BUNNYGANG card, with the wordmark and tagline centred and the follow line and AI label below.
 
 ---
 
@@ -447,12 +488,12 @@ VO in the cutdown is only "Watch me." (0:08.5) and the tagline. Music uses the s
 
 **Caption:**
 > From the Roots to the Summit. #18 is coming.
-> BUNNYVERSE. Bigger dreams. Higher levels.
-> Follow [HANDLE/LINK] and join the Bunnygang.
+> BUNNYGANG. Bigger dreams. Higher levels.
+> Follow [HANDLE/LINK].
 > AI-generated animation.
 
-**Hashtags (8):** `#Bunnyverse #Bunnygang #AIAnimation #AIVideo #AIGenerated #3DAnimation #BasketballAnimation #Trailer`
-(Don't use league, team or player hashtags.)
+**Hashtags (8):** `#Bunnygang #AIAnimation #AIVideo #AIGenerated #3DAnimation #AnimatedSeries #BasketballAnimation #Trailer`
+(Don't use league, team or player hashtags. Don't use #Bunnyverse; it's an internal name only.)
 
 **Pinned comment CTA:**
 > Rook or Vale? Pick a side. Follow [HANDLE/LINK] for Chapter 1.
@@ -461,24 +502,31 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ---
 
-## 7. Production checklist, gates and IP risks
+## 7. Production checklist, gates, credits and IP risks
 
 ### 7.1 Gates (in order)
 
-1. [ ] **Founder answers the remaining open questions** (Section 8): names, rival redesign, VO, spend cap.
+1. [ ] **Founder supplies names and the follow handle/link** (Section 8).
+   - Video generation can start with the placeholders, because names in prompts are only labels.
+   - Names must be swapped in before AI voice generation and before final captions.
+   - The handle must be in place before the end card is final.
 2. [ ] **T&S reviews this script** for the IP items in 7.3, and checks that the founder's Higgsfield plan allows commercial use, *before* any generation.
-3. [ ] **Founder approves the Higgsfield budget** for the keyframe stills and the Vale and Hollis references, then approves those references.
-4. [ ] **Founder approves the Higgsfield budget** for the draft video pass: 12 renders, about 75s, times the number of variations, with the model and resolution named. Nothing runs without this.
-5. [ ] Draft pass at draft resolution, 9:16. Media Studio reviews **every clip end to end** for:
-   - character drift (scar side, number 18, wristbands);
+3. [ ] **Budget approved: a cap of about 350 Higgsfield credits** for this trailer (founder, 2026-11-28).
+   - Spend follows the credit plan in 7.4.
+   - Stop and check with the founder before going over 350, or as soon as the plan won't fit.
+4. [ ] **Reference stills first:** make the Vale and Hollis references within the cap. **The founder approves those references** before any keyframes use them.
+5. [ ] Hero keyframes, then the draft video pass at draft resolution, 9:16. Media Studio reviews **every clip end to end** for:
+   - character drift (scar side, number 18, wristbands, **rival fur is silver-white, never grey**);
    - extra limbs or paws, flicker, stray text or logos, and any rabbit-head emblem;
    - anything important falling in the bottom 500px or the right 180px.
 
-   Failed clips are regenerated only within the approved budget.
+   Retakes come only from the retake reserve in 7.4.
 6. [ ] Rough cut with temp music. **The founder reviews the draft cut.**
-7. [ ] **Founder approves final-resolution (HD) renders per clip.**
-8. [ ] VO talent release or AI-voice licence on file, and music confirmed as founder-created on Higgsfield or licensed (**T&S**).
-9. [ ] BUNNYGANG wordmark made by the founder. Final edit: labels, captions, safe-zone overlay check, exports for the 9:16 master and the 15s cutdown (plus the optional 16:9).
+7. [ ] **Founder approves final-resolution (HD) renders per clip.** HD credits come out of the same 350 cap. If HD won't fit, stop and ask the founder.
+8. [ ] **The founder confirms that the AI voice tool's licence** covers commercial use on social platforms (4.1). Music confirmed as founder-created on Higgsfield or licensed. T&S checks both.
+9. [ ] BUNNYGANG wordmark made by the founder. Final edit:
+   - labels, captions and a safe-zone overlay check;
+   - exports for the 9:16 master and the 15s cutdown (plus the optional 16:9).
 10. [ ] **T&S pre-publish verdict** (CLEAR / CLEAR WITH CHANGES / BLOCKED), then **the founder approves publishing.**
 11. [ ] Publish with the platform AI toggles on and the on-screen label present.
 
@@ -486,13 +534,14 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 | Shot | Real person? / consent | Mask review | Keyframe | Draft video | HD | Publish |
 |---|---|---|---|---|---|---|
-| 1–13 | No real person on screen; N/A. VO talent consent **pending** VO decision | N/A (not a person-replacement job) | Not started: needs budget approval | Not started | Not approved | **DRAFT - not approved for publishing** |
+| 1–13 | No real person on screen; N/A. AI voice licence confirmation **pending** (founder) | N/A (not a person-replacement job) | Not started: budget approved (about 350 credits), waiting on T&S review (gate 2) | Not started | Not approved | **DRAFT - not approved for publishing** |
 
 ### 7.3 IP and brand risks for Trust & Safety
 
-1. **Comparison to a famous cartoon rabbit basketball film (highest risk).** Anthropomorphic rabbits playing pro basketball invite comparison to a well-known studio franchise. The teaser's grey rabbits in white/blue kits are the closest match.
-   - *Proposed mitigation (founder decision pending):* redesign the rivals as silver-white hares with black ear tips.
+1. **Comparison to a famous cartoon rabbit basketball film (highest risk).** Anthropomorphic rabbits playing pro basketball invite comparison to a well-known studio franchise. The teaser's grey rabbits in white/blue kits were the closest match.
+   - **Mitigation adopted (founder approved 2026-11-28):** the rivals are redesigned as silver-white hares with black ear tips, and grey fur is blocked in the negative prompts.
    - Also: no white gloves, no catchphrases or carrot gags, and no studio or film names in prompts or copy.
+   - T&S still reviews the overall concept.
 2. **Red/black kit compared with a real NBA team.** A black jersey with red trim and red numbers on a red-themed court resembles a real NBA franchise's colour identity.
    - Don't copy any real team's striping, pinstripes, wordmark style or animal-head logo.
    - Consider an original Embers chest mark.
@@ -500,23 +549,99 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 3. **Rabbit-head emblem on the teaser's jumbotron** (and possibly at centre court). A rabbit-head silhouette mark could be confused with a well-known adult-entertainment brand's rabbit logo.
    - Shot 8's negatives block it.
    - Any team or league marks should be designed on purpose, and T&S reviews them.
-4. **BUNNYVERSE logo lettering (and the BUNNYGANG lettering still to be made):** founder-created on Higgsfield.
+4. **BUNNYGANG wordmark lettering (to be made in the style of the teaser lettering):** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use, including use as a logo or trademark.
-   - Separately, check that the crown-over-the-Y motif doesn't closely resemble an existing crown mark.
-5. **The "Bunnyverse" and "Bunnygang" names.** No clearance search has been done on either. Run a trademark search and check social-handle availability before publishing, and before the founder fills in `[HANDLE/LINK]`.
+   - If a crown motif is kept, check that it doesn't closely resemble an existing crown mark.
+5. **The "Bunnygang" name** is public-facing and is the priority for a trademark and social-handle search before publishing and before `[HANDLE/LINK]` is filled in. "Bunnyverse" is internal-only for now, but search it too if it will ever be used publicly.
 6. **Teaser, Rook character and teaser audio:** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use of these outputs, and of new generations made from them.
    - Re-check if the plan or Higgsfield's terms change before publishing.
 7. **Sneakers, sponsors, arena.** Keep everything unbranded. Check every frame for hallucinated swooshes, stripes and readable signage.
-8. **Voice and music.** No real-person voice cloning. Any new music is founder-made on Higgsfield or licensed, with no sound-alikes.
+8. **Voice and music.**
+   - The AI voices are designed from descriptions, with no cloning or "sounds like" a real person.
+   - The founder confirms the voice tool's commercial-use licence (4.1).
+   - Any new music is founder-made on Higgsfield or licensed, with no sound-alikes.
 9. **Disclosure.** T&S signs off on the "AI-generated animation" label wording.
+
+### 7.4 Credit plan (cap: about 350 Higgsfield credits)
+
+**Costs:** none are estimated here. Before each step, **check the cost in Higgsfield** for the exact model, resolution and length, and write it in the table. Fill the "Credits used" column from what Higgsfield actually charges.
+
+**Spend in this priority order:**
+
+| Priority | Step | Assets | Why it comes first |
+|---|---|---|---|
+| 1 | Reference stills | Vale front and 3/4, Hollis front and 3/4 (4 stills) | Every Vale and Hollis keyframe depends on them, and they're the cheapest place to fix a design |
+| 2 | Hero keyframes | 9:16 stills for Shots 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13 (11 stills; Shot 8 is text-to-video, Shot 1 reuses 11) | They lock the look before any video spend |
+| 3 | Video clips | Shots 2–13 (12 renders: nine at 5s, three at 10s). Shot 1 is cut from Shot 11, so a 13th render happens only if Shot 11 has no usable peak. | The trailer itself |
+| 4 | Retakes | Failed or weak clips, worst first: identity drift, then anatomy, then motion | Only from what's left |
+| 5 | HD / final resolution | Only clips the founder approves per clip | Only if the cap still allows it |
+
+**Checkpoint before priority 3.** Add up the checked cost of all 12 renders at draft resolution plus the credits already spent, and hold back at least **25% of the cap for retakes**.
+- If the renders plus that reserve don't fit in 350, **stop and check with the founder** before rendering anything.
+- Options to offer:
+  - render the three 10s shots at 5s (Shots 10, 11, 13);
+  - drop Shot 2's end keyframe;
+  - make Shot 9 or 12 a short cut from another clip;
+  - accept a smaller retake reserve.
+
+**Stop rule:** never start a generation that would take the total over 350 credits. Stop and check with the founder:
+- if the next item would exceed the cap;
+- if the plan stops fitting at any point;
+- before any HD render.
+
+**Tracking table** (Media Studio updates it after every generation; the "Credits used" cells are filled from Higgsfield's actual charges):
+
+| # | Shot | Asset | Model (check in Higgsfield) | Credits used | Takes | Status |
+|---|---|---|---|---|---|---|
+| R1 | — | Vale reference, front | | | | Not started |
+| R2 | — | Vale reference, 3/4 | | | | Not started |
+| R3 | — | Hollis reference, front | | | | Not started |
+| R4 | — | Hollis reference, 3/4 | | | | Not started |
+| K2 | 2 | Keyframe (start; optional end) | | | | Not started |
+| K3 | 3 | Keyframe | | | | Not started |
+| K4 | 4 | Keyframe | | | | Not started |
+| K5 | 5 | Keyframe | | | | Not started |
+| K6 | 6 | Keyframe | | | | Not started |
+| K7 | 7 | Keyframe | | | | Not started |
+| K9 | 9 | Keyframe | | | | Not started |
+| K10 | 10 | Keyframe | | | | Not started |
+| K11 | 11 | Keyframe | | | | Not started |
+| K12 | 12 | Keyframe | | | | Not started |
+| K13 | 13 | Keyframe | | | | Not started |
+| V1 | 1 | Video, reuse of V11 (no render) | — | 0 | — | Depends on V11 |
+| V2 | 2 | Video 5s I2V | | | | Not started |
+| V3 | 3 | Video 5s I2V | | | | Not started |
+| V4 | 4 | Video 5s I2V | | | | Not started |
+| V5 | 5 | Video 5s I2V | | | | Not started |
+| V6 | 6 | Video 5s I2V | | | | Not started |
+| V7 | 7 | Video 5s I2V | | | | Not started |
+| V8 | 8 | Video 5s T2V | | | | Not started |
+| V9 | 9 | Video 5s I2V | | | | Not started |
+| V10 | 10 | Video 10s I2V | | | | Not started |
+| V11 | 11 | Video 10s I2V | | | | Not started |
+| V12 | 12 | Video 5s I2V | | | | Not started |
+| V13 | 13 | Video 10s I2V | | | | Not started |
+| RT1+ | — | Retakes (one row each) | | | | — |
+| HD1+ | — | HD renders (one row each, after founder approval) | | | | — |
+| | | **Running total / 350** | | | | |
+
+**Ways to save credits:**
+- **Draft resolution first.** Use full resolution only for founder-approved clips (gate 7).
+- **Test motion short.** For the 10s shots, run a 5s test first, then commit to 10s only once the motion works. Check the cost of each length in Higgsfield.
+- **Fix problems in the still, not the video.** Iterate on keyframes until they're right, because a bad still produces a bad clip.
+- **Reuse keyframes and clips.**
+  - Shot 1 comes from Shot 11.
+  - The 15s cutdown reuses the 60s renders.
+  - Shots 12 and 13 can share one arena background keyframe.
+  - The last frame of one clip can serve as the next clip's keyframe.
+- **One take per shot on the first pass.** Retake only clips that fail review, worst first.
+- **No 16:9 Option B renders** unless credits remain after the vertical master and the founder approves.
+- **Log every take** in the tracking table. That makes overruns visible early, and the saved request history stops a finished clip from being re-run by mistake.
 
 ---
 
-## 8. Open questions for the founder (still unanswered)
+## 8. Open questions for the founder
 
-1. **Names:** do you keep or replace the placeholders "Rook" (#18), "Vale" (#1), "Coach Hollis", the "Warren City Embers", the "Frostline Hares", "Warren City", "the Roots" and "the Summit"?
-2. **Rival redesign:** do you accept moving the white/blue team from grey rabbits to silver-white hares with black ear tips, as an IP precaution?
-3. **Voiceover:** do you want a voice actor, a licensed AI voice, or no VO (captions and cards only)?
-4. **Higgsfield spend cap:** what is the cap for keyframes plus the draft video pass, how many variations per shot, and which Higgsfield video model and draft resolution?
-5. **End card (new, small):** should BUNNYGANG follow the BUNNYVERSE title as written (0:55 title, 0:58 end card), or replace the BUNNYVERSE title entirely?
+1. **Names:** what are your names for the hero #18, the rival captain #1, the coach, the hero's team, the rival team, the city, the lower district and the top arena? Fill them in under "Names to fill in".
+2. **Follow handle/link:** what goes in `[HANDLE/LINK]` on the end card, the caption and the pinned comment? (Run the "Bunnygang" handle and trademark search first; 7.3, item 5.)
