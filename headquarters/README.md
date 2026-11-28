@@ -2,7 +2,7 @@
 
 An AI operating structure for running TEIN and Genjustsu: you at the top, an Advisory Council beside you, a Chief of Staff who runs the floor, and six department heads who do the work.
 
-Open **[`index.html`](index.html)** in a browser for the visual org chart.
+Open **[`island.html`](island.html)** for the living 3D HQ island (bots carry real briefs between buildings, day/night cycle, click any building), or **[`index.html`](index.html)** for the org chart. Both open straight in a browser.
 
 ## Org chart
 
@@ -95,6 +95,7 @@ The Chief of Staff stops and asks you before:
 ```
 headquarters/
 ├── README.md            this file
+├── island.html          3D animated HQ island (open in a browser)
 ├── index.html           visual org chart (open in a browser)
 ├── board/
 │   ├── priorities.md    the founder's current goals (edit this first)
