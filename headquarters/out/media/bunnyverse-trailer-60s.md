@@ -17,22 +17,22 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "Follow @bunny___gang" (founder's current Instagram) for now; see the handle note in Section 6. | Sections 4.3, 5, 6 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. The end card says **"CHAPTER 1 · COMING SOON"**; no handle appears until the attorney clears one (Section 6). | Sections 4.3, 5, 6 |
 | 2 | **The brand is BunnyVerse** (2026-11-29; this supersedes the 2026-11-28 end-card decision). The ending is a single BunnyVerse logo card (logo per decision 12). | Shot 13, Sections 4.3, 5, 6 and 7 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
-| 6 | The founder will supply their own names. Until then, the placeholders stay in the body. | Names table below |
+| 6 | **Names supplied** (2026-11-29): Reyo (#18), Severin (#1, "the Chief"), Coach Gorrick, Cinders (hero's team, working name), Highcourt (rival team), Verse Capital (city). Only "the Roots" and "the Summit" remain open. | Names table below |
 | 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
 | 8 | **Voiceover is a licensed AI voice: ElevenLabs** (founder, 2026-11-29). | Section 4.1 |
 | 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
 | 10 | **The city is "Verse Capital"** (2026-11-29). It replaces "Warren City", which collided with the BunnyVerse NFT game *The Search For Warren*, and the interim "Burrowpeak". | Names table, bible, Shot 2, Section 7.3 |
-| 11 | **The hero's team is "BunnyGang"** (in-story team name, founder's choice). The hero keeps #18. Jerseys carry only a small crown and the number; no team-name lettering is generated. | Names table, bible, Shots 12–13, Section 7.3 item 10 |
+| 11 | **The hero's team is Cinders** (working name; T&S pending; never in prompts). **BunnyGang retired** (founder decision, 2026-11-29). The hero keeps #18. Jerseys carry only a small crown and the number; no team-name lettering is generated. | Names table, bible, Shots 12–13, Section 7.3 item 10 |
 | 12 | **The new final BunnyVerse logo** (founder's logo file: transparent PNG, 1774x887) replaces the teaser's brush-script lettering on the end card. | Shot 13, Sections 2.8, 4, 5, 7 |
 
 **Ending:**
 - One **BunnyVerse** end card runs 0:55–1:00, built around the **founder's new logo file**: chrome-silver "BUNNY", glossy red "VERSE" with a big red V, an orange basketball behind the centre with white-and-red fluffy bunny ears rising from it, and a red chrome orbit swoosh. The logo gets a short animated reveal in the edit (Shot 13).
-- The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the follow line and the AI label.
+- The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the line **"CHAPTER 1 · COMING SOON"** and the AI label. There is no handle on the card.
 - The tagline sits as one short line under the logo, inside the vertical safe band, set in caps: "BIGGER DREAMS. HIGHER LEVELS."
 
 ---
@@ -44,17 +44,18 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | Role | Current placeholder | Search strings | Founder's name |
 |---|---|---|---|
 | Hero #18 | **Reyo** (founder's choice, 2026-11-29; set, not a placeholder; say REY-oh) | `REYO`, `Reyo` | Reyo |
-| Rival captain #1 | Vale | `VALE`, `Vale` | ________ |
-| Coach / mentor | Coach Hollis | `COACH HOLLIS`, `HOLLIS`, `Hollis` | ________ |
-| Hero's team | **BunnyGang** (founder's choice, 2026-11-29; set, not a placeholder) | `BunnyGang` | BunnyGang |
-| Rival team | Frostline Hares | `Frostline` | ________ |
+| Rival captain #1 | **Severin**, "the Chief" (founder adopted the Council pick, 2026-11-29; was Vale) | `SEVERIN`, `Severin` | Severin |
+| Coach / mentor | **Coach Gorrick** (founder adopted the Council pick, 2026-11-29; was Hollis) | `COACH GORRICK`, `GORRICK`, `Gorrick` | Coach Gorrick |
+| Hero's team | **Cinders** (working name; T&S pending; **never in prompts**). BunnyGang retired 2026-11-29 (founder decision). | `Cinders` | Cinders |
+| Rival team | **Highcourt** (**never in prompts**; founder adopted the Council pick, 2026-11-29; was Frostline Hares) | `Highcourt` | Highcourt |
 | City | **Verse Capital** (founder's choice, 2026-11-29; replaces Burrowpeak, earlier Warren City) | `Verse Capital` | Verse Capital |
-| Lower district (street courts) | the Roots | `Roots` (includes the card "FROM THE ROOTS" and Vale's VO line) | ________ |
-| Top arena | the Summit / Summit Arena | `Summit` (includes the card "TO THE SUMMIT") | ________ |
+| Lower district (street courts) | the Roots (still open) | `Roots` (includes the card "FROM THE ROOTS" and Severin's VO line) | ________ |
+| Top arena | the Summit / Summit Arena (still open) | `Summit` (includes the card "TO THE SUMMIT") | ________ |
 
 **Notes on the swap:**
 - **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" (the old placeholder) could have produced a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
-- **Update the reference names too.** Rename the matching Higgsfield character and reference images so the names stay in sync.
+- **Reference names in Higgsfield:** name the new reference stills **Severin** and **Gorrick** when they are created. Don't rename anything already in the founder's Higgsfield account without the founder.
+- **Team names never go into prompts.** Cinders and Highcourt are story names for copy and planning only. Prompts describe kits and crests visually.
 - **Avoid "Warren", "Leporia", "Leporiad" and "Wizard Kings"** in any replacement name. They collide with or sit close to the BunnyVerse NFT game (Section 7.3, item 5).
 
 ---
@@ -78,14 +79,14 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 
 ## 2. Character and world bible (Higgsfield consistency)
 
-The story world and the brand are both **BunnyVerse**. On screen, the brand appears only as the founder's logo on the end card. **The crown is a story motif, not part of the logo:** it appears on the crown-shaped Summit arena and as the small emblem on the BunnyGang jerseys.
+The story world and the brand are both **BunnyVerse**. On screen, the brand appears only as the founder's logo on the end card. **The crown is a story motif, not part of the logo:** it appears on the crown-shaped Summit arena and as the small emblem on the hero's team jerseys.
 
 ### 2.1 How consistency works in Higgsfield
 
 1. **Reyo:** use the founder's **existing Higgsfield Reyo character**. It was built from the teaser's Reyo reference images, so it is the identity source for every Reyo shot. Use whatever character or identity feature the founder used to make it, and check in Higgsfield whether that feature works for video directly or only for images.
 2. **Keyframe first:** for every shot that features a character, first make a **9:16 still keyframe** in Higgsfield using the Reyo character and the keyframe prompt below. Then animate it with **image-to-video** using the video prompt. This is the most reliable way to keep the scar, the number 18 and the wristbands the same across shots. Do it this way for 12 of the 13 shots.
 3. **Text-to-video only** where no character needs to be recognized: Shot 8 (arena crane-down, crowd and teams far away). If the teams drift off-model there, fall back to image-to-video from a keyframe.
-4. **Vale and Hollis don't exist in Higgsfield yet.** Make a reference still for each (front and 3/4, 9:16) from the lock text below. Once the founder approves them, either turn them into Higgsfield characters (check in Higgsfield whether your plan supports more than one) or use them as image references when making keyframes. These stills come first in the credit plan (Section 7.4).
+4. **Severin and Gorrick don't exist in Higgsfield yet.** Make a reference still for each (front and 3/4, 9:16) from the lock text below. Once the founder approves them, either turn them into Higgsfield characters (check in Higgsfield whether your plan supports more than one) or use them as image references when making keyframes. These stills come first in the credit plan (Section 7.4).
 5. **Repeat the lock text in every prompt anyway.** The generator has no memory between clips, and the text backs up the reference image.
 6. **Camera motion:** each shot names its move in plain words, such as "crane up", "dolly in" or "slow motion". If Higgsfield offers a camera-motion preset that matches, select it *and* keep the words in the prompt. If no preset matches, the prompt text does the work. Preset names and availability per model: check in Higgsfield.
 7. **Clip lengths:** generate at **5s or 10s** only. Which video model to use, and whether it supports 10s at 9:16, start/end frames, or a negative-prompt field: check in Higgsfield. If the chosen model caps at 5s, split each 10s shot into two 5s clips, using the last frame of the first clip as the keyframe for the second.
@@ -103,7 +104,7 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 ### 2.4 Hero: #18 "REYO" (set by founder, 2026-11-29)
 
 - **Identity source:** the founder's Higgsfield Reyo character, built from the teaser references.
-- **Role:** a street baller from the Roots who now plays for the BunnyGang, the Verse Capital pro team (founder's team name, 2026-11-29). Swagger on the outside, hunger underneath. He never stops looking up.
+- **Role:** a street baller from the Roots who now plays for the Cinders, the Verse Capital pro team (working team name; T&S pending; never in prompts). Swagger on the outside, hunger underneath. He never stops looking up.
 - **Lock text: body:**
   > REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build
 - **Lock text: arena kit (matches the teaser):**
@@ -118,18 +119,18 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 - **Signature gesture:** one index finger pointed straight up, meaning "higher". This gesture suits a vertical frame because the finger points into the title space.
 - **Roots outfit note:** the Higgsfield Reyo character was built in the jersey. Check that the hoodie keyframes keep his face and ear. If the character doesn't hold up in different clothes, keep him in the jersey under an open hoodie.
 
-### 2.5 Rival captain: #1 "VALE" (PLACEHOLDER: see "Names to fill in")
+### 2.5 Rival captain: #1 "SEVERIN", "the Chief" (set 2026-11-29)
 
-- **Role:** captain of the Frostline Hares (placeholder), the white/blue team from the teaser. Born at the Summit and never had to climb. Calm, precise, contemptuous.
+- **Role:** captain of the Highcourt, the white/blue team from the teaser. Known as "the Chief". Born at the Summit and never had to climb. Calm, precise, contemptuous.
 - **Lock text (final; the founder approved this redesign on 2026-11-28):**
-  > VALE, a rival anthropomorphic hare basketball captain: silver-white fur, long ears with black tips, pale ice-blue eyes, tall and broad-shouldered, calm cold expression, wearing a white jersey with ice-blue trim and an ice-blue number 1, white shorts with ice-blue side stripes, ice-blue unbranded high-top sneakers
+  > SEVERIN, a rival anthropomorphic hare basketball captain: silver-white fur, long ears with black tips, pale ice-blue eyes, tall and broad-shouldered, calm cold expression, wearing a white jersey with ice-blue trim and an ice-blue number 1, white shorts with ice-blue side stripes, ice-blue unbranded high-top sneakers
 - **Whole rival team:** every rival player is a **silver-white hare with black ear tips**, never the teaser's grey rabbits. This is an IP precaution (Section 7.3, item 1). Grey fur is in the negative prompts for every shot with a rival in it.
 
-### 2.6 Mentor: "COACH HOLLIS" (PLACEHOLDER: see "Names to fill in")
+### 2.6 Mentor: "COACH GORRICK" (set 2026-11-29)
 
 - **Role:** a retired legend who once reached the Summit and came back down to run the Roots court. He speaks in short lines and holds a stopwatch.
 - **Lock text:**
-  > COACH HOLLIS, an old anthropomorphic lop-eared rabbit: grizzled grey-brown fur, long drooping lop ears, white whiskers, heavy brows, round wire glasses, worn burgundy cardigan over a faded T-shirt, silver whistle on a cord, stopwatch in paw
+  > COACH GORRICK, an old anthropomorphic lop-eared rabbit: grizzled grey-brown fur, long drooping lop ears, white whiskers, heavy brows, round wire glasses, worn burgundy cardigan over a faded T-shirt, silver whistle on a cord, stopwatch in paw
 
 ### 2.7 World
 
@@ -140,14 +141,14 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 | **The Summit Arena** | a packed indoor pro basketball arena full of rabbit fans, glossy red-lacquered court with glowing blue boundary lines, deep red stage lights raking down through haze, cool blue rim light, a giant four-sided jumbotron overhead with blank glowing screens |
 | **Training route** | wet stone stair-ramps that zig-zag up between city tiers, neon-lit in rain |
 
-Expansion hooks for later episodes (not in this cut): night markets on the middle tiers, a rooftop 1v1 "ladder" league where each win unlocks the next level, the Frostline training complex at the Summit.
+Expansion hooks for later episodes (not in this cut): night markets on the middle tiers, a rooftop 1v1 "ladder" league where each win unlocks the next level, the Highcourt training complex at the Summit.
 
 ### 2.8 Palette (hex)
 
 | Use | Hex |
 |---|---|
 | Arena stage red | `#D7263D` |
-| Ember accent (BunnyGang team highlights) | `#FF5A36` |
+| Ember accent (hero's team highlights) | `#FF5A36` |
 | Jersey black | `#121212` |
 | Court lacquer red | `#8E1B1B` |
 | Rim light / court-line blue | `#2E8BFF` |
@@ -183,26 +184,37 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 **No text inside generations.** The logos, tagline, cards and labels are all added in the edit.
 
+### 2.11 Optional team crests (only after T&S review)
+
+Test each crest in **one reference still** first, and only after T&S has reviewed it. Crests are described visually; **team names never go into prompts**.
+
+| Team | Crest text to add to the kit description | Extra negatives for that still |
+|---|---|---|
+| Highcourt (rival) | small silver-white marble column emblem between two black-tipped hare ears inside an ice-blue shield on the chest | — |
+| Cinders (hero) | small white crown rising from three small red ember dots on the chest | flames, fire, smoke, sparks |
+
+Until a crest is approved, kits keep the current rule: the hero's team has only a small white crown above #18, and the rival has the number only.
+
 ---
 
 ## 3. Shot list (13 shots, exactly 60.0s, 9:16 master)
 
-"Gen" is what to render (5s or 10s); "Use" is the trim that goes into the cut. **I2V** means a keyframe is made with the Reyo character (or an approved Vale/Hollis reference) and then animated. **T2V** means text-to-video. Everything is 9:16 at draft resolution and 24 fps (check in Higgsfield which frame rates are available).
+"Gen" is what to render (5s or 10s); "Use" is the trim that goes into the cut. **I2V** means a keyframe is made with the Reyo character (or an approved Severin/Gorrick reference) and then animated. **T2V** means text-to-video. Everything is 9:16 at draft resolution and 24 fps (check in Higgsfield which frame rates are available).
 
 | # | Timecode | Use | Gen | Mode | One line |
 |---|---|---|---|---|---|
 | 1 | 0:00.0–0:02.0 | 2.0s | reuse #11 | — | HOOK: slow-mo dunk from under the rim |
 | 2 | 0:02.0–0:07.0 | 5.0s | 5s | I2V | The Roots at dusk; crane up the tiered city |
 | 3 | 0:07.0–0:12.0 | 5.0s | 5s | I2V | Close-up of the scarred ear; Reyo looks up at the Summit |
-| 4 | 0:12.0–0:17.0 | 5.0s | 5s | I2V | Coach Hollis steps into the streetlight and passes the ball |
+| 4 | 0:12.0–0:17.0 | 5.0s | 5s | I2V | Coach Gorrick steps into the streetlight and passes the ball |
 | 5 | 0:17.0–0:20.5 | 3.5s | 5s | I2V | Rain sprint up the stair-ramps |
-| 6 | 0:20.5–0:24.0 | 3.5s | 5s | I2V | Night dribble drill; Hollis clicks the stopwatch |
-| 7 | 0:24.0–0:29.0 | 5.0s | 5s | I2V | Vale walks out of the tunnel in ice-blue light |
+| 6 | 0:20.5–0:24.0 | 3.5s | 5s | I2V | Night dribble drill; Gorrick clicks the stopwatch |
+| 7 | 0:24.0–0:29.0 | 5.0s | 5s | I2V | Severin walks out of the tunnel in ice-blue light |
 | 8 | 0:29.0–0:34.0 | 5.0s | 5s | T2V | Arena reveal: jumbotron down to court (BEAT DROP) |
 | 9 | 0:34.0–0:38.0 | 4.0s | 5s | I2V | Tip-off |
 | 10 | 0:38.0–0:44.0 | 6.0s | 10s | I2V | Low tracking crossover; the defender stumbles |
-| 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Vale; buzzer |
-| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | BunnyGang teammates line up behind Reyo |
+| 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Severin; buzzer |
+| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | Teammates line up behind Reyo |
 | 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Reyo points up; BunnyVerse logo end card |
 
 **Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Variations and retakes are limited by the credit plan in Section 7.4. Where possible, make a variation by changing the keyframe rather than re-rolling the video, after checking the cost of each in Higgsfield.
@@ -249,16 +261,16 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 4 — 0:12.0–0:17.0 (5.0s)
 
-- **Description:** Coach Hollis steps from shadow into the streetlight and chest-passes the ball toward the camera. Reyo's paws catch it as they enter the bottom of the frame.
-- **Vertical framing:** Hollis is framed from the waist up in the centre with headroom for his lop ears. The catch happens at around y=1300, inside the safe band.
+- **Description:** Coach Gorrick steps from shadow into the streetlight and chest-passes the ball toward the camera. Reyo's paws catch it as they enter the bottom of the frame.
+- **Vertical framing:** Gorrick is framed from the waist up in the centre with headroom for his lop ears. The catch happens at around y=1300, inside the safe band.
 - **Camera:** static medium shot with subtle handheld, 35mm.
-- **Mode:** I2V from a Hollis keyframe made with the approved Hollis reference.
+- **Mode:** I2V from a Gorrick keyframe made with the approved Gorrick reference.
 - **Keyframe prompt:**
-  > Night on a cracked outdoor street basketball court with chain-link fence. COACH HOLLIS, an old anthropomorphic lop-eared rabbit: grizzled grey-brown fur, long drooping lop ears, white whiskers, heavy brows, round wire glasses, worn burgundy cardigan over a faded T-shirt, silver whistle on a cord, stands half in shadow at the edge of a pool of amber streetlight, holding a basketball, studying the viewer. Teal night fill, light haze, 35mm lens. Vertical 9:16 frame, waist-up, subject centered, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
+  > Night on a cracked outdoor street basketball court with chain-link fence. COACH GORRICK, an old anthropomorphic lop-eared rabbit: grizzled grey-brown fur, long drooping lop ears, white whiskers, heavy brows, round wire glasses, worn burgundy cardigan over a faded T-shirt, silver whistle on a cord, stands half in shadow at the edge of a pool of amber streetlight, holding a basketball, studying the viewer. Teal night fill, light haze, 35mm lens. Vertical 9:16 frame, waist-up, subject centered, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
-  > COACH HOLLIS, the old grey-brown lop-eared rabbit in wire glasses and a burgundy cardigan, steps forward fully into the amber streetlight, pauses, then firmly chest-passes the basketball toward the lens. Tan furry rabbit paws wearing black wristbands with red and white stripes rise into the lower frame and catch it. Camera: static, subtle handheld, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, light haze.
+  > COACH GORRICK, the old grey-brown lop-eared rabbit in wire glasses and a burgundy cardigan, steps forward fully into the amber streetlight, pauses, then firmly chest-passes the basketball toward the lens. Tan furry rabbit paws wearing black wristbands with red and white stripes rise into the lower frame and catch it. Camera: static, subtle handheld, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, light haze.
 - **Negative:** base negative + `young coach, cane, sunglasses, broad smile`
-- **On-screen text:** caption of Hollis's VO line.
+- **On-screen text:** caption of Gorrick's VO line.
 
 ### Shot 5 — 0:17.0–0:20.5 (3.5s)
 
@@ -276,30 +288,30 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 6 — 0:20.5–0:24.0 (3.5s)
 
-- **Description:** montage 2. On the Roots court at night, Reyo runs a fast between-the-legs dribble drill while sweat flies off his fur. Out of focus behind him, Hollis clicks his stopwatch.
-- **Vertical framing:** Reyo is full body in the centre, the cones run toward the camera rather than across the frame, and Hollis stands blurred in the upper background.
+- **Description:** montage 2. On the Roots court at night, Reyo runs a fast between-the-legs dribble drill while sweat flies off his fur. Out of focus behind him, Gorrick clicks his stopwatch.
+- **Vertical framing:** Reyo is full body in the centre, the cones run toward the camera rather than across the frame, and Gorrick stands blurred in the upper background.
 - **Camera:** low dolly back as Reyo advances toward the lens, 35mm. This replaces the side dolly, which wastes space in 9:16.
 - **Mode:** I2V.
 - **Gen:** 5s. **Trim:** use 1.0s–4.5s.
 - **Keyframe prompt:**
-  > Low angle at night on a cracked outdoor street basketball court under amber streetlights. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, dribbling low between his legs at the start of a line of orange cones that leads toward the viewer. In soft focus behind him, COACH HOLLIS, an old lop-eared rabbit with grizzled grey-brown fur, round wire glasses and a burgundy cardigan, holds a stopwatch. Vertical 9:16 frame, subject centered full body, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
+  > Low angle at night on a cracked outdoor street basketball court under amber streetlights. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, dribbling low between his legs at the start of a line of orange cones that leads toward the viewer. In soft focus behind him, COACH GORRICK, an old lop-eared rabbit with grizzled grey-brown fur, round wire glasses and a burgundy cardigan, holds a stopwatch. Vertical 9:16 frame, subject centered full body, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
-  > REYO, the tan rabbit with the stitched right ear in a charcoal hoodie and striped wristbands, attacks the line of cones toward the camera with a lightning between-the-legs dribble, sweat droplets flying off his fur in the streetlight. Behind him, COACH HOLLIS, the old lop-eared rabbit, clicks his stopwatch. Camera: low dolly back, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
+  > REYO, the tan rabbit with the stitched right ear in a charcoal hoodie and striped wristbands, attacks the line of cones toward the camera with a lightning between-the-legs dribble, sweat droplets flying off his fur in the streetlight. Behind him, COACH GORRICK, the old lop-eared rabbit, clicks his stopwatch. Camera: low dolly back, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
 - **Negative:** base negative + `multiple basketballs, ball passing through body`
 - **On-screen text:** caption of Reyo's VO reply.
 
 ### Shot 7 — 0:24.0–0:29.0 (5.0s)
 
-- **Description:** cut to cold blue. Vale walks out of the players' tunnel toward camera, backlit, with his teammates silhouetted behind him. He stops and tilts his head slightly, unimpressed.
-- **Vertical framing:** the tunnel is a symmetric vertical rectangle. Vale is centred from the knees up when he stops, with his ear tips around y=300.
+- **Description:** cut to cold blue. Severin walks out of the players' tunnel toward camera, backlit, with his teammates silhouetted behind him. He stops and tilts his head slightly, unimpressed.
+- **Vertical framing:** the tunnel is a symmetric vertical rectangle. Severin is centred from the knees up when he stops, with his ear tips around y=300.
 - **Camera:** slow dolly back, 50mm.
-- **Mode:** I2V from the approved Vale reference.
+- **Mode:** I2V from the approved Severin reference.
 - **Keyframe prompt:**
-  > Symmetric view down a concrete players' tunnel leading to a bright arena. VALE, a rival anthropomorphic hare basketball captain: silver-white fur, long ears with black tips, pale ice-blue eyes, tall and broad-shouldered, calm cold expression, wearing a white jersey with ice-blue trim and an ice-blue number 1, white shorts with ice-blue side stripes, ice-blue unbranded high-top sneakers, walking toward the viewer, strong ice-blue backlight and haze, teammates in matching white kits as silhouettes behind him. Vertical 9:16 frame, subject centered, generous headroom above the ear tips. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Symmetric view down a concrete players' tunnel leading to a bright arena. SEVERIN, a rival anthropomorphic hare basketball captain: silver-white fur, long ears with black tips, pale ice-blue eyes, tall and broad-shouldered, calm cold expression, wearing a white jersey with ice-blue trim and an ice-blue number 1, white shorts with ice-blue side stripes, ice-blue unbranded high-top sneakers, walking toward the viewer, strong ice-blue backlight and haze, teammates in matching white kits as silhouettes behind him. Vertical 9:16 frame, subject centered, generous headroom above the ear tips. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > VALE, the tall silver-white hare with black-tipped ears in the white number 1 jersey with ice-blue trim, walks slowly toward camera out of the hazy ice-blue tunnel light, stops, and tilts his head slightly, unimpressed. Silhouetted teammates behind him. Camera: slow dolly back, 50mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
+  > SEVERIN, the tall silver-white hare with black-tipped ears in the white number 1 jersey with ice-blue trim, walks slowly toward camera out of the hazy ice-blue tunnel light, stops, and tilts his head slightly, unimpressed. Silhouetted teammates behind him. Camera: slow dolly back, 50mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `grey fur, brown fur, white gloves, smiling, red lighting`
-- **On-screen text:** card **"TO THE SUMMIT"** 0:25.0–0:28.0. The optional name tag "VALE · #1" waits until names are locked.
+- **On-screen text:** card **"TO THE SUMMIT"** 0:25.0–0:28.0. The optional name tag "SEVERIN · #1" stays optional and is used only after T&S review.
 
 ### Shot 8 — 0:29.0–0:34.0 (5.0s) — BEAT DROP at 0:29.0
 
@@ -314,15 +326,15 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 9 — 0:34.0–0:38.0 (4.0s)
 
-- **Description:** tip-off at centre court. Reyo and Vale leap for the jump ball and Reyo taps it away first.
+- **Description:** tip-off at centre court. Reyo and Severin leap for the jump ball and Reyo taps it away first.
 - **Vertical framing:** a low angle looking up, with both players stacked in the centre column and the ball at the top-middle (around y=350).
 - **Camera:** low angle with a slight dolly in, 24mm.
-- **Mode:** I2V. The keyframe has both characters, so use the Reyo character plus the Vale reference.
+- **Mode:** I2V. The keyframe has both characters, so use the Reyo character plus the Severin reference.
 - **Gen:** 5s. **Trim:** use 0.5s–4.5s.
 - **Keyframe prompt:**
-  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing SEVERIN, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > REYO, the tan rabbit number 18 with the stitched right ear, and VALE, the silver-white hare number 1, leap for the tip-off. Reyo reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
+  > REYO, the tan rabbit number 18 with the stitched right ear, and SEVERIN, the silver-white hare number 1, leap for the tip-off. Reyo reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `human referee, two balls, characters merging, grey fur on rival`
 - **On-screen text:** none.
 
@@ -342,21 +354,21 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 11 — 0:44.0–0:50.0 (6.0s) — dunk, buzzer at 0:48.5
 
-- **Description:** matches the teaser dunk. Reyo takes off and rises over Vale. The camera is under the rim, in slow motion. He hammers it down, the rim shakes, the buzzer sounds, and the crowd erupts.
-- **Vertical framing:** this is the best moment in the trailer for vertical. The hoop is at the top-centre (y around 350–650), Reyo rises up the centre column, and Vale's arm reaches in from the lower side.
+- **Description:** matches the teaser dunk. Reyo takes off and rises over Severin. The camera is under the rim, in slow motion. He hammers it down, the rim shakes, the buzzer sounds, and the crowd erupts.
+- **Vertical framing:** this is the best moment in the trailer for vertical. The hoop is at the top-centre (y around 350–650), Reyo rises up the centre column, and Severin's arm reaches in from the lower side.
 - **Camera:** extreme low angle under the rim, 18mm, with a speed ramp from real time into slow motion at takeoff and back to real time on impact. Apply the ramp in the edit. Higgsfield may offer a slow-motion style; check in Higgsfield.
 - **Mode:** I2V.
 - **Gen:** 10s. **Trim:** use 1.5s–7.5s. Its peak 2s also becomes Shot 1. If the model caps at 5s, make two clips: takeoff, then a second clip from the takeoff clip's last frame for the slam.
 - **Keyframe prompt:**
-  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Reyo centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, SEVERIN, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Reyo centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > Slow motion. REYO, the tan rabbit number 18 with the stitched right ear, soars over VALE, the silver-white hare number 1, who leaps to block and misses. Reyo slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
+  > Slow motion. REYO, the tan rabbit number 18 with the stitched right ear, soars over SEVERIN, the silver-white hare number 1, who leaps to block and misses. Reyo slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Negative:** base negative + `ball missing the hoop, broken backboard, glass shards, readable scoreboard, grey fur on rival`
 - **On-screen text:** none.
 
 ### Shot 12 — 0:50.0–0:54.0 (4.0s)
 
-- **Description:** matches the teaser lineup, rebuilt for vertical. Reyo walks toward the camera with BunnyGang teammates falling in close behind him, stacked in depth rather than side by side. A Frostline player is blurred in the background.
+- **Description:** matches the teaser lineup, rebuilt for vertical. Reyo walks toward the camera with his teammates falling in close behind him, stacked in depth rather than side by side. A Highcourt player is blurred in the background.
 - **Vertical framing:** Reyo is centred, framed from the knees up. Teammates sit over each shoulder in depth.
 - **Camera:** slow dolly back, 35mm, at chest height.
 - **Mode:** I2V.
@@ -389,7 +401,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
     - After that, a slow glint idles until 1:00.
   - **Logo size and position:** about **900px wide** (about 450px tall at the file's 2:1 ratio), centred horizontally (x about 90–990). Top at about y=300, so the ear tips sit near y=300 and the base near y=750.
   - **From 0:56.5:** the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked white line under the logo, at y about 780–840.
-  - From 0:58.0: **"Follow @bunny___gang"** and **"AI-generated animation"** at y about 1150–1400.
+  - From 0:58.0: **"CHAPTER 1 · COMING SOON"** and **"AI-generated animation"** at y about 1150–1400. No handle.
 - **Logo file:** use the **founder's logo file** (transparent PNG, 1774x887, RGBA). It is a separate brand's asset. **Don't copy it into this repo**; the editor gets it directly from the founder.
   - The animated reveal needs the swoosh, ball, ears and the two words on separate layers. Ask the founder for a layered source file if one exists. Otherwise the editor cuts mattes from the flat PNG. The fallback is a simple scale-in punch with a light flash and glint sweep.
   - Don't ask the video generator to render the logo in-shot.
@@ -407,9 +419,9 @@ The VO is sparse so the trailer works muted, and every line is captioned. All vo
 |---|---|---|
 | 0:03.0–0:06.0 | REYO | "Down here, they tell you to keep your ears low." |
 | 0:08.0–0:11.0 | REYO | "Mine never listened." |
-| 0:12.5–0:16.0 | HOLLIS | "Every level up costs something, kid. You ready to pay?" |
+| 0:12.5–0:16.0 | GORRICK | "Every level up costs something, kid. You ready to pay?" |
 | 0:21.5–0:23.0 | REYO (out of breath) | "Every day." |
-| 0:25.0–0:28.0 | VALE | "Nobody climbs this high from the Roots." |
+| 0:25.0–0:28.0 | SEVERIN | "Nobody climbs this high from the Roots." |
 | 0:29.0–0:44.0 | — | No VO. Music and crowd carry the arena section. |
 | 0:50.5–0:53.0 | REYO | "Watch me." |
 | 0:56.5–0:59.0 | REYO (closing line, over the BunnyVerse logo card) | "Bigger dreams. Higher levels." |
@@ -421,15 +433,15 @@ I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rey
 - Create each character with **Voice Design** (voice from a text description, below). It's your own voice and can't be pulled. Don't use Voice Library/community voices for recurring characters, and don't clone anyone.
 - Generate final lines on a non-beta model. Save the voice ID, plan screenshot and the terms page (PDF) in the project folder.
 
-**Saved voices:** REYO = ElevenLabs voice **"Reyo (BunnyVerse #18)"**, voice ID `h2oVQKM3hVvQuSLCpoqy` (Voice Design, model eleven_ttv_v3, preview 3 of 3, chosen by founder 2026-11-29; Creator plan). HOLLIS = **"Coach (BunnyVerse)"**, voice ID `78u0aO7lq5veicfcqXG0` (preview 3 of 3). VALE = **"Rival Captain (BunnyVerse)"**, voice ID `hivnDOFKSuoeqBVIkQPs` (preview 2 of 3). Both Voice Design, eleven_ttv_v3, chosen by founder 2026-11-29; character names are still placeholders.
+**Saved voices:** REYO = ElevenLabs voice **"Reyo (BunnyVerse #18)"**, voice ID `h2oVQKM3hVvQuSLCpoqy` (Voice Design, model eleven_ttv_v3, preview 3 of 3, chosen by founder 2026-11-29; Creator plan). GORRICK = **"Coach (BunnyVerse)"**, voice ID `78u0aO7lq5veicfcqXG0` (preview 3 of 3). SEVERIN = **"Rival Captain (BunnyVerse)"**, voice ID `hivnDOFKSuoeqBVIkQPs` (preview 2 of 3). Both Voice Design, eleven_ttv_v3, chosen by founder 2026-11-29; character names are now set (Gorrick, Severin). **The voice IDs and the saved voice names "Coach (BunnyVerse)" and "Rival Captain (BunnyVerse)" stay unchanged.**
 
 **Voice-design brief (paste one description per voice into ElevenLabs Voice Design):**
 
 | Voice | Age / character | Tone | Pace | Mic feel |
 |---|---|---|---|---|
 | **REYO** | Young adult, early 20s, male-coded | Low-mid register with a light rasp. Confident and contained; hungry underneath, never shouting. A hint of a smile on "Watch me." | Measured, about 2.3 words per second, with a short pause before the last word of a line | Close-mic and intimate: dry, very little room sound, audible breath. On "Every day." the breath is heavy, as if mid-sprint. |
-| **HOLLIS** | Elderly, 70s, male-coded | Deep and gravelly; warm under the gruffness; worn but certain | Slow, about 1.8 words per second, with a beat after "kid" | Close-mic with a faint night-outdoor air. The mixer can add a light street ambience. |
-| **VALE** | Late 20s, male-coded | Smooth and cool with precise diction. Quiet, never raises his voice; mild contempt. | Unhurried, about 2 words per second, with a clipped finish | Medium-close. The mixer adds a short concrete-tunnel reverb. |
+| **GORRICK** | Elderly, 70s, male-coded | Deep and gravelly; warm under the gruffness; worn but certain | Slow, about 1.8 words per second, with a beat after "kid" | Close-mic with a faint night-outdoor air. The mixer can add a light street ambience. |
+| **SEVERIN** | Late 20s, male-coded | Smooth and cool with precise diction. Quiet, never raises his voice; mild contempt. | Unhurried, about 2 words per second, with a clipped finish | Medium-close. The mixer adds a short concrete-tunnel reverb. |
 
 **Voice rules:**
 - Design each voice from the description only. **Don't clone, reference or name any real actor, athlete or public figure**, including prompts like "sounds like ...".
@@ -462,14 +474,14 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | Time | Text | Position (1080x1920) |
 |---|---|---|
 | 0:00–0:03 | **AI-generated animation** (small, white at 80% opacity) | Top-left inside the safe band, around x=200, y=240 |
-| 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when the follow line uses that space |
+| 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when "CHAPTER 1 · COMING SOON" uses that space |
 | 0:04.0–0:06.5 | **FROM THE ROOTS** | y around 1150–1300 |
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
 | 0:55.0–1:00 | **BunnyVerse logo** (founder's logo file), animated reveal 0:55.0–0:56.4 | About 900px wide, centred, y about 300–750 (720px fallback) |
 | 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 780–840 |
-| 0:58.0–1:00 | **Follow @bunny___gang** · **AI-generated animation** | y around 1150–1400 |
+| 0:58.0–1:00 | **CHAPTER 1 · COMING SOON** · **AI-generated animation** | y around 1150–1400 |
 
-The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The follow line is temporary; see the handle note in Section 6.
+The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The end card carries no handle; see Section 6. "COMING SOON" is a public commitment: T&S reviews it, and the founder confirms Chapter 1 is a real plan. If it isn't, use the Council's softer fallback (e.g. "BUNNYVERSE · MORE SOON").
 
 ---
 
@@ -486,7 +498,7 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
   - Cards and captions: y about 1150–1400.
   - Faces and ball: the middle of the band.
 - **Bottom of the frame:** the lowest 500px is covered by the caption, music and CTA stack on all three apps. The vertical composition lock keeps that area to floor or background only.
-- **Right edge:** the right 180px is covered by the like/comment/share rail. Keep Vale's arm in Shot 11 and the defender in Shot 10 entering from the **left** where possible.
+- **Right edge:** the right 180px is covered by the like/comment/share rail. Keep Severin's arm in Shot 11 and the defender in Shot 10 entering from the **left** where possible.
 - Check the final cut against a safe-zone overlay before posting, because app UIs change.
 
 ### 5.2 15s cutdown (9:16)
@@ -496,10 +508,10 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
 | 0:00.0–0:02.0 | Shot 1 | Hook dunk with the AI label |
 | 0:02.0–0:04.0 | Shot 3 (last 2s) | Scarred ear, looks up. Caption "FROM THE ROOTS" |
 | 0:04.0–0:05.5 | Shot 6 (1.5s) | Drill, on the beat |
-| 0:05.5–0:07.0 | Shot 7 (1.5s) | Vale's head tilt. Caption "TO THE SUMMIT" |
+| 0:05.5–0:07.0 | Shot 7 (1.5s) | Severin's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BunnyVerse logo** with a compressed reveal (swoosh and ball 0:12.0–0:12.3, words lock at 0:12.5, ears pop 0:12.5–0:12.8). Tagline from 0:12.8; "Follow @bunny___gang" and the AI label from 0:13.5. Same size and position as the 60s card. |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BunnyVerse logo** with a compressed reveal (swoosh and ball 0:12.0–0:12.3, words lock at 0:12.5, ears pop 0:12.5–0:12.8). Tagline from 0:12.8; "CHAPTER 1 · COMING SOON" and the AI label from 0:13.5. Same size and position as the 60s card. |
 
 VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the logo hit at 0:12.5. The cutdown reuses the 60s renders and costs no extra credits.
 
@@ -508,7 +520,7 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
 - **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
 - **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Reyo character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
-- The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and the follow line and AI label below.
+- The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and "CHAPTER 1 · COMING SOON" and the AI label below.
 
 ---
 
@@ -517,16 +529,15 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 **Caption:**
 > From the Roots to the Summit. #18 is coming.
 > BunnyVerse. Bigger dreams. Higher levels.
-> Follow @bunny___gang.
 > AI-generated animation.
 
 **Hashtags (8):** `#BunnyVerse #AIAnimation #AIVideo #AIGenerated #3DAnimation #AnimatedSeries #BasketballAnimation #Trailer`
-(Don't use league, team or player hashtags. Don't use #BunnyGang or #Bunnygang.)
+(Don't use league, team or player hashtags. Don't use #BunnyGang or #Bunnygang. No team-name hashtags: no #Cinders, no #Highcourt.)
 
 **Pinned comment CTA:**
-> Reyo or Vale? Pick a side. Follow @bunny___gang for Chapter 1.
+> Reyo or Severin? Pick a side. Chapter 1 is coming.
 
-**Handle note:** `@bunny___gang` is the founder's current Instagram and stays for now. It still contains "gang", which overlaps the registered BUNNY GANG mark. Move to a BunnyVerse handle (`[BUNNYVERSE HANDLE]`) once the attorney clears the name, then update the end card, the 15s cut, the caption and the pinned comment in one pass.
+**Handle note:** no handle appears in any copy (end card, 15s cut, caption, pinned comment) until the attorney clears a destination. **Publishing is held** until the attorney answers whether the trailer can be posted from `@bunny___gang`, and T&S gives its gate-10 verdict (Section 7.1).
 
 On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-generated", Meta "AI info", YouTube "Altered or synthetic content". These are animated characters and probably exempt in places, but our rule is to label anyway.
 
@@ -536,15 +547,15 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ### 7.1 Gates (in order)
 
-1. [ ] **Founder supplies names** (Section 8).
-   - Video generation can start with the placeholders, because names in prompts are only labels.
-   - Names must be swapped in before AI voice generation and before final captions.
-   - The follow line uses `@bunny___gang` for now. Switch it to `[BUNNYVERSE HANDLE]` once the attorney clears the name (Section 6).
+1. [x] **Founder supplied names** (2026-11-29; Section 0, decision 6).
+   - Cinders and Highcourt never go into prompts.
+   - Names are supplied (Section 0, decision 6); only "the Roots" and "the Summit" remain open.
+   - **No handle anywhere** in the trailer or copy until the attorney clears one (Section 6).
 2. [ ] **T&S reviews this script** for the IP items in 7.3, and checks that the founder's Higgsfield plan allows commercial use, *before* any generation.
 3. [ ] **Budget approved: a cap of about 350 Higgsfield credits** for this trailer (founder, 2026-11-28).
    - Spend follows the credit plan in 7.4.
    - Stop and check with the founder before going over 350, or as soon as the plan won't fit.
-4. [ ] **Reference stills first:** make the Vale and Hollis references within the cap. **The founder approves those references** before any keyframes use them.
+4. [ ] **Reference stills first:** make the Severin and Gorrick references within the cap. **The founder approves those references** before any keyframes use them.
 5. [ ] Hero keyframes, then the draft video pass at draft resolution, 9:16. Media Studio reviews **every clip end to end** for:
    - character drift (scar side, number 18, wristbands, **rival fur is silver-white, never grey**);
    - extra limbs or paws, flicker, stray text or logos, and any rabbit-head emblem;
@@ -557,7 +568,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 9. [ ] **Founder's logo file is in hand** (transparent PNG, 1774x887). Get the layered source if one exists. Don't commit it to this repo. Final edit:
    - labels, captions and a safe-zone overlay check;
    - exports for the 9:16 master and the 15s cutdown (plus the optional 16:9).
-10. [ ] **T&S pre-publish verdict** (CLEAR / CLEAR WITH CHANGES / BLOCKED), then **the founder approves publishing.**
+10. [ ] **T&S pre-publish verdict** (CLEAR / CLEAR WITH CHANGES / BLOCKED) **and the attorney's answer on posting from @bunny___gang**, then **the founder approves publishing.** Publishing is held until both are in.
 11. [ ] Publish with the platform AI toggles on and the on-screen label present.
 
 ### 7.2 Per-clip status
@@ -574,7 +585,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - T&S still reviews the overall concept.
 2. **Red/black kit compared with a real NBA team.** A black jersey with red trim and red numbers on a red-themed court resembles a real NBA franchise's colour identity.
    - Don't copy any real team's striping, pinstripes, wordmark style or animal-head logo.
-   - The BunnyGang chest mark is only a small white crown above #18. No team-name lettering (item 10).
+   - The hero's team chest mark is only a small white crown above #18. No team-name lettering (item 10).
    - Prompts say "unbranded" and the negatives block team logos.
 3. **Rabbit-head emblem on the teaser's jumbotron** (and possibly at centre court). A rabbit-head silhouette mark could be confused with a well-known adult-entertainment brand's rabbit logo.
    - Shot 8's negatives block it.
@@ -594,7 +605,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - **Shared lead word.** "BunnyVerse" shares its lead word with the registered BUNNY GANG mark, whose owner enforces it. Section 3A rates the risk of a "BUNNY-" family argument in classes 9/25/41 as low to moderate.
    - **Story overlap.** Story names have been moved away from the BunnyVerse game: "Warren City" became "Verse Capital" (via the interim "Burrowpeak"), and "Leporia" is not used (it sits near that game's "Leporiad").
    - **Recommendation: attorney review before merch, any trademark filing or paid promotion** under BunnyVerse. Organic posting is the founder's call, with this risk on record.
-   - The social handle `@bunny___gang` still contains "gang". Move to `[BUNNYVERSE HANDLE]` once the name is cleared (Section 6). Check handle availability manually.
+   - **No handle in the trailer** or its copy. Posting from `@bunny___gang` is held for the attorney's answer (Section 6, gate 10).
 6. **Teaser, Reyo character and teaser audio:** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use of these outputs, and of new generations made from them.
    - Re-check if the plan or Higgsfield's terms change before publishing.
@@ -604,12 +615,11 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - The founder confirms the voice tool's commercial-use licence (4.1).
    - Any new music is founder-made on Higgsfield or licensed, with no sound-alikes.
 9. **Disclosure.** T&S signs off on the "AI-generated animation" label wording.
-10. **"BunnyGang" as the in-story team name (T&S note).** It overlaps the registered **BUNNY GANG** mark (Reg. 6542666, classes 9/25/41), which its owner enforces. Using the name in-story in the trailer is the founder's call. Rules:
-    - **Don't print "BunnyGang" as a wordmark on jerseys** in any way that could read as merch. Generation prompts keep jersey text generic: only the small crown and #18, with team-name lettering in the negatives.
-    - **Don't sell BunnyGang-branded goods.**
-    - **Don't use #BunnyGang** (Section 6).
-    - **Get attorney review before any merch or paid promotion** that features the team name.
-    - The name may appear in VO or captions only as story dialogue; none of the current lines use it.
+10. **BunnyGang retired as the team name** (founder decision, 2026-11-29). It overlaps the registered **BUNNY GANG** mark (Reg. 6542666, classes 9/25/41), which its owner enforces.
+    - It **must not appear** in prompts, lettering, VO, captions, hashtags or copy.
+    - The hero's team working name is **Cinders** (T&S pending: common word; shares search results with a 2012 mature-rated visual novel). The rival team is **Highcourt** (T&S: resemblance to Harcourt; no real-court satire). Neither ever goes into prompts.
+    - **Hard-limits floor, recorded in case the decision is ever reversed:** no "BunnyGang" wordmark on jerseys or anything that reads as merch; no BunnyGang-branded goods; no #BunnyGang; attorney review before any merch or paid promotion featuring the name. Only the attorney contacts the mark owner.
+    - T&S also reviews Severin (Snape, *Venus in Furs*, Severin Films; backup Alban) and Gorrick (Garrick, near-spelling game NPCs; backup Halvard).
 
 ### 7.4 Credit plan (cap: about 350 Higgsfield credits)
 
@@ -619,7 +629,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 | Priority | Step | Assets | Why it comes first |
 |---|---|---|---|
-| 1 | Reference stills | Vale front and 3/4, Hollis front and 3/4 (4 stills) | Every Vale and Hollis keyframe depends on them, and they're the cheapest place to fix a design |
+| 1 | Reference stills | Severin front and 3/4, Gorrick front and 3/4 (4 stills) | Every Severin and Gorrick keyframe depends on them, and they're the cheapest place to fix a design |
 | 2 | Hero keyframes | 9:16 stills for Shots 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13 (11 stills; Shot 8 is text-to-video, Shot 1 reuses 11) | They lock the look before any video spend |
 | 3 | Video clips | Shots 2–13 (12 renders: nine at 5s, three at 10s). Shot 1 is cut from Shot 11, so a 13th render happens only if Shot 11 has no usable peak. | The trailer itself |
 | 4 | Retakes | Failed or weak clips, worst first: identity drift, then anatomy, then motion | Only from what's left |
@@ -642,10 +652,10 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 | # | Shot | Asset | Model (check in Higgsfield) | Credits used | Takes | Status |
 |---|---|---|---|---|---|---|
-| R1 | — | Vale reference, front | | | | Not started |
-| R2 | — | Vale reference, 3/4 | | | | Not started |
-| R3 | — | Hollis reference, front | | | | Not started |
-| R4 | — | Hollis reference, 3/4 | | | | Not started |
+| R1 | — | Severin reference, front | | | | Not started |
+| R2 | — | Severin reference, 3/4 | | | | Not started |
+| R3 | — | Gorrick reference, front | | | | Not started |
+| R4 | — | Gorrick reference, 3/4 | | | | Not started |
 | K2 | 2 | Keyframe (start; optional end) | | | | Not started |
 | K3 | 3 | Keyframe | | | | Not started |
 | K4 | 4 | Keyframe | | | | Not started |
@@ -691,5 +701,5 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ## 8. Open questions for the founder
 
-1. **Names:** what are your names for the hero #18 ("Reyo" stays until you send it), the rival captain #1, the coach, the rival team, the lower district and the top arena? The city (Verse Capital) and the hero's team (BunnyGang) are set. Fill the rest in under "Names to fill in".
+1. **Names:** answered 2026-11-29 (Reyo, Severin, Coach Gorrick, Cinders, Highcourt, Verse Capital). **Still open:** do "the Roots" and "the Summit" keep their names? (If "the Roots" changes, the Cinders backup "Rootcrowns" falls away.)
 2. **BunnyVerse handle:** once the attorney clears BunnyVerse, which handle replaces `@bunny___gang` (`[BUNNYVERSE HANDLE]`) on the end card, the 15s cut, the caption and the pinned comment? (7.3, item 5.)
