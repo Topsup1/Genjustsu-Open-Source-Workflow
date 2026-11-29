@@ -93,7 +93,8 @@ A clear "low risk with these limits" on question 1 is the only thing that should
 
 **Current public footprint.**
 - The founder's Instagram account **@bunny___gang** is active, with followers.
-- An earlier 15-second teaser ended on a "BUNNYVERSE" brush-script title. Whether it has been posted publicly: founder to confirm.
+- An earlier 15-second teaser ended on a "BUNNYVERSE" brush-script title.
+- **Founder confirmed (2026-11-29): the only public item is the Instagram page @bunny___gang.** Nothing else (teaser, logo, trailer, other platforms) has been published. Bring screenshots of the profile, bio and posts to the consult.
 - Nothing has been filed, no merch exists, and no paid promotion has run.
 
 **How the team name is used in the trailer draft.** It is not printed on jerseys (crown emblem and #18 only), not spoken in any VO line, not in captions, and #BunnyGang is not used. The draft end card and caption say "Follow @bunny___gang".

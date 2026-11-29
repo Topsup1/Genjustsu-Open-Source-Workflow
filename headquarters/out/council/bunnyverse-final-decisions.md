@@ -250,7 +250,7 @@ Keeping the name under limits keeps the risk and gives up exactly the uses that 
 2. That the names sound right aloud: Cinders, Highcourt, Gorrick and Severin in the saved Reyo, Coach and Rival Captain voices.
 3. That **Chapter 1 is a real plan.** "COMING SOON" is a public promise. If it isn't, the end card should use a softer line.
 4. Whether **"the Roots"** keeps its name. That decides whether Rootcrowns is the backup.
-5. Whether anything with "bunny gang" or BunnyVerse lettering is **already public** (the 15s teaser, IG posts, bio).
+5. ~~Whether anything is already public~~ **Answered 2026-11-29: only the Instagram page @bunny___gang is public.**
 6. That you'll **hold publishing** until the attorney has answered on the posting account, and that you'll book the consult. Bring a TSDR screenshot of Reg. 6542666.
 7. Whether team names should **ever go on merch**. That decides whether the attorney searches them.
 
