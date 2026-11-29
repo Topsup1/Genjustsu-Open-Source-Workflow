@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-29",
-  "source_note": "Token figures are 'subagent_tokens' as reported by the agent runtime, per run (tokens processed in that run), collected by the Chief of Staff on 2026-11-29. Tokens processed are not billed dollars: the Claude plan limit and USD cost are unknown and no dollar figure is estimated. The Chief of Staff main session is not measurable from inside the session and is not included. Savings figures are estimates, labelled as such.",
+  "source_note": "Token figures are 'subagent_tokens' as reported by the agent runtime, per run (tokens processed in that run), collected by the Chief of Staff on 2026-11-29. Tokens processed are not billed dollars: the Claude plan limit and USD cost are unknown and no dollar figure is estimated. The Chief of Staff main session is not measurable from inside the session and is not included. Savings figures are estimates, labelled as such. Finance & Accounting's own run is not yet known and is not included.",
   "departments": [
     {
       "name": "Trust & Safety",
@@ -19,7 +19,7 @@
         }
       ],
       "total": 150781,
-      "share_pct": 8.1
+      "share_pct": 7.2
     },
     {
       "name": "Growth & Analytics",
@@ -32,7 +32,7 @@
         }
       ],
       "total": 67761,
-      "share_pct": 3.7
+      "share_pct": 3.3
     },
     {
       "name": "Marketing",
@@ -75,44 +75,50 @@
         }
       ],
       "total": 739120,
-      "share_pct": 39.9
+      "share_pct": 35.5
     },
     {
       "name": "Media Studio",
       "runs": [
         {
-          "task": "BunnyVerse trailer script, run 1",
+          "task": "Trailer script, run 1 (fresh)",
           "tokens": 62327,
           "project": "BunnyVerse",
           "resumed": false
         },
         {
-          "task": "Trailer script, resume 1",
+          "task": "Trailer script, run 2 (resume)",
           "tokens": 90120,
           "project": "BunnyVerse",
           "resumed": true
         },
         {
-          "task": "Trailer script, resume 2",
+          "task": "Trailer script, run 3 (resume)",
           "tokens": 124592,
           "project": "BunnyVerse",
           "resumed": true
         },
         {
-          "task": "Trailer script, resume 3",
+          "task": "Trailer script, run 4 (resume)",
           "tokens": 164169,
           "project": "BunnyVerse",
           "resumed": true
         },
         {
-          "task": "Trailer script, resume 4",
+          "task": "Trailer script, run 5 (resume)",
           "tokens": 204140,
+          "project": "BunnyVerse",
+          "resumed": true
+        },
+        {
+          "task": "Trailer script, run 6 (resume): apply Council decisions",
+          "tokens": 233827,
           "project": "BunnyVerse",
           "resumed": true
         }
       ],
-      "total": 645348,
-      "share_pct": 34.9
+      "total": 879175,
+      "share_pct": 42.2
     },
     {
       "name": "Advisory Council",
@@ -131,7 +137,7 @@
         }
       ],
       "total": 171074,
-      "share_pct": 9.2
+      "share_pct": 8.2
     },
     {
       "name": "HQ Monitor",
@@ -144,7 +150,7 @@
         }
       ],
       "total": 63135,
-      "share_pct": 3.4
+      "share_pct": 3.0
     },
     {
       "name": "Web fetch helper (Chief of Staff tooling)",
@@ -172,26 +178,26 @@
       "note": "unknown, not included; not measurable from inside the session"
     }
   ],
-  "total_measured": 1851088,
+  "total_measured": 2084915,
   "total_measured_unit": "tokens",
   "by_project": [
     {
       "project": "TEIN",
       "tokens": 226071,
-      "share_pct": 12.2
+      "share_pct": 10.8
     },
     {
       "project": "BunnyVerse",
-      "tokens": 1548013,
-      "share_pct": 83.6
+      "tokens": 1781840,
+      "share_pct": 85.5
     },
     {
       "project": "HQ setup",
       "tokens": 77004,
-      "share_pct": 4.2
+      "share_pct": 3.7
     }
   ],
-  "resumed_runs_tokens": 868667,
+  "resumed_runs_tokens": 1102494,
   "meters": [
     {
       "name": "ElevenLabs characters",
@@ -256,8 +262,8 @@
   "recommendations": [
     {
       "rank": 1,
-      "title": "Start a fresh agent with a short handoff instead of resuming the same agent a 3rd+ time",
-      "est_savings": "estimate: 290,000-440,000 tokens on a day like 2026-11-29 (about 16-24% of measured)"
+      "title": "Start a fresh agent with a short handoff instead of resuming the same agent more than once",
+      "est_savings": "estimate: 380,000-530,000 tokens on a day like 2026-11-29 (about 18-25% of measured)"
     },
     {
       "rank": 2,
@@ -281,7 +287,7 @@
     },
     {
       "rank": 6,
-      "title": "Measure and trim the fixed per-run startup cost (about 60,000 tokens floor per agent run)",
+      "title": "Measure and trim the fixed per-run startup cost (roughly 60,000-token floor per agent run)",
       "est_savings": "unknown until measured; potentially the largest lever"
     }
   ],

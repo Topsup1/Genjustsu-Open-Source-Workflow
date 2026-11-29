@@ -4,8 +4,21 @@ Maintained by Finance & Accounting. One row per founder-approved budget. Real fi
 
 | Project | Budget | Cap | Unit | Approved | Spent | Remaining | Spent source | Updated |
 |---|---|---|---|---|---|---|---|---|
-| BunnyVerse trailer | Higgsfield generation | ~350 | credits | Founder, 2026-11-28 (decision log) | | | Founder to share Higgsfield usage | 2026-11-29 |
-| BunnyVerse voices | ElevenLabs (Creator plan) | 131,000 | characters / month | Plan already paid by founder | Voice Design previews only (3 rounds); speech not generated yet | | ElevenLabs account usage tool | 2026-11-29 |
+| BunnyVerse trailer | Higgsfield generation | ~350 | credits | Founder, 2026-11-28 (decision log) | | | Founder to share Higgsfield usage. HQ has generated nothing (CoS, 2026-11-29). | 2026-11-29 |
+| BunnyVerse voices | ElevenLabs (Creator plan) | 131,000 | characters / month (resets 2026-12-28) | Plan already paid by founder | 567 (0.43%): 3 Voice Design rounds (359, derived) + 3-line name test on eleven_v4 (208; about $0.038 per ElevenLabs price report). Overage $0. Voice slots 3 of 30. | 130,433 | ElevenLabs connected account, read by CoS 2026-11-29 ~19:03 UTC. Attributed to Media Studio / BunnyVerse. | 2026-11-29 |
+
+Cap check 2026-11-29: ElevenLabs 0.43% (below the 75% alert). Higgsfield can't be checked until the founder shares usage.
+
+## Usage meters (not budgets)
+
+| Meter | Measured | Unit | Source | As of |
+|---|---|---|---|---|
+| HQ agent tokens since HQ start | 2,084,915 across 20 runs (BunnyVerse 85.5%, TEIN 10.8%, HQ setup 3.7%). Excludes the CoS main session and the Finance run (unknown). | tokens processed | Agent runtime per-run reports collected by CoS. See `headquarters/out/finance/token-usage-2026-11-29.md` | 2026-11-29 |
+| Claude plan limit / USD cost | unknown | n/a | Founder to share | 2026-11-29 |
+
+## Proposed weekly token budgets (proposal, NOT approved; founder decides)
+
+Marketing 600,000 · Media Studio 500,000 · HQ Monitor 450,000 · Trust & Safety 300,000 · Growth & Analytics 200,000 · Advisory Council 200,000 · Legal Counsel 200,000 · Product & Engineering 200,000 · Finance & Accounting 150,000 · Business Advisor 150,000 · Community & Partnerships 100,000 · CoS tooling 50,000. Total 3,100,000 tokens/week. Alert at 75%, no new runs without the founder's OK at 100%. Details are in `headquarters/out/finance/token-usage-2026-11-29.md` §4. Move rows into the ledger above only after founder approval.
 
 ## Subscriptions register
 | Tool | Plan | Monthly cost | Renewal | Used for | Owner |
@@ -14,3 +27,4 @@ Maintained by Finance & Accounting. One row per founder-approved budget. Real fi
 | Higgsfield | founder to confirm | | | BunnyVerse video/images | Founder |
 | Enhancor | | | | Genjustsu Seedance generation | Founder |
 | Replicate | | | | Genjustsu Demucs/depth/SAM | Founder |
+| Claude (Anthropic) | founder to confirm | founder to confirm | | All HQ agents (TEIN and BunnyVerse) | Founder |
