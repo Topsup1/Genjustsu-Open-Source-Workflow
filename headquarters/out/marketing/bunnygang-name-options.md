@@ -394,3 +394,135 @@ Web-uniqueness is shown only for the 10 names I scanned (see H3).
 3. If the name goes on merch or a game title, add it to the attorney's search.
 
 Hero-name sources (all accessed 2026-11-29 via search results): https://en.wikipedia.com/wiki/Reo ; https://bakugan.wiki/wiki/Ryo ; https://www.worldanvil.com/w/dalnaes-kaari13/a/zavi-organization ; https://en.wikipedia.org/wiki/Zaviyeh,_Jolfa ; https://en.wikipedia.org/wiki/Kazo ; https://en.wikipedia.com/wiki/Tavo ; https://codamusic.me/artists/tavo-man ; https://www.npmjs.com/package/vexo-analytics ; https://www.cbinsights.com/investor/vexos ; https://zh.moegirl.org.cn/%E6%89%8E%E7%BD%97 ; https://en.wikipedia.org/wiki/Zoro ; https://en.wikipedia.org/wiki/Jalo ; https://en.wikipedia.org/wiki/Rakai ; https://en.wikipedia.org/wiki/Kyro ; https://rawg.io/games/kyro ; https://en.wikipedia.org/wiki/Luis_Royo ; https://royogroup.com/en/us
+
+---
+
+## Rival team name
+
+> **DRAFT - not approved for publishing.** Founder request via the Chief of Staff, 2026-11-29: name the rival team (placeholder "Frostline Hares") in BunnyVerse.
+> **This is a search-crowding check, not trademark clearance.** In-story team names only become a trademark question if they go on merch, a game or a title. If that happens, add the chosen name to the attorney's list.
+> Nothing has been committed, published or claimed.
+
+**World read** (from `headquarters/out/media/bunnyverse-trailer-60s.md`): Verse Capital is a tiered city with street courts at the bottom (the Roots) and a crown-shaped arena at the top (the Summit). The hero is Reyo #18 of BunnyGang (red/black, crown crest), who climbs from the bottom. The rival team are silver-white hares with black ear tips, in white jerseys with ice-blue trim (`#F2F4F7` / `#7FC8FF`). Their captain, Vale #1 (placeholder), was born at the Summit and never had to climb. He's calm, precise and contemptuous. The rival name has to carry **the establishment against the underdog**: inherited against earned, the top of the city against the bottom.
+
+**Reminder (unchanged):** "BunnyGang" as the hero's team is still the registered BUNNY GANG mark (Reg. 6542666, class 41), and its owner enforces it. Choosing a rival name doesn't change that. If BunnyGang is renamed later, the top 3 below still work, because none of them depends on the word "Gang".
+
+### R1. Exclusions applied
+
+- **From the brief:** any real pro or college team name or mascot (NBA, WNBA, NHL, NCAA, European clubs such as Svendborg Rabbits), SDSU Jackrabbits (so no "Jacks"/"Jackrabbits"), Frost/Ice-named teams in real leagues, the teams in the famous rabbit-basketball film, Warren, Leporia/Leporiad, Wizard Kings.
+- **Also out:** "Silvertips" (Everett Silvertips, WHL hockey), "Harriers" (a hound that hunts hares, and a common name for running clubs), "Monarchs" (Sacramento Monarchs, ex-WNBA), "Icecrown" (*World of Warcraft*), "Blizzard" (the games company and its esports), "Crown"/"Kings" (that's BunnyGang's motif), and "Summit" (already the arena's name).
+
+### R2. Candidates (20), scored
+
+Scores are 1-5 each, out of 25:
+- **Dy:** sounds like a dynasty
+- **C:** contrast with BunnyGang (crew against establishment)
+- **A:** chantable and announcer-friendly ("...the Verse Capital ____!")
+- **V:** visual fit with silver-white and ice-blue
+- **U:** uniqueness. For the 8 names I scanned, this reflects the scan in R3. For the rest it's my estimate, marked *est*.
+
+**Lane 1: ice / frost / silver**
+
+| # | Name | Dy | C | A | V | U | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Frostline (Hares) | 3 | 4 | 3 | 5 | 3 *est* | 18 | The current placeholder. Reads as a weather report more than a dynasty, and "Frost" is a common lead word for real teams. |
+| 2 | **Sterlings** | 5 | 5 | 4 | 5 | 3 | **22** | Sterling silver means the purest standard, and "sterling reputation" means old money. Silver-white is right there in the name. |
+| 3 | Argents | 4 | 4 | 3 | 5 | 4 | 20 | Heraldic word for silver. Pronunciation (AR-jent) needs one hearing, and it echoes WoW's Argent Crusade. |
+| 4 | Whiteout | 3 | 4 | 4 | 5 | 2 *est* | 18 | "Whiteout" is already a well-known fan-event term (crowds all in white), so it's crowded. |
+
+**Lane 2: elite / establishment / top of the city**
+
+| # | Name | Dy | C | A | V | U | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 5 | **Highcourt** (said "High Court") | 5 | 5 | 5 | 3 | 5 | **23** | Three meanings at once: the basketball court at the top of the city, the royal court, and the court that passes judgment. Sets up "street court vs. High Court". |
+| 6 | Spires | 4 | 4 | 3 | 4 | 3 *est* | 18 | The towers at the top tier. Clean but generic. |
+| 7 | Pinnacle | 4 | 3 | 3 | 3 | 1 *est* | 14 | Very crowded word across brands and clubs. |
+| 8 | Ascendants | 4 | 4 | 3 | 3 | 3 *est* | 17 | Contradicts the story: they never climbed. |
+
+**Lane 3: hare-specific** (hares are born fast, run in the open, and were never domesticated, unlike "bunnies")
+
+| # | Name | Dy | C | A | V | U | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 9 | Arctics | 3 | 4 | 4 | 5 | 3 | 19 | The Arctic hare really is white with black ear tips, so the name fits the character design exactly. |
+| 10 | Coursers | 3 | 4 | 3 | 3 | 4 *est* | 17 | Plays on court and speed, but "hare coursing" is a blood sport where the hares are the prey. Off-brand. |
+| 11 | Wildhares | 2 | 5 | 3 | 3 | 4 *est* | 17 | Strong "never domesticated" contrast with bunnies, but it reads scrappy rather than dynasty, and the idiom sounds like "wild hair". |
+| 12 | Snowshoes | 2 | 3 | 2 | 5 | 4 *est* | 16 | The snowshoe hare turns white in winter. Sounds like footwear. |
+
+**Lane 4: sharp one-word sports names**
+
+| # | Name | Dy | C | A | V | U | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 13 | Glint | 3 | 4 | 4 | 5 | 1 | 17 | Good singular-noun franchise style, but **Glint Manisa Basket is a Turkish top-flight pro club** (R3). Out under the "no real pro team" rule. |
+| 14 | Quicksilver | 3 | 4 | 4 | 5 | 1 *est* | 17 | Hare speed plus silver, but Marvel's character and the Quiksilver brand own it. |
+| 15 | Rime | 3 | 4 | 3 | 5 | 4 | 19 | Rime is feathery ice, and it's a near-pun on "rim". Many people won't know the word, and it sounds like "rhyme". |
+| 16 | Zenith | 4 | 4 | 4 | 3 | 2 *est* | 17 | Fits "top of the city". The word is crowded among esports orgs and brands. |
+
+**Lane 5: names that set up the rivalry with BunnyGang** (crew against dynasty)
+
+| # | Name | Dy | C | A | V | U | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 17 | **Heirs** | 5 | 5 | 4 | 3 | 4 | **21** | BunnyGang earned it; the Heirs inherited it. Said aloud, it's "airs": putting on airs, and air as in hang time. |
+| 18 | Regents | 5 | 5 | 4 | 3 | 1 | 18 | Great story (a regent holds the throne until the true king comes, and Reyo means "king"). But **the Rockford Regents are an NCAA D3 basketball program** (R3). Out under the brief's rule. |
+| 19 | Highborn | 5 | 5 | 3 | 3 | 3 *est* | 19 | Clear meaning, but it's a stock fantasy and WoW term. |
+| 20 | Dynasty | 5 | 5 | 4 | 2 | 1 *est* | 17 | Too on the nose, and an Overwatch League team was called Seoul Dynasty. |
+
+**Ranking:** Highcourt 23, Sterlings 22, Heirs 21, Argents 20, then Arctics, Rime and Highborn at 19 … Frostline 18. Regents and Glint drop out on real-team collisions.
+
+### R3. Web-crowding scan: top 8 (accessed 2026-11-29 via search-engine results)
+
+**Method:**
+- For each name I searched the exact name with "basketball" and "team", then with "hockey" and "esports" (combined in one query). Where useful, I also ran one plain exact-name search.
+- I read result titles, URLs and snippets only. I didn't open the pages.
+- **No hit in search results doesn't mean the name is free.** Small rec-league and amateur esports teams are poorly indexed.
+
+**Ratings:** **Clear** = no team found. **Light** = only adjacent uses, such as a player handle or a non-sports work. **Medium** = several same-word uses in sport or gaming. **Crowded** = a real pro or college team, or a major gaming org.
+
+| Name | Crowding | What the searches showed | Evidence (accessed 2026-11-29) |
+|---|---|---|---|
+| **Highcourt** | **Clear** | No basketball, hockey or esports team called Highcourt or High Court. Results were generic basketball pages, team-name idea lists, and unrelated hockey esports clubs. The main non-sports meaning is the legal High Court. | [team-name ideas result (generic list)](https://www.nichepursuits.com/basketball-team-name-ideas/) ; [hockey esports result (unrelated)](https://thehockeynews.com/gaming/nhl-esports/chel-community-showcase-team-entourage) |
+| **Sterlings** | **Medium** | No team called "Sterlings". But "Sterling" (singular) is a common school and place name: many high-school programs (one is literally the Sterling *Silver Knights*), an NAIA college listing, and finance firms. **Reputational flag (not from these searches):** "Sterling" is linked with Donald Sterling, the former LA Clippers owner banned by the NBA in 2014. Basketball fans may make that link. | [MaxPreps: Sterling Silver Knights](https://www.maxpreps.com/nj/somerdale/sterling-silver-knights/basketball) ; [Scout Basketball: Sterling (NAIA)](https://scoutbasketball.com/competition/naia-div-i/2023-2024/sterling) |
+| **Heirs** | **Light** | No sports team. One empty esports listing ("Team Heir", Smash Bros., 0 tournaments). The big cultural use is the 2013 K-drama *The Heirs*, about rich heirs at an elite school. That's the same meaning we want, so it helps comprehension, but it shares search results. | [Esports Charts: Team Heir](https://escharts.com/teams/ssb/team-heir) ; [Wikipedia: The Heirs](https://en.wikipedia.org/wiki/The_Heirs) |
+| **Argents** | **Light** | No sports team. Gaming results are dominated by *World of Warcraft*'s Argent Crusade and Argent Dawn factions. There's one inactive "Argent Empire" Fortnite team. | [Esports Charts: Argent Empire](https://escharts.com/teams/fortnite/argent-empire) ; [Warcraft Wiki: Argent Dawn](https://warcraft.wiki.gg/wiki/Agent_Dawn) |
+| **Arctics** | **Medium** | No team called "Arctics". Singular "Arctic" uses: the Montreal-North Arctic (a former Quebec junior "A" hockey team), and esports orgs Arctic Gaming (Spain), G2 Arctic (LoL academy) and RCTIC. | [Wikipedia: Montreal-North Arctic](https://www.wikipedia.com/wiki/Laval_Arctic) ; [Leaguepedia: Arctic Gaming](https://lol.fandom.com/wiki/Arctic_Gaming) |
+| **Rime** | **Light** | No team. "Rime" is a handle used by several esports players and a well-known League of Legends coach and creator. | [Fortnite Esports Wiki: Rime](https://fortnite-esports.fandom.com/wiki/Rime) ; [Dignitas: interview with Rime](https://dignitas.gg/articles/getting-better-at-league-and-understanding-esports-an-interview-with-rime) |
+| **Regents** | **Crowded: out** | The Rockford Regents play NCAA basketball and run a Regents Esports program. There are also several high-school Regents teams and Regent University's Royals. | [Sofascore: Rockford Regents](https://www.sofascore.com/team/basketball/rockford-regents/272109) ; [Rockford: Regents esports](https://rockford.edu/community/studentactivities/esports/valorant) |
+| **Glint** | **Crowded: out** | Glint Manisa Basket, a Turkish Basketbol Süper Ligi pro club (sponsor name). No hockey or esports team found. | [Proballers: Glint Manisa](https://www.proballers.com/basketball/team/13308/glint-manisa/schedule/2023) |
+
+### R4. Top 3
+
+#### #1 Highcourt (said "High Court"; written as one word)
+
+- **Story reason:** the whole trailer is "From the Roots to the Summit". This name turns that into **"from the street court to the High Court"**: the team that rules the top tier and decides who's allowed up.
+- **Arena announcer intro:** *"All rise... for your champions... the Verse Capital Highcourt!"* (In a later episode it can be "Court is in session.")
+- **Jersey / crest idea:** a white marble column (or a pair of columns forming a gate) set between two tall hare ears with black tips. It sits in an ice-blue shield, in silver-white on the white jersey, with an ice-blue number. The arena half of the court could use a pale marble-veined floor graphic when Highcourt is at home. **No lettering in prompts.** Use a crest prompt such as: `small silver-white marble column emblem between two black-tipped hare ears inside an ice-blue shield on the chest`.
+- **Captain pairing:** "Vale" still works. Fans and announcers call him **"the Chief"**, as in Chief Justice. Line: *"Nobody climbs this high from the Roots."* now plays as a verdict. If the founder renames the captain, a short judicial-feeling name fits (e.g. a two-syllable name ending hard). Don't use real judges' names.
+- **Watch-outs:** "High Court" is also a legal institution (mild, and it supports the joke). Earlier in this file "Hare Court" was flagged as close to the publisher name Harcourt. "Highcourt" looks less like it, but T&S should note it.
+
+#### #2 Sterlings
+
+- **Story reason:** sterling is the hallmark of pure silver. They're the flawless old-money standard of Verse Capital, and Reyo is the unrefined ore from the Roots.
+- **Arena announcer intro:** *"Undefeated at the Summit... the pride of the top tier... the Verse Capital STERLINGS!"*
+- **Jersey / crest idea:** a hallmark-stamp crest, a small rounded rectangle "punched" into the chest like a silversmith's mark, with a black-tipped hare's head in profile inside. Silver on white, ice-blue edge. Prompt: `small silver hallmark-stamp emblem with a hare head in profile on the chest`.
+- **Captain pairing:** **"Vale Sterling"** works as a full name, so the team could be "his family's team", which adds the inherited angle. Or keep the team name and the captain separate.
+- **Watch-outs:** medium crowding of the singular "Sterling", and the Donald Sterling association in basketball.
+
+#### #3 Heirs
+
+- **Story reason:** the cleanest statement of the rivalry: **BunnyGang earned everything, and the Heirs were handed everything.** Said aloud, it's also "airs": snobbery, and hang time.
+- **Arena announcer intro:** *"Born at the top, raised to rule... the Verse Capital HEIRS!"*
+- **Jersey / crest idea:** a silver key, the "keys to the city", crossed behind a black-tipped hare ear on an ice-blue roundel. Avoid any crown, so the crown stays BunnyGang's. Prompt: `small silver key emblem crossed with a black-tipped hare ear inside an ice-blue circle on the chest`.
+- **Captain pairing:** "Vale, heir to the Summit". The VO and dialogue can lean on "heir apparent".
+- **Watch-outs:** it's homophone-risky in VO ("airs" or "hares"? Both are on-theme, but test it in the ElevenLabs Vale and announcer voices). The K-drama shares search results.
+
+### R5. Recommendation
+
+**#1: Highcourt.** It has the highest score (23/25) and is the only top-8 name with **clear** search results. It gives the announcer a line no other name can ("All rise..."), and it turns the trailer's existing climb into one rivalry line: **street court vs. High Court**. It also keeps silver-white and ice-blue honest through the marble-column crest, without competing with BunnyGang's crown.
+
+- **Backup:** Sterlings (best visual fit, medium crowding plus the Donald Sterling flag), then Heirs (best story contrast, light crowding).
+- **Drop:** Frostline (weather, not dynasty), Regents and Glint (real teams).
+
+**Knock-on edits once the founder picks (not done; awaiting approval):** in `headquarters/out/media/bunnyverse-trailer-60s.md`, replace `Frostline` in the names table, Section 2.5, the Section 2.7 expansion hook and the Shot 12 description. The team name doesn't appear in any generation prompt (prompts say "silver-white hares in white jerseys with ice-blue trim"), so no prompt or render changes are needed. If a crest is adopted, add the crest phrase to the Vale lock text and the rival-team prompts, and send it to Media Studio for a reference still.
+
+**Approvals needed:** founder (pick). T&S, before public use: Highcourt/Harcourt note, and the Sterling association if picked. Attorney only if the rival name goes on merch or a game.
+
+Rival-name sources (all accessed 2026-11-29 via search-engine results; pages not opened directly): https://www.nichepursuits.com/basketball-team-name-ideas/ ; https://thehockeynews.com/gaming/nhl-esports/chel-community-showcase-team-entourage ; https://www.maxpreps.com/nj/somerdale/sterling-silver-knights/basketball ; https://scoutbasketball.com/competition/naia-div-i/2023-2024/sterling ; https://escharts.com/teams/ssb/team-heir ; https://en.wikipedia.org/wiki/The_Heirs ; https://escharts.com/teams/fortnite/argent-empire ; https://warcraft.wiki.gg/wiki/Agent_Dawn ; https://www.wikipedia.com/wiki/Laval_Arctic ; https://lol.fandom.com/wiki/Arctic_Gaming ; https://fortnite-esports.fandom.com/wiki/Rime ; https://dignitas.gg/articles/getting-better-at-league-and-understanding-esports-an-interview-with-rime ; https://www.sofascore.com/team/basketball/rockford-regents/272109 ; https://rockford.edu/community/studentactivities/esports/valorant ; https://www.proballers.com/basketball/team/13308/glint-manisa/schedule/2023
