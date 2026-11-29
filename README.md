@@ -3,12 +3,7 @@
 </p>
 <p align="center"><a href="https://tein.ai"><strong>Join TEIN AI →</strong></a></p>
 
-<p align="center">
-  <a href="examples/advanced-black-nodes-v8-audio.mp4"><img src="examples/previews/workflow.gif" width="28%" alt="Workflow animation — click for full video with audio" /></a>
-  <a href="examples/1006%20%281%29.mp4"><img src="examples/previews/example-1.gif" width="34%" alt="Example 1 — click for full video with audio" /></a>
-  <a href="examples/1006%20%281%29%283%29.mp4"><img src="examples/previews/example-2.gif" width="34%" alt="Example 2 — click for full video with audio" /></a>
-</p>
-<p align="center"><em>Click any preview to open its full video with audio.</em></p>
+<p align="center"><em>Consented example videos are coming soon.</em></p>
 
 <h1 align="center"> Genjustsu — Open Source Workflow</h1>
 <p align="center">Your scene. New characters.</p>
@@ -49,7 +44,7 @@ The launcher starts a callback-only Quick Tunnel when no custom webhook is confi
 5. Upload your own MP4/MOV, prepare it, inspect the entire mask and prepared video, approve that exact mask, provide your own character references, review the prompt, and create a draft.
 6. When you like the draft, click the 1080p approval button. The completed draft and HD result remain separate; both final previews use source audio.
 
-No local model weights or GPU are needed for the default hosted setup. Python packages and the Rubber Band executable are required locally. No API keys, signed media URLs, or old jobs are included. Four user-selected demonstration videos are included in `examples/`. The bundled TEIN companion artwork is part of the UI.
+No local model weights or GPU are needed for the default hosted setup. Python packages and the Rubber Band executable are required locally. No API keys, signed media URLs, or old jobs are included. The bundled TEIN companion artwork is part of the UI.
 
 ## What happens
 
@@ -92,29 +87,9 @@ Clean installation tested on macOS ARM64 with Python 3.14.6. Thirteen automated 
 
 Share the original clean ZIP, or remove `.env`, `.venv`, `runs`, logs and caches before repackaging. Runs contain private media and provider URLs. Dependencies and hosted models retain their own licenses and service terms. See `THIRD-PARTY.md`.
 
-## Watch the workflow and examples
+## Examples
 
-Animated previews below are silent. Click a preview or its video link to open the full MP4 with audio.
-
-### Workflow walkthrough
-
-[![Animated workflow walkthrough](examples/previews/workflow.gif)](examples/advanced-black-nodes-v8-audio.mp4)
-
-[Watch the full workflow video with audio](examples/advanced-black-nodes-v8-audio.mp4)
-
-### Example 1
-
-[![Animated preview of example 1](examples/previews/example-1.gif)](examples/1006%20%281%29.mp4)
-
-[Watch the full example 1 video](examples/1006%20%281%29.mp4)
-
-### Example 2
-
-[![Animated preview of example 2](examples/previews/example-2.gif)](examples/1006%20%281%29%283%29.mp4)
-
-[Watch the full example 2 video](examples/1006%20%281%29%283%29.mp4)
-
-Previews show up to the first six seconds. See [all example files](examples/README.md). Examples are optional and not needed for setup.
+Consented example videos are coming soon. Every published example will show what was original and what was generated, with written consent from every person whose face or voice appears. Examples are optional and not needed for setup.
 
 ## Before publishing on GitHub
 

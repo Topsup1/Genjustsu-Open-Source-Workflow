@@ -13,7 +13,7 @@ Maintained by the Chief of Staff. One owner per item. Move items between section
 ## Needs founder review
 | Item | Owner | Decision needed |
 |------|-------|-----------------|
-| **URGENT: all 7 media files in `examples/` BLOCKED** (no consent, apparent public figure, third-party footage) | Trust & Safety | Approve removal from repo, README and git history; get legal counsel. See `out/trust-safety/examples-review.md` |
+| ~~URGENT: all 7 media files in `examples/` BLOCKED~~ **Removed 2026-11-29 on PR #1; history purge pending separate approval** (no consent, apparent public figure, third-party footage) | Trust & Safety | Approve removal from repo, README and git history; get legal counsel. See `out/trust-safety/examples-review.md` |
 | Consent & disclosure policy (DRAFT) | Trust & Safety | Approve; provide takedown contact; name record owner. `out/trust-safety/consent-disclosure-policy.md` |
 | Launch plan (DRAFT) | Marketing | Confirm assumptions A1-A8; then Council review. `out/marketing/launch-plan.md` |
 | Bunnyverse 60s trailer script (DRAFT) | Media Studio | Answer 8 open questions; T&S IP review; approve reference-sheet budget. `out/media/bunnyverse-trailer-60s.md` |
