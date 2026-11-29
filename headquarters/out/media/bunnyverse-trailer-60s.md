@@ -1,10 +1,10 @@
-# BUNNYGANG — 60s Social Trailer (Higgsfield generation script, vertical-first)
+# BunnyVerse — 60s Social Trailer (Higgsfield generation script, vertical-first)
 
 > **STATUS: DRAFT - not approved for publishing.**
-> Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised twice the same day with the founder's decisions (Section 0).
+> Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised with the founder's decisions of 2026-11-28 and 2026-11-29 (Section 0).
 > Nothing has been generated, paid for, published or committed. Every clip below is at "script only".
 
-**Brand:** **BUNNYGANG** is the founder's own brand and the only name on screen and in posts. No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card. **"Bunnyverse"** is kept only as the internal name for the story world in this bible (Section 2). It does not appear in the trailer, captions or hashtags.
+**Brand:** **BunnyVerse** (capital B and V) is the founder's own brand (founder decision, 2026-11-29). It replaces the earlier working brand name everywhere. The end card uses the founder's existing BUNNYVERSE lettering from the teaser. No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
 
 **Visual reference:** the founder's 15s teaser (15.07s, 848x478, 16:9, 24 fps, stereo audio). The founder made the teaser, the Rook character, the logo lettering and the audio on Higgsfield. Media Studio has **not** heard the teaser audio, so this document makes no claims about its content.
 Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossover, slow-mo dunk under the rim, team lineup, #18 points up, then the "BUNNYVERSE" brush logo with a crown over the Y and the tagline "BIGGER DREAMS. HIGHER LEVELS."
@@ -13,12 +13,12 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 ---
 
-## 0. Founder decisions applied (2026-11-28)
+## 0. Founder decisions applied (2026-11-28, updated 2026-11-29)
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "Follow @bunny___gang" (founder's Instagram). | Sections 4.3, 5, 6 |
-| 2 | **BUNNYGANG replaces the BUNNYVERSE title completely.** The ending is a single BUNNYGANG card. | Shot 13, Sections 4.3, 5 and 6 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "Follow @bunny___gang" (founder's current Instagram) for now; see the handle note in Section 6. | Sections 4.3, 5, 6 |
+| 2 | **The brand is BunnyVerse** (2026-11-29; this supersedes the 2026-11-28 end-card decision). The ending is a single BUNNYVERSE card using the teaser's existing lettering. | Shot 13, Sections 4.3, 5, 6 and 7 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
@@ -26,11 +26,12 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
 | 8 | **Voiceover is a licensed AI voice: ElevenLabs** (founder, 2026-11-29). | Section 4.1 |
 | 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
+| 10 | **The "Warren City" placeholder is renamed to "Burrowpeak"** (2026-11-29). "Warren" collides with the BunnyVerse NFT game *The Search For Warren*. | Names table, bible, Shot 2, Section 7.3 |
 
 **Ending:**
-- One **BUNNYGANG** card runs 0:55–1:00. It carries the wordmark, the tagline **"BIGGER DREAMS. HIGHER LEVELS."**, the follow line and the AI label.
-- The tagline still fits: it sits as one short line under the wordmark, inside the vertical safe band.
-- The BUNNYVERSE title card has been removed.
+- One **BUNNYVERSE** card runs 0:55–1:00. It uses the founder's existing teaser lettering (brush script, crown over the Y), so **no new wordmark is needed**.
+- The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the follow line and the AI label.
+- The tagline fits as one short line under the logo, inside the vertical safe band. It is set in caps ("BIGGER DREAMS. HIGHER LEVELS."), as in the teaser lockup.
 
 ---
 
@@ -43,15 +44,16 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | Hero #18 | Rook | `ROOK`, `Rook` | ________ |
 | Rival captain #1 | Vale | `VALE`, `Vale` | ________ |
 | Coach / mentor | Coach Hollis | `COACH HOLLIS`, `HOLLIS`, `Hollis` | ________ |
-| Hero's team | Warren City Embers | `Embers` | ________ |
+| Hero's team | Burrowpeak Embers | `Embers` (the city half changes with the city name) | ________ |
 | Rival team | Frostline Hares | `Frostline` | ________ |
-| City | Warren City | `Warren City` | ________ |
+| City | Burrowpeak (replaces "Warren City", 2026-11-29) | `Burrowpeak` | ________ |
 | Lower district (street courts) | the Roots | `Roots` (includes the card "FROM THE ROOTS" and Vale's VO line) | ________ |
 | Top arena | the Summit / Summit Arena | `Summit` (includes the card "TO THE SUMMIT") | ________ |
 
 **Notes on the swap:**
 - **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" could produce a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
 - **Update the reference names too.** Rename the matching Higgsfield character and reference images so the names stay in sync.
+- **Avoid "Warren", "Leporia", "Leporiad" and "Wizard Kings"** in any replacement name. They collide with or sit close to the BunnyVerse NFT game (Section 7.3, item 5).
 
 ---
 
@@ -59,7 +61,7 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 
 **Logline:** A scar-eared street baller from the bottom tier of a vertical rabbit city climbs, level by level, to the arena at the top, where the league's coldest captain is waiting.
 
-**Working theme:** "Bigger dreams. Higher levels." taken literally. Warren City is built in tiers up a cliff. The street courts sit at the bottom (**the Roots**) and the pro arena sits at the top (**the Summit**). The story moves upward, and a vertical frame suits it: crane-ups and tilt-ups read as climbing.
+**Working theme:** "Bigger dreams. Higher levels." taken literally. Burrowpeak is built in tiers up a cliff. The street courts sit at the bottom (**the Roots**) and the pro arena sits at the top (**the Summit**). The story moves upward, and a vertical frame suits it: crane-ups and tilt-ups read as climbing.
 
 **Three-act shape (60s):**
 
@@ -68,13 +70,13 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | **Hook** | 0:00–0:02 | Flash-forward: under-the-rim slow-mo dunk by #18. Stops the scroll before any setup. |
 | **Act 1: Roots** | 0:02–0:17 | Who he is and where he starts. The bottom of the city, the scarred ear, the arena glowing far above, the mentor. |
 | **Act 2: Climb** | 0:17–0:38 | Training montage up the city's levels, the rival's introduction, the arena reveal (beat drop), tip-off. |
-| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BUNNYGANG end card. |
+| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BUNNYVERSE end card. |
 
 ---
 
 ## 2. Character and world bible (Higgsfield consistency)
 
-Internally, this story world is called **the Bunnyverse**. That name is for this bible only; on screen and in posts the brand is **BUNNYGANG**.
+The story world and the brand are both **BunnyVerse**. On screen, the brand appears only as the teaser's BUNNYVERSE logo on the end card.
 
 ### 2.1 How consistency works in Higgsfield
 
@@ -99,7 +101,7 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 ### 2.4 Hero: #18 "ROOK" (PLACEHOLDER: see "Names to fill in")
 
 - **Identity source:** the founder's Higgsfield Rook character, built from the teaser references.
-- **Role:** a street baller from the Roots who now plays for the Warren City Embers (placeholder team name). Swagger on the outside, hunger underneath. He never stops looking up.
+- **Role:** a street baller from the Roots who now plays for the Burrowpeak Embers (placeholder team name). Swagger on the outside, hunger underneath. He never stops looking up.
 - **Lock text: body:**
   > ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build
 - **Lock text: arena kit (matches the teaser):**
@@ -130,8 +132,8 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 
 | Location | Lock text |
 |---|---|
-| **Warren City** | a vertical city of glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, a crown-shaped glass arena glowing red at the very top |
-| **The Roots (street court)** | a cracked outdoor street court at the bottom of Warren City, chain-link fence, chain-net hoop, amber streetlights, teal dusk sky, the tiered city glowing above |
+| **Burrowpeak** | a vertical city of glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, a crown-shaped glass arena glowing red at the very top |
+| **The Roots (street court)** | a cracked outdoor street court at the bottom of Burrowpeak, chain-link fence, chain-net hoop, amber streetlights, teal dusk sky, the tiered city glowing above |
 | **The Summit Arena** | a packed indoor pro basketball arena full of rabbit fans, glossy red-lacquered court with glowing blue boundary lines, deep red stage lights raking down through haze, cool blue rim light, a giant four-sided jumbotron overhead with blank glowing screens |
 | **Training route** | wet stone stair-ramps that zig-zag up between city tiers, neon-lit in rain |
 
@@ -190,7 +192,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 | 10 | 0:38.0–0:44.0 | 6.0s | 10s | I2V | Low tracking crossover; the defender stumbles |
 | 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Vale; buzzer |
 | 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | Embers line up behind Rook |
-| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BUNNYGANG end card |
+| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BUNNYVERSE end card |
 
 **Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Variations and retakes are limited by the credit plan in Section 7.4. Where possible, make a variation by changing the keyframe rather than re-rolling the video, after checking the cost of each in Higgsfield.
 
@@ -217,7 +219,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Keyframe prompt:**
   > Dusk on a cracked outdoor street basketball court at the bottom of a vertical city. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, stands alone mid-shot releasing a jump shot toward a chain-net hoop. Chain-link fence, amber streetlights, teal dusk sky, glowing tiered burrow-towers rising above. Vertical 9:16 frame, subject centered full body, generous headroom, lower quarter of frame kept to empty cracked court. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, light haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Warren City: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
+  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Burrowpeak: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
 - **Negative:** base negative + `daylight, crowds on the street court, cars, readable signs`
 - **On-screen text:** the AI label continues to 0:03. Card **"FROM THE ROOTS"** 0:04.0–0:06.5, centre of the safe band (around y=1150–1300).
 
@@ -355,10 +357,10 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Negative:** base negative + `teammates with number 18, teammates with scarred ears, identical clones, grey rabbit rival`
 - **On-screen text:** caption "Watch me."
 
-### Shot 13 — 0:54.0–1:00.0 (6.0s) — BUNNYGANG end card
+### Shot 13 — 0:54.0–1:00.0 (6.0s) — BUNNYVERSE end card
 
-- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BUNNYGANG card is composited in the edit.
-- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=900–1150). His finger reaches up into clean dark space at y=300–700, where the wordmark sits.
+- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BUNNYVERSE card is composited in the edit.
+- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=900–1150). His finger reaches up into clean dark space at y=300–700, where the logo sits.
 - **Camera:** slow dolly in, 50mm.
 - **Mode:** I2V. The teaser end frame is the best reference for the pose, so build the 9:16 keyframe from the Rook character with that pose.
 - **Gen:** 10s. **Trim:** use 2.0s–8.0s. The point-up lands at about 0:54.5 in the cut and the hold runs under the card. If the model caps at 5s, use 5s and freeze the last 1s under the card.
@@ -367,12 +369,11 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, slowly raises one index finger straight up toward the rafters and holds the pose, breathing hard, as the crowd roars behind him. Camera: slow dolly in, 50mm lens. Vertical 9:16, Rook centered low in frame, clean dark space in the upper third. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, shallow depth of field.
 - **Negative:** base negative + `two fingers, peace sign, fist, rude gesture, title text`
-- **On-screen text: one BUNNYGANG card, 0:55.0–1:00.0:**
-  - From 0:55.0: the **BUNNYGANG** wordmark at y about 300–650, in the founder's brush-script style from the teaser.
-  - From 0:56.5: the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked line under the wordmark, at y about 680–740.
+- **On-screen text: one BUNNYVERSE card, 0:55.0–1:00.0:**
+  - From 0:55.0: the **BUNNYVERSE** logo (founder's existing teaser lettering, crown over the Y) at y about 300–650.
+  - From 0:56.5: the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked line under the logo, at y about 680–740, as in the teaser lockup.
   - From 0:58.0: **"Follow @bunny___gang"** and **"AI-generated animation"** at y about 1150–1400.
-- **Lettering:** the BUNNYGANG lettering doesn't exist yet. The founder makes it on Higgsfield the same way the teaser lettering was made, then it is composited in the edit. Don't ask the video generator to render it in-shot. Whether to keep a crown over one of the letters is the founder's call.
-- **No BUNNYVERSE title card.**
+- **Lettering:** use the founder's existing BUNNYVERSE logo from the teaser. Ask the founder for the clean source file on a transparent background, so it isn't lifted from the 848x478 teaser frame. If no clean file exists, re-export it from Higgsfield at 1080px or wider. It is composited in the edit; don't ask the video generator to render it in-shot.
 
 ---
 
@@ -391,7 +392,7 @@ The VO is sparse so the trailer works muted, and every line is captioned. All vo
 | 0:25.0–0:28.0 | VALE | "Nobody climbs this high from the Roots." |
 | 0:29.0–0:44.0 | — | No VO. Music and crowd carry the arena section. |
 | 0:50.5–0:53.0 | ROOK | "Watch me." |
-| 0:56.5–0:59.0 | ROOK (closing line, over the BUNNYGANG card) | "Bigger dreams. Higher levels." |
+| 0:56.5–0:59.0 | ROOK (closing line, over the BUNNYVERSE card) | "Bigger dreams. Higher levels." |
 
 I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rook's voice for it means only three voices to design and license.
 
@@ -417,7 +418,7 @@ I moved the last line to 0:56.5 so it starts when the tagline appears. Using Roo
 - commercial use on social platforms (TikTok, Instagram/Reels, YouTube/Shorts), including monetized and boosted posts;
 - that the generated voices aren't clones of real people.
 
-Keep a copy or screenshot of the licence terms and plan with the project files. T&S checks it as part of gate 8. Which tool to use is still open; the founder names it when confirming the licence.
+Keep a copy or screenshot of the licence terms and plan with the project files. T&S checks it as part of gate 8. The tool is ElevenLabs (see above).
 
 ### 4.2 Music and SFX direction
 
@@ -432,7 +433,7 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | Arena | 0:29–0:38 | **BEAT DROP at 0:29.0** (full beat, brass stabs) | Crowd swell on the drop, PA reverb, whistle and ball toss at tip-off (0:35) |
 | Action | 0:38–0:44 | Beat continues; 808 slide on the crossover | **Sneaker squeaks 0:39–0:41**, defender thud, crowd "OHHH" (0:42) |
 | Dunk | 0:44–0:50 | Music cuts out at takeoff (0:45.0), leaving heartbeat and breath; **biggest hit on impact 0:46.5** | Rim shake, **buzzer at 0:48.5**, **crowd eruption 0:46.5–0:50** |
-| End card | 0:50–1:00 | Choir and brass outro; **final hit on the BUNNYGANG wordmark slam (0:55.0)**; music ducks under the closing VO line (0:56.5); ring out to 1:00 | Crowd chant under, one logo whoosh |
+| End card | 0:50–1:00 | Choir and brass outro; **final hit on the BUNNYVERSE logo slam (0:55.0)**; music ducks under the closing VO line (0:56.5); ring out to 1:00 | Crowd chant under, one logo whoosh |
 
 ### 4.3 Text cards and labels (all added in the edit, 9:16 positions)
 
@@ -442,11 +443,11 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when the follow line uses that space |
 | 0:04.0–0:06.5 | **FROM THE ROOTS** | y around 1150–1300 |
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
-| 0:55.0–1:00 | **BUNNYGANG** wordmark | y around 300–650 |
+| 0:55.0–1:00 | **BUNNYVERSE** logo (teaser lettering) | y around 300–650 |
 | 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 680–740 |
 | 0:58.0–1:00 | **Follow @bunny___gang** · **AI-generated animation** | y around 1150–1400 |
 
-The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset.
+The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The follow line is temporary; see the handle note in Section 6.
 
 ---
 
@@ -459,7 +460,7 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
   - Keep clear 220px at the top, 500px at the bottom, 180px on the left and 180px on the right.
   - All text and key action goes inside the **720x1200 band from x=180–900, y=220–1420**.
 - **Typical positions:**
-  - Wordmark: y about 300–650. Tagline: y about 680–740.
+  - Logo: y about 300–650. Tagline: y about 680–740.
   - Cards and captions: y about 1150–1400.
   - Faces and ball: the middle of the band.
 - **Bottom of the frame:** the lowest 500px is covered by the caption, music and CTA stack on all three apps. The vertical composition lock keeps that area to floor or background only.
@@ -476,16 +477,16 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
 | 0:05.5–0:07.0 | Shot 7 (1.5s) | Vale's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYGANG** card: wordmark from 0:12.0, tagline from 0:12.8, "Follow @bunny___gang" and the AI label from 0:13.5 |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYVERSE** card: logo from 0:12.0, tagline from 0:12.8, "Follow @bunny___gang" and the AI label from 0:13.5 |
 
-VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the wordmark hit at 0:12.0. The cutdown reuses the 60s renders and costs no extra credits.
+VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the logo hit at 0:12.0. The cutdown reuses the 60s renders and costs no extra credits.
 
 ### 5.3 Optional 16:9 secondary cut (YouTube, X, web)
 
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
 - **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
 - **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Rook character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
-- The 16:9 end card is the same single BUNNYGANG card, with the wordmark and tagline centred and the follow line and AI label below.
+- The 16:9 end card is the same single BUNNYVERSE card, with the logo and tagline centred and the follow line and AI label below.
 
 ---
 
@@ -493,15 +494,17 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 
 **Caption:**
 > From the Roots to the Summit. #18 is coming.
-> BUNNYGANG. Bigger dreams. Higher levels.
+> BunnyVerse. Bigger dreams. Higher levels.
 > Follow @bunny___gang.
 > AI-generated animation.
 
-**Hashtags (8):** `#Bunnygang #AIAnimation #AIVideo #AIGenerated #3DAnimation #AnimatedSeries #BasketballAnimation #Trailer`
-(Don't use league, team or player hashtags. Don't use #Bunnyverse; it's an internal name only.)
+**Hashtags (8):** `#BunnyVerse #AIAnimation #AIVideo #AIGenerated #3DAnimation #AnimatedSeries #BasketballAnimation #Trailer`
+(Don't use league, team or player hashtags. Don't use #BunnyGang or #Bunnygang.)
 
 **Pinned comment CTA:**
 > Rook or Vale? Pick a side. Follow @bunny___gang for Chapter 1.
+
+**Handle note:** `@bunny___gang` is the founder's current Instagram and stays for now. It still contains "gang", which overlaps the registered BUNNY GANG mark. Move to a BunnyVerse handle (`[BUNNYVERSE HANDLE]`) once the attorney clears the name, then update the end card, the 15s cut, the caption and the pinned comment in one pass.
 
 On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-generated", Meta "AI info", YouTube "Altered or synthetic content". These are animated characters and probably exempt in places, but our rule is to label anyway.
 
@@ -511,10 +514,10 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ### 7.1 Gates (in order)
 
-1. [ ] **Founder supplies names and the follow handle/link** (Section 8).
+1. [ ] **Founder supplies names** (Section 8).
    - Video generation can start with the placeholders, because names in prompts are only labels.
    - Names must be swapped in before AI voice generation and before final captions.
-   - The handle must be in place before the end card is final.
+   - The follow line uses `@bunny___gang` for now. Switch it to `[BUNNYVERSE HANDLE]` once the attorney clears the name (Section 6).
 2. [ ] **T&S reviews this script** for the IP items in 7.3, and checks that the founder's Higgsfield plan allows commercial use, *before* any generation.
 3. [ ] **Budget approved: a cap of about 350 Higgsfield credits** for this trailer (founder, 2026-11-28).
    - Spend follows the credit plan in 7.4.
@@ -529,7 +532,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 6. [ ] Rough cut with temp music. **The founder reviews the draft cut.**
 7. [ ] **Founder approves final-resolution (HD) renders per clip.** HD credits come out of the same 350 cap. If HD won't fit, stop and ask the founder.
 8. [ ] **The founder confirms that the AI voice tool's licence** covers commercial use on social platforms (4.1). Music confirmed as founder-created on Higgsfield or licensed. T&S checks both.
-9. [ ] BUNNYGANG wordmark made by the founder. Final edit:
+9. [ ] Founder supplies the clean BUNNYVERSE logo file (teaser lettering). Final edit:
    - labels, captions and a safe-zone overlay check;
    - exports for the 9:16 master and the 15s cutdown (plus the optional 16:9).
 10. [ ] **T&S pre-publish verdict** (CLEAR / CLEAR WITH CHANGES / BLOCKED), then **the founder approves publishing.**
@@ -554,10 +557,20 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 3. **Rabbit-head emblem on the teaser's jumbotron** (and possibly at centre court). A rabbit-head silhouette mark could be confused with a well-known adult-entertainment brand's rabbit logo.
    - Shot 8's negatives block it.
    - Any team or league marks should be designed on purpose, and T&S reviews them.
-4. **BUNNYGANG wordmark lettering (to be made in the style of the teaser lettering):** founder-created on Higgsfield.
+4. **BUNNYVERSE logo lettering (existing teaser lettering, crown over the Y):** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use, including use as a logo or trademark.
-   - If a crown motif is kept, check that it doesn't closely resemble an existing crown mark.
-5. **The "Bunnygang" name** is public-facing and is the priority for a trademark and social-handle search before publishing and before `@bunny___gang` is filled in. "Bunnyverse" is internal-only for now, but search it too if it will ever be used publicly.
+   - Check that the crown-over-the-Y motif doesn't closely resemble an existing crown mark.
+   - The BunnyVerse game below uses "Wizard Kings" royalty language, so the attorney should see the crown motif alongside the name.
+5. **The BunnyVerse name (brand chosen by founder decision, 2026-11-29).** The preliminary knockout in `../marketing/bunnygang-name-options.md`, Section 3A, found **no BUNNYVERSE registration**. It did find **three known prior unregistered users**:
+   - **Psycho Bunny**: its "Bunnyverse" NFT-holder community and shop (apparel and NFT). The newest source found is from 2023; current status unknown.
+   - **The BunnyVerse NFT game developer**: *The Search For Warren* (NFT tower-battle game, "BNV" tokens). Single third-party source; current status unknown.
+   - **A "Bunnyverse" browser game** by Gekonshi on itch.io (HTML5); size unknown.
+
+   Further notes:
+   - **Shared lead word.** "BunnyVerse" shares its lead word with the registered BUNNY GANG mark, whose owner enforces it. Section 3A rates the risk of a "BUNNY-" family argument in classes 9/25/41 as low to moderate.
+   - **Story overlap.** Story names have been moved away from the BunnyVerse game: "Warren City" became "Burrowpeak", and "Leporia" is not used (it sits near that game's "Leporiad").
+   - **Recommendation: attorney review before merch, any trademark filing or paid promotion** under BunnyVerse. Organic posting is the founder's call, with this risk on record.
+   - The social handle `@bunny___gang` still contains "gang". Move to `[BUNNYVERSE HANDLE]` once the name is cleared (Section 6). Check handle availability manually.
 6. **Teaser, Rook character and teaser audio:** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use of these outputs, and of new generations made from them.
    - Re-check if the plan or Higgsfield's terms change before publishing.
@@ -649,4 +662,4 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 ## 8. Open questions for the founder
 
 1. **Names:** what are your names for the hero #18, the rival captain #1, the coach, the hero's team, the rival team, the city, the lower district and the top arena? Fill them in under "Names to fill in".
-2. **Follow handle/link:** what goes in `@bunny___gang` on the end card, the caption and the pinned comment? (Run the "Bunnygang" handle and trademark search first; 7.3, item 5.)
+2. **BunnyVerse handle:** once the attorney clears BunnyVerse, which handle replaces `@bunny___gang` (`[BUNNYVERSE HANDLE]`) on the end card, the 15s cut, the caption and the pinned comment? (7.3, item 5.)
