@@ -14,7 +14,7 @@ Cap check 2026-11-29: ElevenLabs 0.43% (below the 75% alert). Higgsfield can't b
 | Meter | Measured | Unit | Source | As of |
 |---|---|---|---|---|
 | HQ agent tokens since HQ start | 2,084,915 across 20 runs (BunnyVerse 85.5%, TEIN 10.8%, HQ setup 3.7%). Excludes the CoS main session and the Finance run (unknown). | tokens processed | Agent runtime per-run reports collected by CoS. See `headquarters/out/finance/token-usage-2026-11-29.md` | 2026-11-29 |
-| Claude plan limit / USD cost | unknown | n/a | Founder to share | 2026-11-29 |
+| Claude plan limit / USD cost | Claude **Pro** (founder, 2026-11-29). Usage limits reset in rolling windows plus weekly caps; Anthropic does not publish them as a fixed token number, so "remaining" is read from Claude Settings → Usage, not computed here | n/a | Founder | 2026-11-29 |
 
 ## Proposed weekly token budgets (proposal, NOT approved; founder decides)
 
@@ -27,4 +27,4 @@ Marketing 600,000 · Media Studio 500,000 · HQ Monitor 450,000 · Trust & Safet
 | Higgsfield | founder to confirm | | | BunnyVerse video/images | Founder |
 | Enhancor | | | | Genjustsu Seedance generation | Founder |
 | Replicate | | | | Genjustsu Demucs/depth/SAM | Founder |
-| Claude (Anthropic) | founder to confirm | founder to confirm | | All HQ agents (TEIN and BunnyVerse) | Founder |
+| Claude (Anthropic) | Pro | founder to confirm (check billing) | | All HQ agents (TEIN and BunnyVerse) | Founder |

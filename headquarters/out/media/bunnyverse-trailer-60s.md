@@ -22,7 +22,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
-| 6 | **Names supplied** (2026-11-29): Reyo (#18), Severin (#1, "the Chief"), Coach Gorrick, Cinders (hero's team, working name), Highcourt (rival team), Verse Capital (city). Only "the Roots" and "the Summit" remain open. | Names table below |
+| 6 | **Names supplied** (2026-11-29): Reyo (#18), Severin (#1, "the Chief"), Coach Gorrick, Cinders (hero's team, working name), Highcourt (rival team), Verse Capital (city). The Roots and the Summit are kept (founder, 2026-11-29). | Names table below |
 | 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
 | 8 | **Voiceover is a licensed AI voice: ElevenLabs** (founder, 2026-11-29). | Section 4.1 |
 | 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
@@ -49,8 +49,8 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | Hero's team | **Cinders** (working name; T&S pending; **never in prompts**). BunnyGang retired 2026-11-29 (founder decision). | `Cinders` | Cinders |
 | Rival team | **Highcourt** (**never in prompts**; founder adopted the Council pick, 2026-11-29; was Frostline Hares) | `Highcourt` | Highcourt |
 | City | **Verse Capital** (founder's choice, 2026-11-29; replaces Burrowpeak, earlier Warren City) | `Verse Capital` | Verse Capital |
-| Lower district (street courts) | the Roots (still open) | `Roots` (includes the card "FROM THE ROOTS" and Severin's VO line) | ________ |
-| Top arena | the Summit / Summit Arena (still open) | `Summit` (includes the card "TO THE SUMMIT") | ________ |
+| Lower district (street courts) | **the Roots** (founder, 2026-11-29; set) | `Roots` (includes the card "FROM THE ROOTS" and Severin's VO line) | ________ |
+| Top arena | **the Summit** / Summit Arena (founder, 2026-11-29; set) | `Summit` (includes the card "TO THE SUMMIT") | ________ |
 
 **Notes on the swap:**
 - **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" (the old placeholder) could have produced a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
@@ -549,7 +549,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 1. [x] **Founder supplied names** (2026-11-29; Section 0, decision 6).
    - Cinders and Highcourt never go into prompts.
-   - Names are supplied (Section 0, decision 6); only "the Roots" and "the Summit" remain open.
+   - Names are supplied (Section 0, decision 6), including the Roots and the Summit (kept by the founder, 2026-11-29).
    - **No handle anywhere** in the trailer or copy until the attorney clears one (Section 6).
 2. [ ] **T&S reviews this script** for the IP items in 7.3, and checks that the founder's Higgsfield plan allows commercial use, *before* any generation.
 3. [ ] **Budget approved: a cap of about 350 Higgsfield credits** for this trailer (founder, 2026-11-28).
@@ -701,5 +701,5 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ## 8. Open questions for the founder
 
-1. **Names:** answered 2026-11-29 (Reyo, Severin, Coach Gorrick, Cinders, Highcourt, Verse Capital). **Still open:** do "the Roots" and "the Summit" keep their names? (If "the Roots" changes, the Cinders backup "Rootcrowns" falls away.)
+1. **Names:** all answered 2026-11-29 (Reyo, Severin, Coach Gorrick, Cinders, Highcourt, Verse Capital, the Roots, the Summit). With the Roots kept, **Rootcrowns** is the valid first backup for Cinders.
 2. **BunnyVerse handle:** once the attorney clears BunnyVerse, which handle replaces `@bunny___gang` (`[BUNNYVERSE HANDLE]`) on the end card, the 15s cut, the caption and the pinned comment? (7.3, item 5.)

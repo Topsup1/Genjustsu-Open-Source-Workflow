@@ -4,6 +4,7 @@ Newest first. One entry per decision. The Chief of Staff records it; the founder
 
 | Date | Decision | Options considered | Why | Council? | Revisit |
 |------|----------|--------------------|-----|----------|---------|
+| 2026-11-29 | BunnyVerse districts keep their names: **the Roots** (bottom) and **the Summit** (top); Rootcrowns becomes the first backup for Cinders | Rename | Founder | No | — |
 | 2026-11-29 | Fact recorded: only public BunnyVerse/BunnyGang item is the Instagram page @bunny___gang (founder) | — | For the attorney brief | No | Before any new public post |
 | 2026-11-29 | BunnyVerse end card softened to **"BUNNYVERSE · MORE SOON"**; pinned comment "Reyo or Severin? Pick a side. More soon." | "CHAPTER 1 · COMING SOON" | Founder: avoid a public promise of a specific chapter | No | When Chapter 1 is scheduled |
 | 2026-11-29 | **Approved: remove the 7 blocked media files from `examples/` and the README** (done on the PR branch). Git-history purge NOT done: it rewrites published history and needs a separate explicit approval and a force-push to `main` by the repo owner | Keep with labels; remove later | T&S verdict BLOCKED (no consent, apparent public figure, third-party footage) | No | Attorney consult |
