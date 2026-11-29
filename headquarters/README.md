@@ -12,6 +12,10 @@ flowchart TD
     C["Advisory Council<br/>Strategist · Skeptic · Customer · Operator · Technologist"]
     COS["Chief of Staff<br/>intake · routing · board · reports"]
     TS["Trust & Safety<br/>can block any release"]
+    BA["Business Advisor"]
+    MON["HQ Monitor<br/>daily report"]
+    LC["Legal Counsel (AI)"]
+    FIN["Finance & Accounting"]
     M["Marketing"]
     MS["Media Studio"]
     PE["Product & Engineering"]
@@ -21,7 +25,10 @@ flowchart TD
     F --- C
     F --> COS
     C -. advises .-> COS
-    COS --> M & MS & PE & GA & CP
+    COS --> M & MS & PE & GA & CP & LC & FIN
+    F --- BA
+    COS --- MON
+    MON -. audits .-> M & MS & PE & GA & CP & LC & FIN & TS
     TS -. reviews .-> M & MS & PE & CP
     TS -. escalates .-> F
 ```
@@ -38,6 +45,10 @@ flowchart TD
 | 2 | **Product & Engineering** | Roadmap, bugs, tests, releases, setup reliability. | `.claude/agents/product-engineering-lead.md` |
 | 2 | **Growth & Analytics** | Scorecard, funnel, experiments, cost per clip. | `.claude/agents/growth-analytics-lead.md` |
 | 2 | **Community & Partnerships** | GitHub community, contributors, creators, Enhancor partnership. | `.claude/agents/community-partnerships-lead.md` |
+| 1 | **Business Advisor** | One-to-one founder mentor: focus, sequencing, business model. Advises only. | `.claude/agents/business-advisor.md` |
+| 1 | **HQ Monitor** | Chief of Staff's assistant: audits all work, checks decisions against the gates, writes the daily per-project report. | `.claude/agents/hq-monitor.md` |
+| 2 | **Legal Counsel (AI)** | Trademarks, terms, releases, attorney briefs, legal calendar. Not a lawyer. | `.claude/agents/legal-counsel.md` |
+| 2 | **Finance & Accounting** | Budget ledger, credit spend vs caps, subscriptions, unit economics. Not a CPA. | `.claude/agents/finance-accountant.md` |
 | 2 | **Trust & Safety** | Consent, disclosure, claims, licensing. Can block anything. | `.claude/agents/trust-safety-officer.md` |
 
 ## How to use it
@@ -70,6 +81,9 @@ Other coding agents (Codex, Cursor) can follow the same files: read the skill, t
 | Numbers, funnels, experiments, costs | Growth & Analytics | No |
 | Issues, contributors, creators, partners | Community & Partnerships | For partner terms |
 | Consent, likeness, claims, licensing | Trust & Safety | No |
+| Trademarks, contracts, terms, attorney prep | Legal Counsel (AI) | For big legal bets |
+| Budgets, credits, subscriptions, pricing math | Finance & Accounting | No |
+| "What should I focus on?" | Business Advisor | No |
 
 ## Approval gates
 
@@ -85,6 +99,7 @@ The Chief of Staff stops and asks you before:
 
 | Cadence | Meeting | Output |
 |---------|---------|--------|
+| Daily | HQ Monitor report | `out/reports/YYYY-MM-DD.md`, sent by the Chief of Staff |
 | Monday | Priorities | Week's briefs on `board/board.md` |
 | Daily (optional) | Standup | Shipped / in progress / blocked |
 | Friday | Weekly brief | `templates/weekly-brief.md` filled in, scorecard updated |

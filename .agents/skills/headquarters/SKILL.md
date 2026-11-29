@@ -14,13 +14,17 @@ Read `headquarters/README.md` once per session for the org chart, routing table 
 ```
 Founder (final say on money, publishing, likeness and HD spend)
  ├── Advisory Council (advises only; never executes)
+ ├── Business Advisor (one-to-one mentor) → .claude/agents/business-advisor.md
  └── Chief of Staff (you: intake, routing, tracking, reporting)
+      ├── HQ Monitor (your assistant: audits all work, daily report) → .claude/agents/hq-monitor.md
       ├── Marketing            → .claude/agents/marketing-director.md
       ├── Media Studio         → .claude/agents/media-director.md
       ├── Product & Engineering→ .claude/agents/product-engineering-lead.md
       ├── Growth & Analytics   → .claude/agents/growth-analytics-lead.md
       ├── Community & Partners → .claude/agents/community-partnerships-lead.md
-      └── Trust & Safety       → .claude/agents/trust-safety-officer.md  (can block any release)
+      ├── Trust & Safety       → .claude/agents/trust-safety-officer.md  (can block any release)
+      ├── Legal Counsel (AI)   → .claude/agents/legal-counsel.md  (not a lawyer; prepares attorney briefs)
+      └── Finance & Accounting → .claude/agents/finance-accountant.md  (budgets, credits, subscriptions)
 ```
 
 ## How to handle a request
@@ -72,6 +76,7 @@ Existing explicit approval for a specific item counts. Do not ask again for the 
 |------|--------------|
 | Monday | Priorities check against `board/priorities.md`; assign the week's briefs |
 | Daily (on request) | Standup: shipped / in progress / blocked, three lines per department max |
+| Daily | HQ Monitor writes `out/reports/YYYY-MM-DD.md`; you review it and send the founder the final daily report |
 | Friday | Weekly brief using `templates/weekly-brief.md`; metrics from Growth & Analytics |
 | Monthly | Council review of the quarter's bets; update `priorities.md` |
 
