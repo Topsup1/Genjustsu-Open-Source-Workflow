@@ -62,3 +62,24 @@ Source: general state-fee knowledge, labeled as estimates. Your state's Secretar
 Ledger: formation costs are added to `headquarters/board/budget.md` as a **pending, not approved** row.
 
 Needs a CPA: **yes**. Entity and tax choices are involved: whether to get a sole-prop EIN now or wait, one LLC versus two, S-corp election, how to split shared costs, how to deduct expenses paid personally before the LLC existed, and which 1099 thresholds apply. Business naming goes to the trademark attorney.
+
+---
+## Update 2026-11-29: home state is Iowa (founder)
+
+Figures below come from third-party guides found by search on 2026-11-29 (the Iowa Secretary of State site wasn't readable from this session). **Confirm on sos.iowa.gov before filing.** Not tax or legal advice.
+
+| Item | Iowa figure | Notes |
+|---|---|---|
+| Certificate of Organization (forms the LLC) | **$50** one time | File online through Fast Track Filing (filings.sos.iowa.gov) or by paper |
+| Name reservation (optional) | $10, holds a name 120 days | Only useful if you want to hold a neutral LLC name before the attorney call |
+| Biennial report | **$30 online** ($45 paper), odd-numbered years, due by April 1 | Check sos.iowa.gov for any fee change |
+| Registered agent | $0 if you act as your own with an Iowa street address; ~$50–300/yr for a service | A service keeps your home address off the public record |
+| EIN | $0 at irs.gov | Never use a paid EIN site |
+| **Year-one estimate** | **about $50** (self as agent) to **about $350** (paid agent) | Plus attorney and CPA fees |
+
+Iowa-specific notes:
+- No separate statewide general business license for an online content business; check your city and county for any local registration.
+- If you sell merch to Iowa buyers later, register for an Iowa sales tax permit (Iowa Department of Revenue) before the first sale.
+- Forming in Iowa (your home state) avoids paying a second state's fees.
+
+Sources (search results, accessed 2026-11-29): LLC University Iowa LLC costs (llcuniversity.com/iowa-llc/costs/); ZenBusiness Iowa filing fees (zenbusiness.com/iowa-filing-fees/); HowToStartAnLLC Iowa cost to form (howtostartanllc.com/iowa-llc/cost-to-form); LegalZoom how to start an LLC in Iowa (legalzoom.com/articles/how-to-start-an-llc-in-iowa).

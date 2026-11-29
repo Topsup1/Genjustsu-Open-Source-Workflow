@@ -37,3 +37,12 @@ Marketing 600,000 · Media Studio 500,000 · HQ Monitor 450,000 · Trust & Safet
 
 ## Higgsfield balance (founder screenshot, 2026-11-29 21:19)
 Account **bunnyverse**, **Ultra Plan**, **387 credits left**. Trailer cap ~350 credits, so the cap uses about 90% of the current balance; plan a top-up before retakes or HD.
+
+## Business setup (Iowa), pending, NOT approved
+| Item | Estimate | Status |
+|---|---|---|
+| Iowa LLC Certificate of Organization | $50 | Pending attorney consult |
+| Registered agent | $0 (self) to ~$300/yr | Founder to choose |
+| Biennial report (odd years) | $30 online | First due April 1 of the next odd year after formation; confirm |
+| EIN | $0 | After LLC |
+| Trademark attorney consult | ~$0–250 | Founder to book |
