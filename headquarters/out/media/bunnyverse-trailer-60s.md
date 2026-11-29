@@ -24,7 +24,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
 | 6 | The founder will supply their own names. Until then, the placeholders stay in the body. | Names table below |
 | 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
-| 8 | **Voiceover is a licensed AI voice.** | Section 4.1 |
+| 8 | **Voiceover is a licensed AI voice: ElevenLabs** (founder, 2026-11-29). | Section 4.1 |
 | 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
 
 **Ending:**
@@ -395,7 +395,12 @@ The VO is sparse so the trailer works muted, and every line is captioned. All vo
 
 I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rook's voice for it means only three voices to design and license.
 
-**Voice-design brief (paste one description per voice into the AI voice tool):**
+**Tool: ElevenLabs** (founder decision, 2026-11-29). Rules from the T&S clearance (`../trust-safety/bunnyverse-clearance.md`, Section 2):
+- Use a **paid** ElevenLabs plan (Starter or above). Free-plan audio can't be used commercially and needs attribution.
+- Create each character with **Voice Design** (voice from a text description, below). It's your own voice and can't be pulled. Don't use Voice Library/community voices for recurring characters, and don't clone anyone.
+- Generate final lines on a non-beta model. Save the voice ID, plan screenshot and the terms page (PDF) in the project folder.
+
+**Voice-design brief (paste one description per voice into ElevenLabs Voice Design):**
 
 | Voice | Age / character | Tone | Pace | Mic feel |
 |---|---|---|---|---|

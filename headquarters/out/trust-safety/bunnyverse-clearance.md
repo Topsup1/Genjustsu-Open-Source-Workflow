@@ -16,7 +16,7 @@ Asset under review: `/home/user/Genjustsu-Open-Source-Workflow/headquarters/out/
 | # | Item | Verdict |
 |---|---|---|
 | 1 | Higgsfield commercial use (character, teaser, logo lettering, audio) | **COULD NOT VERIFY.** Paid plans appear to allow commercial use. The Free plan is disputed and watermarked. The founder's plan is unknown. |
-| 2 | AI voice tool commercial terms | **COULD NOT VERIFY.** The tool isn't named. ElevenLabs paid: commercial OK. ElevenLabs free: no. PlayHT: reportedly shut down, do not use. |
+| 2 | AI voice tool commercial terms | **CLEAR WITH CONDITIONS.** Tool is ElevenLabs (founder, 2026-11-29); needs a paid plan. ElevenLabs paid: commercial OK. ElevenLabs free: no. PlayHT: reportedly shut down, do not use. |
 | 3a | "BUNNY GANG" / "BUNNYGANG" trademark | **CONFLICT FOUND.** Live US registration in classes 9, 25 and 41, and the owner has enforced the name before. |
 | 3b | "BUNNYVERSE" / "BUNNY VERSE" trademark | **CONFLICT FOUND (unregistered prior uses).** No registration surfaced, but an apparel brand and a game/NFT project already use the name. |
 | 4 | Social handles (6) | **COULD NOT VERIFY** (all six) |
@@ -87,7 +87,7 @@ These steps follow the usual Higgsfield layout; menu names may differ slightly.
 2. No cloning or "sounds like" any real actor, athlete or public figure. The script already says this; keep it.
 3. Avoid beta models for final VO. Screenshot the plan, the terms and the voice ID, and put them in the project folder.
 
-**Verdict 2: COULD NOT VERIFY** (tool not named). ElevenLabs paid with Voice Design meets the requirement on the terms seen.
+**Verdict 2: CLEAR WITH CONDITIONS.** Founder confirmed the tool is **ElevenLabs** (2026-11-29). Clear once a paid plan is evidenced; voices made with Voice Design; no library or cloned voices; no beta models; plan, voice IDs and terms saved. Plan tier still unconfirmed.
 
 ---
 
