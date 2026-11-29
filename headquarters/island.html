@@ -152,7 +152,27 @@ const SEATS={
   status:"Inbox empty: 0 issues, 1 open PR (#1). Enhancor aggregate-usage ask is queued.",
   role:"GitHub community, contributors, creators and the Enhancor partnership.",
   owns:["Issue and discussion replies (drafts)","Contributor path","Partner pipeline"],
-  prompt:"Use the community-partnerships-lead agent to draft replies to this week's GitHub issues."}
+  prompt:"Use the community-partnerships-lead agent to draft replies to this week's GitHub issues."},
+ legal:{name:"Legal Counsel",place:"Courthouse",chip:"AI counsel",color:0x9a7b4f,pos:[9,-17],state:"warn",
+  status:"Attorney brief ready for BunnyGang, @bunny___gang, BunnyVerse and the logo. Waiting on a one-hour attorney consult.",
+  role:"Trademarks, terms and contracts, releases, attorney briefs and the legal calendar. Not a lawyer; prepares the real one.",
+  owns:["Trademark and naming checks","Provider terms review","Attorney briefs and legal calendar"],
+  prompt:"Use the legal-counsel agent to prepare my questions for a trademark attorney."},
+ finance:{name:"Finance & Accounting",place:"Vault",chip:"AI finance",color:0xd4a017,pos:[-8,-17],state:"ok",
+  status:"Budget ledger opened: BunnyVerse Higgsfield cap ~350 credits; ElevenLabs Creator plan active.",
+  role:"Budgets, credit spend against caps, subscriptions, unit economics and tax-prep checklists. Not a CPA.",
+  owns:["Budget ledger and caps","Subscriptions register","Cost per clip and pricing math"],
+  prompt:"Use the finance-accountant agent to update the budget ledger with this week's spend."},
+ advisor:{name:"Business Advisor",place:"Mentor's Pavilion",chip:"Mentor",color:0x2e8b57,pos:[-25,-3],state:"ok",
+  status:"Ready for a focus check across TEIN and BunnyVerse.",
+  role:"One-to-one founder mentor: focus, sequencing, business model and prep. Advises only.",
+  owns:["Weekly focus check","Business model and sequencing","Pitch and negotiation prep"],
+  prompt:"Use the business-advisor agent: what should I focus on this week across TEIN and BunnyVerse?"},
+ monitor:{name:"HQ Monitor",place:"Watch Post + drone",chip:"CoS assistant",color:0x14b8ff,pos:[25,-3],state:"ok",
+  status:"Flying daily rounds: audits every desk, checks decisions against the gates, drafts the daily per-project report.",
+  role:"The Chief of Staff's assistant. Watches all work on the island and reports progress and decision quality.",
+  owns:["Daily per-project report","Decision-gate audit","Stalled-work alerts"],
+  prompt:"Use the hq-monitor agent to write today's HQ daily report."}
 };
 const TRIPS=[ // real board items carried by bots
  ["cos","trust","Consent policy + examples/ review brief","trust","cos","Verdict: examples/ BLOCKED"],
@@ -162,7 +182,11 @@ const TRIPS=[ // real board items carried by bots
  ["marketing","media","Asset list: no-face setup recording","media","marketing","Queued behind consent"],
  ["marketing","trust","Claims review: 'cheapest', 'unrestricted use'","trust","marketing","Hold claims until dated comparison"],
  ["growth","community","Ask Enhancor for aggregate usage","community","growth","Drafting partner note"],
- ["trust","product","Removal plan for examples/","product","trust","Ready; needs founder approval"]
+ ["trust","product","Removal plan for examples/","product","trust","Ready; needs founder approval"],
+ ["cos","legal","Attorney brief: BunnyGang + handle","legal","founder","Brief ready for a 1-hour consult"],
+ ["cos","finance","Open budget ledger: 350-credit cap","finance","cos","Ledger opened"],
+ ["cos","media","BunnyVerse trailer: Reyo + voices","media","cos","3 voices saved in ElevenLabs"],
+ ["founder","advisor","Focus check: TEIN vs BunnyVerse","advisor","founder","Advisor note ready"]
 ];
 
 /* ---------- renderer ---------- */
@@ -285,7 +309,7 @@ function palm(x,z,s){const g=new THREE.Group();g.position.set(x,heightAt(x,z)-.1
   for(let i=0;i<9;i++){const f=add(FROND,frondM,0,0,0,crown);f.rotation.y=i/9*Math.PI*2+Math.random()*.3;f.rotation.x=-.15-Math.random()*.25}
   for(let i=0;i<3;i++)add(new THREE.SphereGeometry(.2,8,6),S_(0x5a3b22),Math.cos(i*2)*.25,-.25,Math.sin(i*2)*.25,crown);
   g.userData={crown,ph:Math.random()*6};palms.push(g)}
-[[-28,-3],[-25,12],[-15,19],[14,19],[26,13],[29,-6],[-8,-21],[8,-22],[-30,6],[27,-12],[-20,-17],[19,-18],[-5,22],[6,23],[-31,-9],[31,6]].forEach(([x,z],i)=>palm(x,z,.85+(i%4)*.1));
+[[-25,12],[-15,19],[14,19],[26,13],[-30,6],[27,-12],[-20,-17],[19,-18],[-5,22],[6,23],[-31,-11],[31,6],[-2,-25],[16,-22]].forEach(([x,z],i)=>palm(x,z,.85+(i%4)*.1));
 {const bushM=S_(0x3f7a2e,{roughness:.9}),bush2=S_(0x5b8f3a,{roughness:.9});let placed=0,guard=0;
  while(placed<90&&guard++<2000){const x=(Math.random()*2-1)*32,z=(Math.random()*2-1)*24;const h=heightAt(x,z);if(h<.8)continue;
   if(SEAT_IDS.some(id=>Math.hypot(x-SEATS[id].pos[0],z-SEATS[id].pos[1])<6.5))continue;
@@ -388,6 +412,48 @@ house("community",5.4,3.8,3.1,0x0aa1c8,(g,h)=>{
  add(hg,S_(0xffffff,{roughness:.4}),0,.6,0,boat);add(new THREE.CylinderGeometry(.06,.06,4,8),S_(0xd9c4a0),0,2.4,.2,boat);
  const sg=new THREE.BufferGeometry();sg.setAttribute("position",new THREE.Float32BufferAttribute([0,.8,.25, 0,4.2,.25, 0,.8,1.9],3));sg.computeVertexNormals();
  add(sg,new THREE.MeshStandardMaterial({color:0xf5f7fa,side:THREE.DoubleSide,roughness:.7}),.02,0,0,boat);anim.boat=boat});
+// --- Legal Counsel courthouse ---
+{const g=base("legal",3.6);const stone=S_(0xece6da,{roughness:.8}),bronze=S_(0x9a7b4f,{roughness:.4,metalness:.6});
+ for(let i=0;i<3;i++)add(new THREE.BoxGeometry(6.2-i*.5,.25,4.6-i*.4),stone,0,.35+i*.25,0,g);
+ add(new THREE.BoxGeometry(4.6,3,2.8),wallM,0,2.5,-.5,g);windows(g,3.6,2.6,.92,3);
+ for(let i=0;i<6;i++)add(new THREE.CylinderGeometry(.22,.25,3,14),stone,-2.25+i*.9,2.5,1.25,g);
+ add(new THREE.BoxGeometry(5.2,.35,3.8),stone,0,4.15,0,g);
+ const ped=new THREE.CylinderGeometry(2.9,2.9,3.8,3,1);ped.rotateZ(Math.PI/2);ped.rotateY(Math.PI/2);const pm=add(ped,stone,0,4.95,0,g);pm.scale.set(1,.35,1);
+ const sc=new THREE.Group();sc.position.set(0,6.4,0);g.add(sc);add(new THREE.CylinderGeometry(.05,.05,1.2,6),bronze,0,0,0,sc);
+ const beam=add(new THREE.BoxGeometry(1.6,.06,.06),bronze,0,.55,0,sc);[-.8,.8].forEach(x=>add(new THREE.CylinderGeometry(.25,.18,.08,12),bronze,x,.2,0,beam));
+ anim.scale=beam;anchors.legal.top=7.6}
+// --- Finance vault ---
+{const g=base("finance",3.4);const gold=S_(0xd4a017,{roughness:.25,metalness:.9,emissive:0x3a2a00,emissiveIntensity:.4});
+ add(new THREE.BoxGeometry(4.6,3.2,3.6),S_(0xdcd7cc,{roughness:.6}),0,1.95,0,g);add(new THREE.BoxGeometry(4.9,.3,3.9),gold,0,3.65,0,g);
+ const door=add(new THREE.CylinderGeometry(1.05,1.05,.25,28),S_(0x9aa3ad,{roughness:.3,metalness:.85}),0,1.6,1.85,g);door.rotation.x=Math.PI/2;
+ const wheel=new THREE.Group();wheel.position.set(0,1.6,2.02);g.add(wheel);for(let i=0;i<3;i++){add(new THREE.BoxGeometry(1.3,.08,.08),gold,0,0,0,wheel).rotation.z=i*Math.PI/3}
+ const coin=add(new THREE.CylinderGeometry(.9,.9,.18,32),gold,0,5,0,g);coin.rotation.x=Math.PI/2;glow(0xffd36b,3,coin,0,0,0,.35);
+ windows(g,3.6,2.4,-1.83,3,Math.PI);anim.coin=coin;anim.vaultWheel=wheel;anchors.finance.top=6.6}
+// --- Business Advisor pavilion ---
+{const g=base("advisor",3.4);const wood=S_(0x8a5a3a,{roughness:.8});
+ add(new THREE.CylinderGeometry(2.8,2.9,.3,24),S_(0xd8cbb0),0,.45,0,g);
+ for(let i=0;i<6;i++){const a=i/6*Math.PI*2;add(new THREE.CylinderGeometry(.12,.14,2.6,10),wood,Math.cos(a)*2.4,1.9,Math.sin(a)*2.4,g)}
+ const r=new THREE.CylinderGeometry(.2,3.4,1.8,6,1);add(r,S_(0x2e8b57,{roughness:.6}),0,4,0,g);
+ add(new THREE.BoxGeometry(1.6,.15,.5),wood,0,.95,-.6,g);add(new THREE.BoxGeometry(1.6,.15,.5),wood,0,.95,.6,g);
+ const lantern=add(new THREE.SphereGeometry(.22,12,10),new THREE.MeshStandardMaterial({color:0xfff1c8,emissive:0xffb347,emissiveIntensity:2}),0,3,0,g,false);
+ const ll=new THREE.PointLight(0xffc27a,0,10,2);ll.position.y=3;g.add(ll);anim.lantern=ll;anchors.advisor.top=5.6}
+// --- HQ Monitor watch post + drone ---
+{const g=base("monitor",2.6);
+ add(new THREE.CylinderGeometry(.7,1,4.2,10),wallM,0,2.4,0,g);add(new THREE.CylinderGeometry(1.5,1.2,.9,12),glassM,0,4.9,0,g);add(new THREE.CylinderGeometry(1.6,1.6,.2,12),S_(0x14b8ff,{roughness:.4,metalness:.3}),0,5.45,0,g);
+ const pad=add(new THREE.CylinderGeometry(1,1,.08,24),S_(0x2b2f3a),0,5.6,0,g,false);
+ const drone=new THREE.Group();scene.add(drone);drone.userData.id="monitor";
+ const shell=new THREE.MeshPhysicalMaterial({color:0xf4f6fa,roughness:.2,clearcoat:1});
+ add(new THREE.SphereGeometry(.42,20,14),shell,0,0,0,drone).scale.y=.55;
+ const eye=add(new THREE.SphereGeometry(.14,12,10),new THREE.MeshBasicMaterial({color:0x14b8ff}),0,-.05,.38,drone,false);
+ const rotors=[];[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([x,z])=>{const arm=add(new THREE.BoxGeometry(.9,.06,.08),shell,x*.35,.05,z*.35,drone);arm.rotation.y=Math.atan2(z,x)*-1;
+   const r=add(new THREE.BoxGeometry(.6,.02,.08),darkM,x*.62,.14,z*.62,drone,false);rotors.push(r)});
+ const blink=add(new THREE.SphereGeometry(.06,8,6),new THREE.MeshBasicMaterial({color:0x14b8ff}),0,.26,0,drone,false);const bg=glow(0x14b8ff,1.4,drone,0,.26,0,.8);
+ const scanMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide,uniforms:{op:{value:.18}},
+   vertexShader:"varying vec2 vU;void main(){vU=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+   fragmentShader:"uniform float op;varying vec2 vU;void main(){float a=(1.-vU.y)*(1.-abs(vU.x-.5)*1.7);gl_FragColor=vec4(.3,.8,1.,a*op);}"});
+ const sg2=new THREE.CylinderGeometry(.1,1.8,6,20,1,true);sg2.translate(0,-3,0);const scan=new THREE.Mesh(sg2,scanMat);drone.add(scan);
+ drone.scale.setScalar(1.6);anim.drone={drone,rotors,blink:[blink,bg],scan,scanMat,stops:["cos","marketing","media","product","growth","community","trust","legal","finance","advisor","council","founder","monitor"],i:0,from:new THREE.Vector3(),to:new THREE.Vector3(),t:1,hover:0};
+ anchors.monitor={group:drone,top:1.4}}
 scene.traverse(o=>{if(o.isMesh){let p=o;while(p&&!(p.userData&&p.userData.id))p=p.parent;if(p){o.userData.seat=p.userData.id;clickable.push(o)}}});
 
 /* ---------- paths ---------- */
@@ -529,6 +595,15 @@ function loop(){const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;cons
   gulls.forEach(g=>{const u=g.userData;u.a+=dt*u.sp*m;const x=u.cx+Math.cos(u.a)*u.rad,z=u.cz+Math.sin(u.a)*u.rad*.8,y=u.h+Math.sin(u.a*2+u.ph)*1.2;
     g.position.set(x,y,z);g.lookAt(u.cx+Math.cos(u.a+.05)*u.rad,y,u.cz+Math.sin(u.a+.05)*u.rad*.8);g.rotateZ(-.35);
     const glide=(Math.sin(t*.6+u.ph)>.3)?.15:1;const f=Math.sin(t*7+u.ph)*.55*glide*m;u.L.piv.rotation.z=-f;u.R.piv.rotation.z=f;u.L.op.rotation.z=-f*.6;u.R.op.rotation.z=f*.6});
+  if(anim.coin){anim.coin.rotation.z=t*1.4*m;anim.vaultWheel.rotation.z=Math.sin(t*.6)*.6*m;anim.scale.rotation.z=Math.sin(t*.9)*.12*m}
+  if(anim.lantern)anim.lantern.intensity=windowsM.emissiveIntensity*.9;
+  {const D=anim.drone;if(D){D.rotors.forEach((r,k)=>r.rotation.y=t*40*(k%2?1:-1));const bl=Math.sin(t*5)>.4;D.blink[0].visible=bl;D.blink[1].visible=bl;
+    if(D.t>=1){if(D.hover>0){D.hover-=dt*m}else{D.from.copy(D.drone.position);const id=D.stops[D.i%D.stops.length];D.i++;const a=anchors[id]&&id!=="monitor"?anchors[id].group:null;
+      if(a){a.getWorldPosition(D.to);D.to.y+= (anchors[id].top||6)+3.5}else{D.to.set(SEATS.monitor.pos[0],PAD.monitor+7.2,SEATS.monitor.pos[1])}
+      if(D.from.lengthSq()===0)D.from.copy(D.to);D.t=0;D.hover=2.2}}
+    else{D.t=Math.min(1,D.t+dt*m/Math.max(1.5,D.from.distanceTo(D.to)/7));const e=D.t<.5?2*D.t*D.t:1-Math.pow(-2*D.t+2,2)/2;D.drone.position.lerpVectors(D.from,D.to,e);D.drone.position.y+=Math.sin(e*Math.PI)*3;
+      D.drone.lookAt(D.to.x,D.drone.position.y,D.to.z)}
+    D.drone.position.y+=Math.sin(t*2.2)*.012;D.scanMat.uniforms.op.value=(D.t>=1?.28:.08)*(.6+.4*Math.sin(t*6))}}
   bots.forEach(b=>stepBot(b,dt*m,t));
   if(fly.active){controls.target.lerp(fly.to,.06);if(controls.target.distanceTo(fly.to)<.05)fly.active=false}
   controls.update();composer.render();placeLabels();requestAnimationFrame(loop)}
