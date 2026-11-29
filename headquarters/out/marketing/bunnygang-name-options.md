@@ -96,7 +96,13 @@ Context read: `headquarters/out/trust-safety/bunnyverse-clearance.md` (BUNNY GAN
 | 29 | Hare Kings | 2 | 4 | 3 | 4 | 4 | 17 | No exact hits ([search result](https://awoiaf.westeros.org/index.php/Hoare) was unrelated lore). But the hero's team are rabbits and the hares are the rivals, so it contradicts the story. |
 | 30 | Crown & Cottontail | 3 | 3 | 4 | 2 | 4 | 16 | Good for merch, too long for handles. |
 
-**Ranking by score:** Crowntail 22, Hopcrown 22, Leporia 22, Rim Rabbits 20, Scarear 20 (Ears Up 20 knocked out), Kingsburrow 19.
+### Founder's ask: Bunnyverse (added 2026-11-29)
+
+| # | Name | D | M | F | H | S | Total | Note |
+|---|---|---|---|---|---|---|---|---|
+| 31 | **Bunnyverse** | 2 | 5 | 4 | 2 | 4 | **17** | It's "Bunny" plus the very common "-verse" suffix. That reads as "a universe of bunnies", which is weakly suggestive, close to descriptive. Easy to say and already in the teaser lettering (crown over the Y). But it has **three prior unregistered users** in our lanes (apparel/NFT, an NFT game, a browser game), so the plain handle is likely contested. Full analysis in Section 3A. |
+
+**Ranking by score:** Crowntail 22, Hopcrown 22, Leporia 22, Rim Rabbits 20, Scarear 20 (Ears Up 20 knocked out), Kingsburrow 19 … Bunnyverse 17.
 
 ---
 
@@ -113,6 +119,73 @@ Context read: `headquarters/out/trust-safety/bunnyverse-clearance.md` (BUNNY GAN
 | 5 | **Scarear** | No record. | No character or brand found ([search](https://wikipedia.com/wiki/List_of_fictional_rabbits) returned generic lists). | Nothing found. Check manually. | **No hit.** The risk is pronunciation and tying the brand to one character. |
 
 Also checked and **knocked out**: **Ears Up**: pending SN 99542928, South Dakota Board of Regents, classes 21/25/41 ([Justia](https://trademarks.justia.com/995/42/ears-99542928.html), [Markinton](https://markinton.com/trademark/ears-up-99542928)).
+
+---
+
+## 3A. Bunnyverse: knockout and head-to-head with Crowntail
+
+**Preliminary, not clearance; attorney to confirm.** Fresh searches run 2026-11-29 via search-engine results. Handles: check manually.
+
+### 3A.1 Knockout findings
+
+| Finding | Lane | Status | Source |
+|---|---|---|---|
+| **No BUNNYVERSE registration** surfaced (Justia/aggregator results). Nearest: BUNNY UNIVERSE, SN 97929553, pending, printed matter about securities (unrelated goods). | — | No registration found | [Justia: BUNNY UNIVERSE](https://trademarks.justia.com/979/29/bunny-97929553.html) |
+| **Psycho Bunny "Bunnyverse"**: the apparel brand's NFT-holder community and shop (early access to drops, limited apparel pieces). The newest item found is a 2023-01-25 blog post; I found nothing on whether it still runs in 2025-26. | Apparel (cl. 25), NFT / community (cl. 9/35) | Prior unregistered use by an established apparel brand | [Psycho Bunny blog](https://www.psychobunny.com/blogs/psycho-bunny-blog/bunnyverse), [PRWeb 2022](https://www.prweb.com/releases/2022/9/prweb18884367.htm), [PR Newswire](https://prnewswire.com/news-releases/menswear-brand-psycho-bunny-drops-exclusive-hero-bunny-nft-collection-301730930.html) |
+| **"BunnyVerse" game developer**: *The Search For Warren*, a play-to-build NFT tower-battle game. Players can be a "Leporiad" defending the "Wizard Kings Empire". It has "BNV" tokens/gems. The only source is one third-party listing; current status unknown. | Games / NFT (cl. 9/28/41) | Prior unregistered use | [Skich listing](https://skich.app/games/search-for-warren) |
+| **NEW: "Bunnyverse" browser game by Gekonshi** (HTML5) on itch.io. I could see only a search snippet, not the page. | Games (cl. 9/41) | Prior use, size unknown | [itch.io](https://itch.io/event/17167547) |
+| Mobile apps (App Store), Steam, Roblox, Google Play: no "Bunnyverse" listing surfaced; only other bunny games (Bunny Haven, Bunnsies). Bunny Haven is itself a registered/filed mark. | Apps / games | No hit | [Bunny Haven app](https://apps.apple.com/app/id6448896091), [Justia: BUNNY HAVEN](https://trademark.justia.com/984/43/bunny-98443621.html) |
+| Animation, series, comics, plush: no "Bunnyverse" found. The adjacent rabbit-animation space is crowded (e.g. *Sunny Bunnies*, a CGI series in 160+ countries). | Entertainment / toys | No exact hit | [Toybook: Sunny Bunnies](https://toybook.com/firefly-brand-licensing-agent-sunny-bunnies/) |
+| YouTube, TikTok and Instagram channels: none named "Bunnyverse" or "Bunny Verse" surfaced. Search can't see handles reliably, so **check manually**. | Social | Unknown | [search result example](https://www.favikon.com/blog/who-is-bunny-hedaya) |
+
+**Two more risk notes (for the attorney):**
+- **Shared lead word with BUNNY GANG.** "Bunnyverse" isn't a sound-alike of "Bunny Gang". But it opens with the same word, and the BUNNY GANG owner enforces his mark, so the attorney should check whether he could argue a "BUNNY-" family in classes 9/25/41. My non-lawyer view is that this is low to moderate, but it isn't zero, unlike a coined name.
+- **Story overlap with the BunnyVerse game.** Our trailer placeholders "Warren City" and the rabbit-and-hare factions sit close to that game's "Search For Warren", "Leporiad" and "Wizard Kings". **If Bunnyverse is chosen, "Warren City" must change.** Note that my world-name candidate **Leporia** sits near that game's "Leporiad" term. It's a different word, but the attorney should look at it if both are ever used together.
+
+**Preliminary read: CONFLICT FOUND (prior unregistered uses), not blocking on registry evidence alone.** I found no registration to oppose us. But three prior users in apparel, NFT and games give common-law rights in some places, and they would likely contest our merch and games. The weak "-verse" structure makes our own registration harder to get and enforce. **Not recommended as the main trademark. Acceptable as a story-world label inside a cleared brand, if the attorney agrees.**
+
+### 3A.2 Head-to-head: Bunnyverse vs Crowntail
+
+| Criterion | Bunnyverse | Crowntail | Edge |
+|---|---|---|---|
+| Distinctiveness | 2: "Bunny" + the very common "-verse" suffix; reads as "bunny universe" | 4: arbitrary in entertainment (real word only in fishkeeping) | **Crowntail** |
+| Prior users in our lanes | 3 (Psycho Bunny apparel/NFT; BunnyVerse NFT game; Gekonshi browser game) | 0 found | **Crowntail** |
+| Distance from BUNNY GANG | Shares the lead word "Bunny" | No shared words or sounds | **Crowntail** |
+| Say-it-once memorability | 5: instantly understood | 5: two familiar words, new combination | Tie |
+| Fit with tagline and visuals | 4: crown over the Y already exists; "verse" fits a world, not a climb | 5: crown is in the name; "Crowntail. Higher levels." points upward | **Crowntail** |
+| Handle-friendliness | 2: plain handle likely held or contested by prior users | 3: crowded by betta hobbyists; a suffix fixes it | **Crowntail** (slightly) |
+| Merch / series / games stretch | 4: "-verse" signals a franchise, but class 25 runs into Psycho Bunny | 5: works on caps and jerseys ("the Crowntails"), series, games | **Crowntail** |
+| Continuity with what exists | Teaser lettering and the internal bible already say BUNNYVERSE | New lettering needed (same 9 letters as BUNNYGANG) | **Bunnyverse** |
+| Ability to register and enforce | Weak: descriptive-leaning and crowded | Stronger (attorney to confirm) | **Crowntail** |
+| **Score** | **17/25** | **22/25** | **Crowntail** |
+
+**Verdict:** Crowntail wins on every legal and brand-strength measure. Bunnyverse wins only on continuity, because the teaser already ends on it. That continuity is the trap: switching from one conflicted name (Bunny Gang) to another contested one (Bunnyverse) risks a second rename later, after more audience and merch investment.
+
+### 3A.3 Variants that keep the "-verse" idea but add distinctiveness
+
+Rule of thumb: adding a descriptive word ("Bunnyverse Hoops") or changing the spelling ("Bunniverse") **doesn't** add distinctiveness. It still looks and sounds like the prior uses. The only variants that help replace "Bunny" with something ownable.
+
+| Variant | D | M | F | H | S | Total | Read |
+|---|---|---|---|---|---|---|---|
+| Bunniverse / Bunnyvers / BunnyVrs | 1 | 4 | 4 | 2 | 3 | 14 | **Avoid.** Sound-alikes of the prior uses, so no gain. |
+| Bunnyverse Hoops / Bunnyverse League | 2 | 3 | 4 | 1 | 3 | 13 | **Avoid.** A descriptive add-on; the core conflict stays. |
+| Crownverse | 2 | 4 | 5 | 3 | 4 | 18 | "Crown" + "-verse" are both common; not searched this round. Better fit, still weak. |
+| Burrowverse | 3 | 4 | 3 | 4 | 4 | 18 | No "Burrowverse" universe found (nearest: Dimension 20's *Burrow's End*, a burrowing-animal tabletop series) [Mary Sue tag](https://www.themarysue.com/tag/burrows-end/). Okay, not exciting. |
+| Lepoverse | 4 | 3 | 3 | 5 | 4 | 19 | No hits found. Keeps "-verse" with a coined rabbit root. Near the BunnyVerse game's "Leporiad" term; attorney to note. |
+| **Crowntail Universe** (brand + plain descriptor) | 4 | 4 | 5 | 3 | 5 | **21** | Best way to keep the "-verse" feeling: the distinctive word carries the trademark weight, and "Universe" is just a descriptor. |
+
+### 3A.4 Bunnyverse as the universe/series name with a separate crew/team name
+
+This is the founder's idea in its safest form: **a cleared, distinctive brand on top, and the world and team names underneath.**
+
+| Layer | Job | Recommended | If the founder insists on Bunnyverse |
+|---|---|---|---|
+| **Brand / trademark** (handles, merch, end card) | The name you file and enforce | **Crowntail** | Still Crowntail (or another cleared coined name). **Don't make Bunnyverse the filed brand.** |
+| **World / series** (the city, the setting, episode titles) | Story language; may appear in captions and episode titles | **Leporia** (replacing "Warren City" and internal "Bunnyverse") | "The Bunnyverse" used **descriptively inside the story only**, e.g. "Crowntail, Ep. 1: Welcome to the Bunnyverse". Not used as a standalone logo, handle or merch line. Attorney to confirm whether even this is acceptable given Psycho Bunny and the BunnyVerse game. |
+| **Crew / team** (the hero's side) | Fan identity, jersey fronts, "pick a side" engagement | **Rim Rabbits** (street crew), with the arena team as the "Embers" placeholder until the founder names it | Same |
+| **Rival** | Opposition | "Frostline" (placeholder) | Same |
+
+**How the end card reads with this structure:** wordmark **CROWNTAIL** (crown on the i) → "BIGGER DREAMS. HIGHER LEVELS." → "Follow @[crowntail handle]" plus "AI-generated animation". A later series card could read "CROWNTAIL · Chapter 1 · The Roots". The world name appears in VO and episode titles, not on the end card. That keeps the trademarked layer to one word.
 
 ---
 
@@ -155,6 +228,7 @@ All wordmarks keep the teaser's language: brush-script lettering, a gold crown, 
 - **Backup: Hopcrown.** It's the most "Bigger dreams. Higher levels." name, and it had no direct hit. The attorney needs to look at HOP KING (cl. 25), and there's some *Hoppers* adjacency.
 - **World name: Leporia.** It's the cleanest legally. Use it for the city/world in the series and games instead of "Warren City" and "Bunnyverse".
 - **Team name inside the story:** "Rim Rabbits" works as the hero's street crew (a character-level name, not the brand). It's less exposed than using it as the trademark.
+- **On the founder's "how about Bunnyverse?":** not as the main public brand (17/25 vs Crowntail's 22/25). I found three prior unregistered users in apparel, NFT and games, a weak "-verse" structure, and a lead word shared with BUNNY GANG. It's usable at most as an in-story world label under Crowntail, if the attorney agrees (Section 3A.4). If the founder wants to keep the "-verse" feel, **"Crowntail Universe"** gets it without the conflict.
 
 **Send all three (Crowntail, Hopcrown, Leporia) to a trademark attorney for a full search**, with Crowntail as the preferred choice. Classes to ask about: 9 (digital media, games), 16 (printed matter), 25 (apparel), 28 (toys, plush), 41 (entertainment, animated series). Also ask about EU/UK if the audience is international.
 
@@ -214,3 +288,5 @@ Why rename: Instagram username changes keep followers, posts and insights, so yo
 - Scarear search (no hits): https://wikipedia.com/wiki/List_of_fictional_rabbits
 - Hare Kings search (no hits): https://awoiaf.westeros.org/index.php/Hoare
 - Prior context: `headquarters/out/trust-safety/bunnyverse-clearance.md` (BUNNY GANG Reg. 6542666; Bunnyverse uses)
+- Bunnyverse fresh knockout (Section 3A): https://trademarks.justia.com/979/29/bunny-97929553.html ; https://www.psychobunny.com/blogs/psycho-bunny-blog/bunnyverse ; https://www.prweb.com/releases/2022/9/prweb18884367.htm ; https://prnewswire.com/news-releases/menswear-brand-psycho-bunny-drops-exclusive-hero-bunny-nft-collection-301730930.html ; https://skich.app/games/search-for-warren ; https://itch.io/event/17167547 ; https://apps.apple.com/app/id6448896091 ; https://trademark.justia.com/984/43/bunny-98443621.html ; https://toybook.com/firefly-brand-licensing-agent-sunny-bunnies/ ; https://www.favikon.com/blog/who-is-bunny-hedaya
+- Variant searches: https://www.themarysue.com/tag/burrows-end/ ; https://en.wikipedia.com/wiki/Burrow
