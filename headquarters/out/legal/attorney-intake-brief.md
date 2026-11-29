@@ -27,6 +27,9 @@ Hi, I'd like a one-hour flat-fee consultation (US) about a new animated brand be
 4. My logo is a basketball with an orbit swoosh, bunny ears and chrome/red lettering. Does it risk comparison with a famous rabbit-basketball film's logo? It was made with an AI tool; what's needed to protect and register it?
 5. If the handle has to change, what wording can a transition post use about the old name?
 6. Should I file an intent-to-use application now, in which classes and countries?
+7. Should a BunnyVerse trademark application be filed in my name or an LLC's? If an LLC, should I form it first, and what legal name should it have while the brand is uncleared?
+8. Should TEIN (open-source software) and BunnyVerse (entertainment brand with a known conflict) share one LLC or be held separately (separate LLCs, holding company, series LLC)?
+9. What written IP assignment moves my existing assets (AI-assisted videos, logo, scripts, the Instagram account) to the entity, and how does limited copyright in AI output affect it?
 
 **I can bring:** a TSDR printout of Reg. 6542666, screenshots of the Instagram profile and posts, the logo file, the trailer script, and the internal clearance notes.
 

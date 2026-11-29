@@ -9,6 +9,12 @@ Maintained by Finance & Accounting. One row per founder-approved budget. Real fi
 
 Cap check 2026-11-29: ElevenLabs 0.43% (below the 75% alert). Higgsfield can't be checked until the founder shares usage.
 
+## Pending (proposed, NOT approved; founder decides)
+
+| Project | Budget | Estimate | Unit | Status | Spent | Source | Updated |
+|---|---|---|---|---|---|---|---|
+| Business setup (TEIN + BunnyVerse) | LLC formation: state filing ~35–500 one-time; registered agent 0–~300/yr; annual report 0–~800/yr; EIN 0 (free at irs.gov) | ranges only (state unknown) | USD | Pending: not approved | | Estimates, `headquarters/out/finance/llc-ein-finance.md` §3. Replace with the actual state fee. | 2026-11-29 |
+
 ## Usage meters (not budgets)
 
 | Meter | Measured | Unit | Source | As of |

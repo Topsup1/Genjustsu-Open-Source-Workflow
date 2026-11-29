@@ -4,6 +4,7 @@ Newest first. One entry per decision. The Chief of Staff records it; the founder
 
 | Date | Decision | Options considered | Why | Council? | Revisit |
 |------|----------|--------------------|-----|----------|---------|
+| 2026-11-29 | HQ advice on sequencing: attorney consult first, then LLC (neutral legal name), then free IRS EIN, then business bank account, then trademark filing in the LLC's name | LLC first | Legal + Finance + CoS | No | After attorney consult |
 | 2026-11-29 | Trailer VO takes locked: A, B, A, A, B, A, B (one per line, in script order) | Retakes | Founder | No | If the edit timing fails |
 | 2026-11-29 | Trailer VO generated in ElevenLabs (7 lines x 2 takes, 448 credits); Higgsfield gate 2 cleared (Ultra plan, 387 credits left) | — | Founder request; founder screenshot | No | Founder picks takes |
 | 2026-11-29 | BunnyVerse districts keep their names: **the Roots** (bottom) and **the Summit** (top); Rootcrowns becomes the first backup for Cinders | Rename | Founder | No | — |
