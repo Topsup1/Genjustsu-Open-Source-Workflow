@@ -6,7 +6,7 @@
 
 **Brand:** **BunnyVerse** (capital B and V) is the founder's own brand (founder decision, 2026-11-29). It replaces the earlier working brand name everywhere. The end card uses the **founder's new BunnyVerse logo file** (decision 12). No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
 
-**Visual reference:** the founder's 15s teaser (15.07s, 848x478, 16:9, 24 fps, stereo audio). The founder made the teaser, the Rook character, the logo lettering and the audio on Higgsfield. Media Studio has **not** heard the teaser audio, so this document makes no claims about its content.
+**Visual reference:** the founder's 15s teaser (15.07s, 848x478, 16:9, 24 fps, stereo audio). The founder made the teaser, the Reyo character, the logo lettering and the audio on Higgsfield. Media Studio has **not** heard the teaser audio, so this document makes no claims about its content.
 Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossover, slow-mo dunk under the rim, team lineup, #18 points up, then the teaser's original brush-script title and the tagline "BIGGER DREAMS. HIGHER LEVELS." That title is now replaced by the founder's new logo (Section 0, decision 12).
 
 **Production note:** this is an AI animation made with image-to-video and text-to-video in Higgsfield. No real person appears on screen, so the person-replacement mask/face-mesh review gate doesn't apply. The voices are a licensed AI voice (Section 4.1), and the music must be founder-made or licensed (Section 7).
@@ -39,11 +39,11 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 ## Names to fill in (founder)
 
-Every prompt, VO line, caption, card and post in this file uses the placeholders below exactly as written. To swap in the founder's names, find and replace each placeholder across the whole file (match case: prompts use capitals such as `ROOK`, while the VO and captions use title case such as `Rook`).
+Every prompt, VO line, caption, card and post in this file uses the placeholders below exactly as written. To swap in the founder's names, find and replace each placeholder across the whole file (match case: prompts use capitals such as `REYO`, while the VO and captions use title case such as `Reyo`).
 
 | Role | Current placeholder | Search strings | Founder's name |
 |---|---|---|---|
-| Hero #18 | Rook | `ROOK`, `Rook` | ________ |
+| Hero #18 | **Reyo** (founder's choice, 2026-11-29; set, not a placeholder; say REY-oh) | `REYO`, `Reyo` | Reyo |
 | Rival captain #1 | Vale | `VALE`, `Vale` | ________ |
 | Coach / mentor | Coach Hollis | `COACH HOLLIS`, `HOLLIS`, `Hollis` | ________ |
 | Hero's team | **BunnyGang** (founder's choice, 2026-11-29; set, not a placeholder) | `BunnyGang` | BunnyGang |
@@ -53,7 +53,7 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | Top arena | the Summit / Summit Arena | `Summit` (includes the card "TO THE SUMMIT") | ________ |
 
 **Notes on the swap:**
-- **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" could produce a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
+- **Names inside prompts are only labels.** The descriptive text after each name is what keeps the character consistent. If a new name is also an everyday word, the generator may take it literally. For example, "Rook" (the old placeholder) could have produced a crow and "Blaze" could produce fire. If that happens, drop the name from the video prompts and keep the description.
 - **Update the reference names too.** Rename the matching Higgsfield character and reference images so the names stay in sync.
 - **Avoid "Warren", "Leporia", "Leporiad" and "Wizard Kings"** in any replacement name. They collide with or sit close to the BunnyVerse NFT game (Section 7.3, item 5).
 
@@ -82,8 +82,8 @@ The story world and the brand are both **BunnyVerse**. On screen, the brand appe
 
 ### 2.1 How consistency works in Higgsfield
 
-1. **Rook:** use the founder's **existing Higgsfield Rook character**. It was built from the teaser's Rook reference images, so it is the identity source for every Rook shot. Use whatever character or identity feature the founder used to make it, and check in Higgsfield whether that feature works for video directly or only for images.
-2. **Keyframe first:** for every shot that features a character, first make a **9:16 still keyframe** in Higgsfield using the Rook character and the keyframe prompt below. Then animate it with **image-to-video** using the video prompt. This is the most reliable way to keep the scar, the number 18 and the wristbands the same across shots. Do it this way for 12 of the 13 shots.
+1. **Reyo:** use the founder's **existing Higgsfield Reyo character**. It was built from the teaser's Reyo reference images, so it is the identity source for every Reyo shot. Use whatever character or identity feature the founder used to make it, and check in Higgsfield whether that feature works for video directly or only for images.
+2. **Keyframe first:** for every shot that features a character, first make a **9:16 still keyframe** in Higgsfield using the Reyo character and the keyframe prompt below. Then animate it with **image-to-video** using the video prompt. This is the most reliable way to keep the scar, the number 18 and the wristbands the same across shots. Do it this way for 12 of the 13 shots.
 3. **Text-to-video only** where no character needs to be recognized: Shot 8 (arena crane-down, crowd and teams far away). If the teams drift off-model there, fall back to image-to-video from a keyframe.
 4. **Vale and Hollis don't exist in Higgsfield yet.** Make a reference still for each (front and 3/4, 9:16) from the lock text below. Once the founder approves them, either turn them into Higgsfield characters (check in Higgsfield whether your plan supports more than one) or use them as image references when making keyframes. These stills come first in the credit plan (Section 7.4).
 5. **Repeat the lock text in every prompt anyway.** The generator has no memory between clips, and the text backs up the reference image.
@@ -100,12 +100,12 @@ The story world and the brand are both **BunnyVerse**. On screen, the brand appe
 
 This keeps faces, the ball and the hoop out of the bands that platform UI covers (Section 5.1). Never name a real studio or film in a prompt.
 
-### 2.4 Hero: #18 "ROOK" (PLACEHOLDER: see "Names to fill in")
+### 2.4 Hero: #18 "REYO" (set by founder, 2026-11-29)
 
-- **Identity source:** the founder's Higgsfield Rook character, built from the teaser references.
+- **Identity source:** the founder's Higgsfield Reyo character, built from the teaser references.
 - **Role:** a street baller from the Roots who now plays for the BunnyGang, the Verse Capital pro team (founder's team name, 2026-11-29). Swagger on the outside, hunger underneath. He never stops looking up.
 - **Lock text: body:**
-  > ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build
+  > REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build
 - **Lock text: arena kit (matches the teaser):**
   > wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers
 - **Lock text: Roots outfit:**
@@ -116,7 +116,7 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
   - He always wears #18.
   - He wears the wristbands in every outfit.
 - **Signature gesture:** one index finger pointed straight up, meaning "higher". This gesture suits a vertical frame because the finger points into the title space.
-- **Roots outfit note:** the Higgsfield Rook character was built in the jersey. Check that the hoodie keyframes keep his face and ear. If the character doesn't hold up in different clothes, keep him in the jersey under an open hoodie.
+- **Roots outfit note:** the Higgsfield Reyo character was built in the jersey. Check that the hoodie keyframes keep his face and ear. If the character doesn't hold up in different clothes, keep him in the jersey under an open hoodie.
 
 ### 2.5 Rival captain: #1 "VALE" (PLACEHOLDER: see "Names to fill in")
 
@@ -153,8 +153,8 @@ Expansion hooks for later episodes (not in this cut): night markets on the middl
 | Rim light / court-line blue | `#2E8BFF` |
 | Rival ice blue | `#7FC8FF` |
 | Rival white | `#F2F4F7` |
-| Rook fur tan | `#C08A5B` |
-| Rook muzzle cream | `#EAD2B0` |
+| Reyo fur tan | `#C08A5B` |
+| Reyo muzzle cream | `#EAD2B0` |
 | Haze navy (shadows) | `#0B1530` |
 | Roots streetlight amber | `#FFB347` |
 | Roots dusk teal | `#1E4D5C` |
@@ -187,13 +187,13 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ## 3. Shot list (13 shots, exactly 60.0s, 9:16 master)
 
-"Gen" is what to render (5s or 10s); "Use" is the trim that goes into the cut. **I2V** means a keyframe is made with the Rook character (or an approved Vale/Hollis reference) and then animated. **T2V** means text-to-video. Everything is 9:16 at draft resolution and 24 fps (check in Higgsfield which frame rates are available).
+"Gen" is what to render (5s or 10s); "Use" is the trim that goes into the cut. **I2V** means a keyframe is made with the Reyo character (or an approved Vale/Hollis reference) and then animated. **T2V** means text-to-video. Everything is 9:16 at draft resolution and 24 fps (check in Higgsfield which frame rates are available).
 
 | # | Timecode | Use | Gen | Mode | One line |
 |---|---|---|---|---|---|
 | 1 | 0:00.0–0:02.0 | 2.0s | reuse #11 | — | HOOK: slow-mo dunk from under the rim |
 | 2 | 0:02.0–0:07.0 | 5.0s | 5s | I2V | The Roots at dusk; crane up the tiered city |
-| 3 | 0:07.0–0:12.0 | 5.0s | 5s | I2V | Close-up of the scarred ear; Rook looks up at the Summit |
+| 3 | 0:07.0–0:12.0 | 5.0s | 5s | I2V | Close-up of the scarred ear; Reyo looks up at the Summit |
 | 4 | 0:12.0–0:17.0 | 5.0s | 5s | I2V | Coach Hollis steps into the streetlight and passes the ball |
 | 5 | 0:17.0–0:20.5 | 3.5s | 5s | I2V | Rain sprint up the stair-ramps |
 | 6 | 0:20.5–0:24.0 | 3.5s | 5s | I2V | Night dribble drill; Hollis clicks the stopwatch |
@@ -202,8 +202,8 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 | 9 | 0:34.0–0:38.0 | 4.0s | 5s | I2V | Tip-off |
 | 10 | 0:38.0–0:44.0 | 6.0s | 10s | I2V | Low tracking crossover; the defender stumbles |
 | 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Vale; buzzer |
-| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | BunnyGang teammates line up behind Rook |
-| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BunnyVerse logo end card |
+| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | BunnyGang teammates line up behind Reyo |
+| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Reyo points up; BunnyVerse logo end card |
 
 **Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Variations and retakes are limited by the credit plan in Section 7.4. Where possible, make a variation by changing the keyframe rather than re-rolling the video, after checking the cost of each in Higgsfield.
 
@@ -211,45 +211,45 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 1 — HOOK — 0:00.0–0:02.0 (2.0s)
 
-- **Description:** a flash-forward to the climax. The camera is under the rim looking straight up. Rook fills the centre of the frame in mid-air and slams the ball through. At 0:01.6 the frame flashes white and hard-cuts to the Roots.
-- **Vertical framing:** the hoop sits at the upper-middle of the frame (around y=400–700) and Rook's body runs down the centre column.
+- **Description:** a flash-forward to the climax. The camera is under the rim looking straight up. Reyo fills the centre of the frame in mid-air and slams the ball through. At 0:01.6 the frame flashes white and hard-cuts to the Roots.
+- **Vertical framing:** the hoop sits at the upper-middle of the frame (around y=400–700) and Reyo's body runs down the centre column.
 - **Source:** **trim the peak 2s of Shot 11 (no extra render).** Only if Shot 11 has no clean peak, make this as its own 5s I2V clip.
 - **Keyframe prompt (image, fallback only):**
-  > Extreme low-angle view from directly beneath a basketball hoop looking straight up. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce focused expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, hangs in mid-air above the rim with the ball raised. Giant jumbotron and deep red stage lights through haze behind, cool blue rim light on his fur. Vertical 9:16 frame, subject centered, generous headroom, key action in the middle of the frame, lower quarter of frame kept to simple background. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
+  > Extreme low-angle view from directly beneath a basketball hoop looking straight up. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce focused expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, hangs in mid-air above the rim with the ball raised. Giant jumbotron and deep red stage lights through haze behind, cool blue rim light on his fur. Vertical 9:16 frame, subject centered, generous headroom, key action in the middle of the frame, lower quarter of frame kept to simple background. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
 - **Video prompt (fallback only):**
-  > Slow motion. ROOK, the tan rabbit with the stitched right ear in the black number 18 jersey with red trim, slams the basketball down through the net, which whips upward, his ears and fur rippling. Camera: static extreme low angle from beneath the hoop, 18mm lens. Deep red stage lights through haze, cool blue rim light. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, rich contrast.
+  > Slow motion. REYO, the tan rabbit with the stitched right ear in the black number 18 jersey with red trim, slams the basketball down through the net, which whips upward, his ears and fur rippling. Camera: static extreme low angle from beneath the hoop, 18mm lens. Deep red stage lights through haze, cool blue rim light. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, rich contrast.
 - **Negative:** base negative + `camera shake, blurry ball, multiple balls`
 - **On-screen text:** AI label 0:00–0:03 (Section 4.3).
 
 ### Shot 2 — 0:02.0–0:07.0 (5.0s)
 
-- **Description:** the Roots at dusk. Rook shoots alone on a cracked court and the ball rattles through the chain net. The camera cranes up past the hoop and the fence to show the city's tiers climbing the cliff, with the red crown-shaped arena glowing at the top. This shot works best vertically.
-- **Vertical framing:** it starts with Rook full-body in the centre, the hoop in the upper third. It ends with the city filling the frame and the arena near the top (around y=300).
+- **Description:** the Roots at dusk. Reyo shoots alone on a cracked court and the ball rattles through the chain net. The camera cranes up past the hoop and the fence to show the city's tiers climbing the cliff, with the red crown-shaped arena glowing at the top. This shot works best vertically.
+- **Vertical framing:** it starts with Reyo full-body in the centre, the hoop in the upper third. It ends with the city filling the frame and the arena near the top (around y=300).
 - **Camera:** crane up with a tilt up, 24mm. Use a crane-up preset if available (check in Higgsfield).
 - **Mode:** I2V from a keyframe of the opening framing. If the model supports an end frame, a second keyframe of the city can lock the ending (check in Higgsfield).
 - **Keyframe prompt:**
-  > Dusk on a cracked outdoor street basketball court at the bottom of a vertical city. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, stands alone mid-shot releasing a jump shot toward a chain-net hoop. Chain-link fence, amber streetlights, teal dusk sky, glowing tiered burrow-towers rising above. Vertical 9:16 frame, subject centered full body, generous headroom, lower quarter of frame kept to empty cracked court. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, light haze, rich contrast.
+  > Dusk on a cracked outdoor street basketball court at the bottom of a vertical city. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, stands alone mid-shot releasing a jump shot toward a chain-net hoop. Chain-link fence, amber streetlights, teal dusk sky, glowing tiered burrow-towers rising above. Vertical 9:16 frame, subject centered full body, generous headroom, lower quarter of frame kept to empty cracked court. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, light haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Verse Capital: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
+  > REYO, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Verse Capital: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
 - **Negative:** base negative + `daylight, crowds on the street court, cars, readable signs`
 - **On-screen text:** the AI label continues to 0:03. Card **"FROM THE ROOTS"** 0:04.0–0:06.5, centre of the safe band (around y=1150–1300).
 
 ### Shot 3 — 0:07.0–0:12.0 (5.0s)
 
-- **Description:** a close-up of the stitched ear. Focus moves to Rook's eyes as he looks up. The arena's red glow reflects in his eyes, and his breath shows in the cool air.
+- **Description:** a close-up of the stitched ear. Focus moves to Reyo's eyes as he looks up. The arena's red glow reflects in his eyes, and his breath shows in the cool air.
 - **Vertical framing:** his head and ears fill the upper two-thirds, with the ear tip near y=300. The ball at his hip sits low in the frame.
 - **Camera:** slow dolly in, 85mm, with focus shifting from ear to eyes. A slow push-in preset works if available.
-- **Mode:** I2V. This is the strongest identity close-up, so use the Rook character reference at full strength.
+- **Mode:** I2V. This is the strongest identity close-up, so use the Reyo character reference at full strength.
 - **Keyframe prompt:**
-  > Close-up portrait at dusk, 85mm lens. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up and black wristbands with red and white stripes, holds a worn basketball at his hip, head tilted slightly upward. Amber streetlight key, teal dusk fill, shallow depth of field. Vertical 9:16 frame, head and ears centered in the upper two-thirds, generous headroom above the ear tips. Premium stylized 3D feature-animation look, soft fur with fine strand detail and subsurface scattering, cinematic lighting, rich contrast.
+  > Close-up portrait at dusk, 85mm lens. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up and black wristbands with red and white stripes, holds a worn basketball at his hip, head tilted slightly upward. Amber streetlight key, teal dusk fill, shallow depth of field. Vertical 9:16 frame, head and ears centered in the upper two-thirds, generous headroom above the ear tips. Premium stylized 3D feature-animation look, soft fur with fine strand detail and subsurface scattering, cinematic lighting, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the pink cross-stitched scar on his right ear, slowly lifts his gaze toward a distant glowing red arena high above. Focus racks from the stitched scar on his ear to his determined amber eyes, which reflect tiny red lights. Faint breath vapor in cool air. Camera: slow dolly in, 85mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field.
+  > REYO, the tan rabbit with the pink cross-stitched scar on his right ear, slowly lifts his gaze toward a distant glowing red arena high above. Focus racks from the stitched scar on his ear to his determined amber eyes, which reflect tiny red lights. Faint breath vapor in cool air. Camera: slow dolly in, 85mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field.
 - **Negative:** base negative + `smiling, wink, open mouth talking`
 - **On-screen text:** caption of VO line 2 only.
 
 ### Shot 4 — 0:12.0–0:17.0 (5.0s)
 
-- **Description:** Coach Hollis steps from shadow into the streetlight and chest-passes the ball toward the camera. Rook's paws catch it as they enter the bottom of the frame.
+- **Description:** Coach Hollis steps from shadow into the streetlight and chest-passes the ball toward the camera. Reyo's paws catch it as they enter the bottom of the frame.
 - **Vertical framing:** Hollis is framed from the waist up in the centre with headroom for his lop ears. The catch happens at around y=1300, inside the safe band.
 - **Camera:** static medium shot with subtle handheld, 35mm.
 - **Mode:** I2V from a Hollis keyframe made with the approved Hollis reference.
@@ -262,31 +262,31 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 5 — 0:17.0–0:20.5 (3.5s)
 
-- **Description:** montage 1. Rook sprints up wet zig-zag stair-ramps between city tiers in the rain, splashing through neon reflections, and the camera rises with him.
-- **Vertical framing:** the zig-zag ramp runs up the frame diagonally. Rook stays in the centre third as he climbs toward the top.
+- **Description:** montage 1. Reyo sprints up wet zig-zag stair-ramps between city tiers in the rain, splashing through neon reflections, and the camera rises with him.
+- **Vertical framing:** the zig-zag ramp runs up the frame diagonally. Reyo stays in the centre third as he climbs toward the top.
 - **Camera:** rising tracking shot from behind and below, 24mm.
 - **Mode:** I2V. The back view hides his face, so the keyframe matters for the ear scar and wristbands.
 - **Gen:** 5s. **Trim:** use 0.5s–4.0s, cutting on a footfall.
 - **Keyframe prompt:**
-  > Night, heavy rain, view from below and behind. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, mid-stride sprinting up wet stone stair-ramps that zig-zag up between tiers of a vertical city of glowing burrow-towers. Red and teal neon reflections in puddles, rain streaks in the light. Vertical 9:16 frame, subject centered, ramps climbing toward the top of frame. Premium stylized 3D feature-animation look, wet fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Night, heavy rain, view from below and behind. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, mid-stride sprinting up wet stone stair-ramps that zig-zag up between tiers of a vertical city of glowing burrow-towers. Red and teal neon reflections in puddles, rain streaks in the light. Vertical 9:16 frame, subject centered, ramps climbing toward the top of frame. Premium stylized 3D feature-animation look, wet fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie, sprints hard up the wet zig-zag stair-ramps, feet splashing through neon reflections, rain streaking. Camera: tracking from behind and below, rising with him, 24mm lens, energetic. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, wet fur, cinematic lighting, volumetric haze.
+  > REYO, the tan rabbit with the stitched right ear in a charcoal hoodie, sprints hard up the wet zig-zag stair-ramps, feet splashing through neon reflections, rain streaking. Camera: tracking from behind and below, rising with him, 24mm lens, energetic. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, wet fur, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `umbrella, cars, readable neon signs`
 - **On-screen text:** none.
 
 ### Shot 6 — 0:20.5–0:24.0 (3.5s)
 
-- **Description:** montage 2. On the Roots court at night, Rook runs a fast between-the-legs dribble drill while sweat flies off his fur. Out of focus behind him, Hollis clicks his stopwatch.
-- **Vertical framing:** Rook is full body in the centre, the cones run toward the camera rather than across the frame, and Hollis stands blurred in the upper background.
-- **Camera:** low dolly back as Rook advances toward the lens, 35mm. This replaces the side dolly, which wastes space in 9:16.
+- **Description:** montage 2. On the Roots court at night, Reyo runs a fast between-the-legs dribble drill while sweat flies off his fur. Out of focus behind him, Hollis clicks his stopwatch.
+- **Vertical framing:** Reyo is full body in the centre, the cones run toward the camera rather than across the frame, and Hollis stands blurred in the upper background.
+- **Camera:** low dolly back as Reyo advances toward the lens, 35mm. This replaces the side dolly, which wastes space in 9:16.
 - **Mode:** I2V.
 - **Gen:** 5s. **Trim:** use 1.0s–4.5s.
 - **Keyframe prompt:**
-  > Low angle at night on a cracked outdoor street basketball court under amber streetlights. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, dribbling low between his legs at the start of a line of orange cones that leads toward the viewer. In soft focus behind him, COACH HOLLIS, an old lop-eared rabbit with grizzled grey-brown fur, round wire glasses and a burgundy cardigan, holds a stopwatch. Vertical 9:16 frame, subject centered full body, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
+  > Low angle at night on a cracked outdoor street basketball court under amber streetlights. REYO, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, dribbling low between his legs at the start of a line of orange cones that leads toward the viewer. In soft focus behind him, COACH HOLLIS, an old lop-eared rabbit with grizzled grey-brown fur, round wire glasses and a burgundy cardigan, holds a stopwatch. Vertical 9:16 frame, subject centered full body, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped wristbands, attacks the line of cones toward the camera with a lightning between-the-legs dribble, sweat droplets flying off his fur in the streetlight. Behind him, COACH HOLLIS, the old lop-eared rabbit, clicks his stopwatch. Camera: low dolly back, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
+  > REYO, the tan rabbit with the stitched right ear in a charcoal hoodie and striped wristbands, attacks the line of cones toward the camera with a lightning between-the-legs dribble, sweat droplets flying off his fur in the streetlight. Behind him, COACH HOLLIS, the old lop-eared rabbit, clicks his stopwatch. Camera: low dolly back, 35mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
 - **Negative:** base negative + `multiple basketballs, ball passing through body`
-- **On-screen text:** caption of Rook's VO reply.
+- **On-screen text:** caption of Reyo's VO reply.
 
 ### Shot 7 — 0:24.0–0:29.0 (5.0s)
 
@@ -314,71 +314,71 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 9 — 0:34.0–0:38.0 (4.0s)
 
-- **Description:** tip-off at centre court. Rook and Vale leap for the jump ball and Rook taps it away first.
+- **Description:** tip-off at centre court. Reyo and Vale leap for the jump ball and Reyo taps it away first.
 - **Vertical framing:** a low angle looking up, with both players stacked in the centre column and the ball at the top-middle (around y=350).
 - **Camera:** low angle with a slight dolly in, 24mm.
-- **Mode:** I2V. The keyframe has both characters, so use the Rook character plus the Vale reference.
+- **Mode:** I2V. The keyframe has both characters, so use the Reyo character plus the Vale reference.
 - **Gen:** 5s. **Trim:** use 0.5s–4.5s.
 - **Keyframe prompt:**
-  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit number 18 with the stitched right ear, and VALE, the silver-white hare number 1, leap for the tip-off. Rook reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
+  > REYO, the tan rabbit number 18 with the stitched right ear, and VALE, the silver-white hare number 1, leap for the tip-off. Reyo reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `human referee, two balls, characters merging, grey fur on rival`
 - **On-screen text:** none.
 
 ### Shot 10 — 0:38.0–0:44.0 (6.0s)
 
-- **Description:** matches the teaser crossover. A low dynamic tracking shot follows Rook's crossover; the defender bites hard and stumbles while Rook blows past.
-- **Vertical framing:** Rook drives toward and past the lens rather than across the frame. The ball stays in the centre at around y=900–1100. The defender can leave the frame at the side.
+- **Description:** matches the teaser crossover. A low dynamic tracking shot follows Reyo's crossover; the defender bites hard and stumbles while Reyo blows past.
+- **Vertical framing:** Reyo drives toward and past the lens rather than across the frame. The ball stays in the centre at around y=900–1100. The defender can leave the frame at the side.
 - **Camera:** low tracking at ball height, 18mm, with a whip to follow at the end.
 - **Mode:** I2V.
 - **Gen:** 10s. **Trim:** use 2.0s–8.0s. If the model caps at 5s, make two clips and cut at the crossover.
 - **Keyframe prompt:**
-  > Low view at ball height on a glossy red-lacquered basketball court with glowing blue lines in a packed arena, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, dribbling low toward the viewer, facing a silver-white hare defender with black-tipped ears in a white jersey with ice-blue trim who is crouched to guard him. Vertical 9:16 frame, Rook centered, generous headroom. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
+  > Low view at ball height on a glossy red-lacquered basketball court with glowing blue lines in a packed arena, deep red stage lights through haze, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, dribbling low toward the viewer, facing a silver-white hare defender with black-tipped ears in a white jersey with ice-blue trim who is crouched to guard him. Vertical 9:16 frame, Reyo centered, generous headroom. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit number 18 with the stitched right ear, hits a lightning-fast crossover dribble. The silver-white hare defender lunges the wrong way and stumbles to the floor. Rook drives past toward the camera and the camera whips to follow him. Camera: low tracking shot at ball height, 18mm lens, motion blur on limbs. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
+  > REYO, the tan rabbit number 18 with the stitched right ear, hits a lightning-fast crossover dribble. The silver-white hare defender lunges the wrong way and stumbles to the floor. Reyo drives past toward the camera and the camera whips to follow him. Camera: low tracking shot at ball height, 18mm lens, motion blur on limbs. Vertical 9:16, Reyo centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `ball stuck to paw, ball changing size, defender injured, blood, grey fur on defender`
 - **On-screen text:** none.
 
 ### Shot 11 — 0:44.0–0:50.0 (6.0s) — dunk, buzzer at 0:48.5
 
-- **Description:** matches the teaser dunk. Rook takes off and rises over Vale. The camera is under the rim, in slow motion. He hammers it down, the rim shakes, the buzzer sounds, and the crowd erupts.
-- **Vertical framing:** this is the best moment in the trailer for vertical. The hoop is at the top-centre (y around 350–650), Rook rises up the centre column, and Vale's arm reaches in from the lower side.
+- **Description:** matches the teaser dunk. Reyo takes off and rises over Vale. The camera is under the rim, in slow motion. He hammers it down, the rim shakes, the buzzer sounds, and the crowd erupts.
+- **Vertical framing:** this is the best moment in the trailer for vertical. The hoop is at the top-centre (y around 350–650), Reyo rises up the centre column, and Vale's arm reaches in from the lower side.
 - **Camera:** extreme low angle under the rim, 18mm, with a speed ramp from real time into slow motion at takeoff and back to real time on impact. Apply the ramp in the edit. Higgsfield may offer a slow-motion style; check in Higgsfield.
 - **Mode:** I2V.
 - **Gen:** 10s. **Trim:** use 1.5s–7.5s. Its peak 2s also becomes Shot 1. If the model caps at 5s, make two clips: takeoff, then a second clip from the takeoff clip's last frame for the slam.
 - **Keyframe prompt:**
-  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Rook centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Reyo centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
-  > Slow motion. ROOK, the tan rabbit number 18 with the stitched right ear, soars over VALE, the silver-white hare number 1, who leaps to block and misses. Rook slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
+  > Slow motion. REYO, the tan rabbit number 18 with the stitched right ear, soars over VALE, the silver-white hare number 1, who leaps to block and misses. Reyo slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Negative:** base negative + `ball missing the hoop, broken backboard, glass shards, readable scoreboard, grey fur on rival`
 - **On-screen text:** none.
 
 ### Shot 12 — 0:50.0–0:54.0 (4.0s)
 
-- **Description:** matches the teaser lineup, rebuilt for vertical. Rook walks toward the camera with BunnyGang teammates falling in close behind him, stacked in depth rather than side by side. A Frostline player is blurred in the background.
-- **Vertical framing:** Rook is centred, framed from the knees up. Teammates sit over each shoulder in depth.
+- **Description:** matches the teaser lineup, rebuilt for vertical. Reyo walks toward the camera with BunnyGang teammates falling in close behind him, stacked in depth rather than side by side. A Frostline player is blurred in the background.
+- **Vertical framing:** Reyo is centred, framed from the knees up. Teammates sit over each shoulder in depth.
 - **Camera:** slow dolly back, 35mm, at chest height.
 - **Mode:** I2V.
 - **Gen:** 5s. **Trim:** use 0.5s–4.5s.
 - **Keyframe prompt:**
-  > On a glossy red-lacquered basketball court in a packed arena, hoop and deep red stage lights through haze behind, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, walking toward the viewer, three brown rabbit teammates in matching black jerseys with red trim, small white crown emblems and plain red numbers, no lettering close behind his shoulders in depth, a silver-white hare in a white jersey with ice-blue trim blurred far behind. Vertical 9:16 frame, Rook centered knees-up, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
+  > On a glossy red-lacquered basketball court in a packed arena, hoop and deep red stage lights through haze behind, cool blue rim light. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, walking toward the viewer, three brown rabbit teammates in matching black jerseys with red trim, small white crown emblems and plain red numbers, no lettering close behind his shoulders in depth, a silver-white hare in a white jersey with ice-blue trim blurred far behind. Vertical 9:16 frame, Reyo centered knees-up, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit number 18 with the stitched right ear, walks toward camera with swagger as his three teammates in black and red jerseys fall in behind him, chests out. Camera: slow dolly back, 35mm lens, chest height. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
+  > REYO, the tan rabbit number 18 with the stitched right ear, walks toward camera with swagger as his three teammates in black and red jerseys fall in behind him, chests out. Camera: slow dolly back, 35mm lens, chest height. Vertical 9:16, Reyo centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
 - **Negative:** base negative + `teammates with number 18, teammates with scarred ears, identical clones, grey rabbit rival`
 - **On-screen text:** caption "Watch me."
 
 ### Shot 13 — 0:54.0–1:00.0 (6.0s) — BunnyVerse logo end card
 
-- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BunnyVerse logo card is composited in the edit.
-- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=950–1200). His finger points up toward the logo. Keep the fingertip below the tagline (about y=860), or let it pass behind the logo layer. The upper frame (y=300–850) stays clean dark space for the logo and tagline.
+- **Description:** matches the teaser end frame. Reyo raises one finger straight up and holds it while the crowd roars. The BunnyVerse logo card is composited in the edit.
+- **Vertical framing:** Reyo is framed chest-up in the lower-middle of the frame (head around y=950–1200). His finger points up toward the logo. Keep the fingertip below the tagline (about y=860), or let it pass behind the logo layer. The upper frame (y=300–850) stays clean dark space for the logo and tagline.
 - **Camera:** slow dolly in, 50mm.
-- **Mode:** I2V. The teaser end frame is the best reference for the pose, so build the 9:16 keyframe from the Rook character with that pose.
+- **Mode:** I2V. The teaser end frame is the best reference for the pose, so build the 9:16 keyframe from the Reyo character with that pose.
 - **Gen:** 10s. **Trim:** use 2.0s–8.0s. The point-up lands at about 0:54.5 in the cut and the hold runs under the card. If the model caps at 5s, use 5s and freeze the last 1s under the card.
 - **Keyframe prompt:**
-  > Chest-up shot in a packed indoor arena, glowing hoop and deep red stage lights through haze far behind, cool blue rim light, cheering anthropomorphic rabbit fans out of focus. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black wristbands with red and white stripes, looking at the viewer with his arm starting to rise. Vertical 9:16 frame, Rook centered in the lower-middle of frame, large clean dark space in the upper third. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
+  > Chest-up shot in a packed indoor arena, glowing hoop and deep red stage lights through haze far behind, cool blue rim light, cheering anthropomorphic rabbit fans out of focus. REYO, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black wristbands with red and white stripes, looking at the viewer with his arm starting to rise. Vertical 9:16 frame, Reyo centered in the lower-middle of frame, large clean dark space in the upper third. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit number 18 with the stitched right ear, slowly raises one index finger straight up toward the rafters and holds the pose, breathing hard, as the crowd roars behind him. Camera: slow dolly in, 50mm lens. Vertical 9:16, Rook centered low in frame, clean dark space in the upper third. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, shallow depth of field.
+  > REYO, the tan rabbit number 18 with the stitched right ear, slowly raises one index finger straight up toward the rafters and holds the pose, breathing hard, as the crowd roars behind him. Camera: slow dolly in, 50mm lens. Vertical 9:16, Reyo centered low in frame, clean dark space in the upper third. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, shallow depth of field.
 - **Negative:** base negative + `two fingers, peace sign, fist, rude gesture, title text`
 - **On-screen text: one BunnyVerse logo card, 0:55.0–1:00.0:**
   - **0:55.0–0:56.4, animated logo reveal** (done in the edit):
@@ -405,16 +405,16 @@ The VO is sparse so the trailer works muted, and every line is captioned. All vo
 
 | Time | Voice | Line |
 |---|---|---|
-| 0:03.0–0:06.0 | ROOK | "Down here, they tell you to keep your ears low." |
-| 0:08.0–0:11.0 | ROOK | "Mine never listened." |
+| 0:03.0–0:06.0 | REYO | "Down here, they tell you to keep your ears low." |
+| 0:08.0–0:11.0 | REYO | "Mine never listened." |
 | 0:12.5–0:16.0 | HOLLIS | "Every level up costs something, kid. You ready to pay?" |
-| 0:21.5–0:23.0 | ROOK (out of breath) | "Every day." |
+| 0:21.5–0:23.0 | REYO (out of breath) | "Every day." |
 | 0:25.0–0:28.0 | VALE | "Nobody climbs this high from the Roots." |
 | 0:29.0–0:44.0 | — | No VO. Music and crowd carry the arena section. |
-| 0:50.5–0:53.0 | ROOK | "Watch me." |
-| 0:56.5–0:59.0 | ROOK (closing line, over the BunnyVerse logo card) | "Bigger dreams. Higher levels." |
+| 0:50.5–0:53.0 | REYO | "Watch me." |
+| 0:56.5–0:59.0 | REYO (closing line, over the BunnyVerse logo card) | "Bigger dreams. Higher levels." |
 
-I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rook's voice for it means only three voices to design and license.
+I moved the last line to 0:56.5 so it starts when the tagline appears. Using Reyo's voice for it means only three voices to design and license.
 
 **Tool: ElevenLabs** (founder decision, 2026-11-29). Rules from the T&S clearance (`../trust-safety/bunnyverse-clearance.md`, Section 2):
 - Use a **paid** ElevenLabs plan (Starter or above). Free-plan audio can't be used commercially and needs attribution.
@@ -425,7 +425,7 @@ I moved the last line to 0:56.5 so it starts when the tagline appears. Using Roo
 
 | Voice | Age / character | Tone | Pace | Mic feel |
 |---|---|---|---|---|
-| **ROOK** | Young adult, early 20s, male-coded | Low-mid register with a light rasp. Confident and contained; hungry underneath, never shouting. A hint of a smile on "Watch me." | Measured, about 2.3 words per second, with a short pause before the last word of a line | Close-mic and intimate: dry, very little room sound, audible breath. On "Every day." the breath is heavy, as if mid-sprint. |
+| **REYO** | Young adult, early 20s, male-coded | Low-mid register with a light rasp. Confident and contained; hungry underneath, never shouting. A hint of a smile on "Watch me." | Measured, about 2.3 words per second, with a short pause before the last word of a line | Close-mic and intimate: dry, very little room sound, audible breath. On "Every day." the breath is heavy, as if mid-sprint. |
 | **HOLLIS** | Elderly, 70s, male-coded | Deep and gravelly; warm under the gruffness; worn but certain | Slow, about 1.8 words per second, with a beat after "kid" | Close-mic with a faint night-outdoor air. The mixer can add a light street ambience. |
 | **VALE** | Late 20s, male-coded | Smooth and cool with precise diction. Quiet, never raises his voice; mild contempt. | Unhurried, about 2 words per second, with a clipped finish | Medium-close. The mixer adds a short concrete-tunnel reverb. |
 
@@ -505,7 +505,7 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
 - **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
-- **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Rook character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
+- **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Reyo character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
 - The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and the follow line and AI label below.
 
 ---
@@ -522,7 +522,7 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 (Don't use league, team or player hashtags. Don't use #BunnyGang or #Bunnygang.)
 
 **Pinned comment CTA:**
-> Rook or Vale? Pick a side. Follow @bunny___gang for Chapter 1.
+> Reyo or Vale? Pick a side. Follow @bunny___gang for Chapter 1.
 
 **Handle note:** `@bunny___gang` is the founder's current Instagram and stays for now. It still contains "gang", which overlaps the registered BUNNY GANG mark. Move to a BunnyVerse handle (`[BUNNYVERSE HANDLE]`) once the attorney clears the name, then update the end card, the 15s cut, the caption and the pinned comment in one pass.
 
@@ -593,7 +593,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - **Story overlap.** Story names have been moved away from the BunnyVerse game: "Warren City" became "Verse Capital" (via the interim "Burrowpeak"), and "Leporia" is not used (it sits near that game's "Leporiad").
    - **Recommendation: attorney review before merch, any trademark filing or paid promotion** under BunnyVerse. Organic posting is the founder's call, with this risk on record.
    - The social handle `@bunny___gang` still contains "gang". Move to `[BUNNYVERSE HANDLE]` once the name is cleared (Section 6). Check handle availability manually.
-6. **Teaser, Rook character and teaser audio:** founder-created on Higgsfield.
+6. **Teaser, Reyo character and teaser audio:** founder-created on Higgsfield.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use of these outputs, and of new generations made from them.
    - Re-check if the plan or Higgsfield's terms change before publishing.
 7. **Sneakers, sponsors, arena.** Keep everything unbranded. Check every frame for hallucinated swooshes, stripes and readable signage.
@@ -689,5 +689,5 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ## 8. Open questions for the founder
 
-1. **Names:** what are your names for the hero #18 ("Rook" stays until you send it), the rival captain #1, the coach, the rival team, the lower district and the top arena? The city (Verse Capital) and the hero's team (BunnyGang) are set. Fill the rest in under "Names to fill in".
+1. **Names:** what are your names for the hero #18 ("Reyo" stays until you send it), the rival captain #1, the coach, the rival team, the lower district and the top arena? The city (Verse Capital) and the hero's team (BunnyGang) are set. Fill the rest in under "Names to fill in".
 2. **BunnyVerse handle:** once the attorney clears BunnyVerse, which handle replaces `@bunny___gang` (`[BUNNYVERSE HANDLE]`) on the end card, the 15s cut, the caption and the pinned comment? (7.3, item 5.)
