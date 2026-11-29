@@ -4,10 +4,10 @@
 > Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised with the founder's decisions of 2026-11-28 and 2026-11-29 (Section 0).
 > Nothing has been generated, paid for, published or committed. Every clip below is at "script only".
 
-**Brand:** **BunnyVerse** (capital B and V) is the founder's own brand (founder decision, 2026-11-29). It replaces the earlier working brand name everywhere. The end card uses the founder's existing BUNNYVERSE lettering from the teaser. No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
+**Brand:** **BunnyVerse** (capital B and V) is the founder's own brand (founder decision, 2026-11-29). It replaces the earlier working brand name everywhere. The end card uses the **founder's new BunnyVerse logo file** (decision 12). No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
 
 **Visual reference:** the founder's 15s teaser (15.07s, 848x478, 16:9, 24 fps, stereo audio). The founder made the teaser, the Rook character, the logo lettering and the audio on Higgsfield. Media Studio has **not** heard the teaser audio, so this document makes no claims about its content.
-Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossover, slow-mo dunk under the rim, team lineup, #18 points up, then the "BUNNYVERSE" brush logo with a crown over the Y and the tagline "BIGGER DREAMS. HIGHER LEVELS."
+Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossover, slow-mo dunk under the rim, team lineup, #18 points up, then the teaser's original brush-script title and the tagline "BIGGER DREAMS. HIGHER LEVELS." That title is now replaced by the founder's new logo (Section 0, decision 12).
 
 **Production note:** this is an AI animation made with image-to-video and text-to-video in Higgsfield. No real person appears on screen, so the person-replacement mask/face-mesh review gate doesn't apply. The voices are a licensed AI voice (Section 4.1), and the music must be founder-made or licensed (Section 7).
 
@@ -18,7 +18,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | # | Decision | Where it's applied |
 |---|---|---|
 | 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. CTAs say "Follow @bunny___gang" (founder's current Instagram) for now; see the handle note in Section 6. | Sections 4.3, 5, 6 |
-| 2 | **The brand is BunnyVerse** (2026-11-29; this supersedes the 2026-11-28 end-card decision). The ending is a single BUNNYVERSE card using the teaser's existing lettering. | Shot 13, Sections 4.3, 5, 6 and 7 |
+| 2 | **The brand is BunnyVerse** (2026-11-29; this supersedes the 2026-11-28 end-card decision). The ending is a single BunnyVerse logo card (logo per decision 12). | Shot 13, Sections 4.3, 5, 6 and 7 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
 | 5 | **Vertical first:** the master is 9:16 (1080x1920) and 16:9 becomes an optional secondary cut. | All shots, Section 5 |
@@ -26,12 +26,14 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 | 7 | **The rival redesign is APPROVED:** silver-white hares with black ear tips. | Sections 2.5, 7.3 |
 | 8 | **Voiceover is a licensed AI voice: ElevenLabs** (founder, 2026-11-29). | Section 4.1 |
 | 9 | **The budget cap is about 350 Higgsfield credits** for this trailer. | Section 7.4 |
-| 10 | **The "Warren City" placeholder is renamed to "Burrowpeak"** (2026-11-29). "Warren" collides with the BunnyVerse NFT game *The Search For Warren*. | Names table, bible, Shot 2, Section 7.3 |
+| 10 | **The city is "Verse Capital"** (2026-11-29). It replaces "Warren City", which collided with the BunnyVerse NFT game *The Search For Warren*, and the interim "Burrowpeak". | Names table, bible, Shot 2, Section 7.3 |
+| 11 | **The hero's team is "BunnyGang"** (in-story team name, founder's choice). The hero keeps #18. Jerseys carry only a small crown and the number; no team-name lettering is generated. | Names table, bible, Shots 12–13, Section 7.3 item 10 |
+| 12 | **The new final BunnyVerse logo** (founder's logo file: transparent PNG, 1774x887) replaces the teaser's brush-script lettering on the end card. | Shot 13, Sections 2.8, 4, 5, 7 |
 
 **Ending:**
-- One **BUNNYVERSE** card runs 0:55–1:00. It uses the founder's existing teaser lettering (brush script, crown over the Y), so **no new wordmark is needed**.
+- One **BunnyVerse** end card runs 0:55–1:00, built around the **founder's new logo file**: chrome-silver "BUNNY", glossy red "VERSE" with a big red V, an orange basketball behind the centre with white-and-red fluffy bunny ears rising from it, and a red chrome orbit swoosh. The logo gets a short animated reveal in the edit (Shot 13).
 - The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the follow line and the AI label.
-- The tagline fits as one short line under the logo, inside the vertical safe band. It is set in caps ("BIGGER DREAMS. HIGHER LEVELS."), as in the teaser lockup.
+- The tagline sits as one short line under the logo, inside the vertical safe band, set in caps: "BIGGER DREAMS. HIGHER LEVELS."
 
 ---
 
@@ -44,9 +46,9 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | Hero #18 | Rook | `ROOK`, `Rook` | ________ |
 | Rival captain #1 | Vale | `VALE`, `Vale` | ________ |
 | Coach / mentor | Coach Hollis | `COACH HOLLIS`, `HOLLIS`, `Hollis` | ________ |
-| Hero's team | Burrowpeak Embers | `Embers` (the city half changes with the city name) | ________ |
+| Hero's team | **BunnyGang** (founder's choice, 2026-11-29; set, not a placeholder) | `BunnyGang` | BunnyGang |
 | Rival team | Frostline Hares | `Frostline` | ________ |
-| City | Burrowpeak (replaces "Warren City", 2026-11-29) | `Burrowpeak` | ________ |
+| City | **Verse Capital** (founder's choice, 2026-11-29; replaces Burrowpeak, earlier Warren City) | `Verse Capital` | Verse Capital |
 | Lower district (street courts) | the Roots | `Roots` (includes the card "FROM THE ROOTS" and Vale's VO line) | ________ |
 | Top arena | the Summit / Summit Arena | `Summit` (includes the card "TO THE SUMMIT") | ________ |
 
@@ -61,7 +63,7 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 
 **Logline:** A scar-eared street baller from the bottom tier of a vertical rabbit city climbs, level by level, to the arena at the top, where the league's coldest captain is waiting.
 
-**Working theme:** "Bigger dreams. Higher levels." taken literally. Burrowpeak is built in tiers up a cliff. The street courts sit at the bottom (**the Roots**) and the pro arena sits at the top (**the Summit**). The story moves upward, and a vertical frame suits it: crane-ups and tilt-ups read as climbing.
+**Working theme:** "Bigger dreams. Higher levels." taken literally. Verse Capital is built in tiers up a cliff. The street courts sit at the bottom (**the Roots**) and the pro arena sits at the top (**the Summit**). The story moves upward, and a vertical frame suits it: crane-ups and tilt-ups read as climbing.
 
 **Three-act shape (60s):**
 
@@ -70,13 +72,13 @@ Every prompt, VO line, caption, card and post in this file uses the placeholders
 | **Hook** | 0:00–0:02 | Flash-forward: under-the-rim slow-mo dunk by #18. Stops the scroll before any setup. |
 | **Act 1: Roots** | 0:02–0:17 | Who he is and where he starts. The bottom of the city, the scarred ear, the arena glowing far above, the mentor. |
 | **Act 2: Climb** | 0:17–0:38 | Training montage up the city's levels, the rival's introduction, the arena reveal (beat drop), tip-off. |
-| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BUNNYVERSE end card. |
+| **Act 3: Summit** | 0:38–1:00 | Crossover, buzzer-beater dunk over the rival, team lineup, points up, BunnyVerse logo end card. |
 
 ---
 
 ## 2. Character and world bible (Higgsfield consistency)
 
-The story world and the brand are both **BunnyVerse**. On screen, the brand appears only as the teaser's BUNNYVERSE logo on the end card.
+The story world and the brand are both **BunnyVerse**. On screen, the brand appears only as the founder's logo on the end card. **The crown is a story motif, not part of the logo:** it appears on the crown-shaped Summit arena and as the small emblem on the BunnyGang jerseys.
 
 ### 2.1 How consistency works in Higgsfield
 
@@ -101,15 +103,16 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 ### 2.4 Hero: #18 "ROOK" (PLACEHOLDER: see "Names to fill in")
 
 - **Identity source:** the founder's Higgsfield Rook character, built from the teaser references.
-- **Role:** a street baller from the Roots who now plays for the Burrowpeak Embers (placeholder team name). Swagger on the outside, hunger underneath. He never stops looking up.
+- **Role:** a street baller from the Roots who now plays for the BunnyGang, the Verse Capital pro team (founder's team name, 2026-11-29). Swagger on the outside, hunger underneath. He never stops looking up.
 - **Lock text: body:**
   > ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build
 - **Lock text: arena kit (matches the teaser):**
-  > wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers
+  > wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers
 - **Lock text: Roots outfit:**
   > wearing a faded charcoal hoodie with sleeves pushed up, black shorts, the same black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers
 - **Continuity rules:**
   - The scar is on **his right ear**, which is camera-left when he faces the camera, as in the teaser end frame.
+  - **Jersey marks:** only the small white crown and #18. Never generate the team name or other lettering on the kit (Section 7.3, item 10).
   - He always wears #18.
   - He wears the wristbands in every outfit.
 - **Signature gesture:** one index finger pointed straight up, meaning "higher". This gesture suits a vertical frame because the finger points into the title space.
@@ -132,8 +135,8 @@ This keeps faces, the ball and the hoop out of the bands that platform UI covers
 
 | Location | Lock text |
 |---|---|
-| **Burrowpeak** | a vertical city of glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, a crown-shaped glass arena glowing red at the very top |
-| **The Roots (street court)** | a cracked outdoor street court at the bottom of Burrowpeak, chain-link fence, chain-net hoop, amber streetlights, teal dusk sky, the tiered city glowing above |
+| **Verse Capital** | a vertical city of glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, a crown-shaped glass arena glowing red at the very top |
+| **The Roots (street court)** | a cracked outdoor street court at the bottom of Verse Capital, chain-link fence, chain-net hoop, amber streetlights, teal dusk sky, the tiered city glowing above |
 | **The Summit Arena** | a packed indoor pro basketball arena full of rabbit fans, glossy red-lacquered court with glowing blue boundary lines, deep red stage lights raking down through haze, cool blue rim light, a giant four-sided jumbotron overhead with blank glowing screens |
 | **Training route** | wet stone stair-ramps that zig-zag up between city tiers, neon-lit in rain |
 
@@ -144,7 +147,7 @@ Expansion hooks for later episodes (not in this cut): night markets on the middl
 | Use | Hex |
 |---|---|
 | Arena stage red | `#D7263D` |
-| Ember accent (Embers team, highlights) | `#FF5A36` |
+| Ember accent (BunnyGang team highlights) | `#FF5A36` |
 | Jersey black | `#121212` |
 | Court lacquer red | `#8E1B1B` |
 | Rim light / court-line blue | `#2E8BFF` |
@@ -155,7 +158,15 @@ Expansion hooks for later episodes (not in this cut): night markets on the middl
 | Haze navy (shadows) | `#0B1530` |
 | Roots streetlight amber | `#FFB347` |
 | Roots dusk teal | `#1E4D5C` |
-| Logo / text white | `#FFFFFF` |
+| Text white (captions, tagline, cards) | `#FFFFFF` |
+| Logo chrome highlight ("BUNNY") | `#E4E4E8` |
+| Logo chrome mid-tone | `#9BA8BE` |
+| Logo red, bright ("VERSE", orbit) | `#F10305` |
+| Logo red, deep / shadow | `#A80101` |
+| Logo basketball orange | `#F04A10` (approx.) |
+| Logo outline black | `#000000` |
+
+The logo values were sampled from the founder's logo file and are approximate. The logo's reds sit close to the arena stage red (`#D7263D`), so the end card matches the grade. Keep the logo's colours exactly as supplied; don't regrade it.
 
 ### 2.9 Lens, lighting and camera language (vertical)
 
@@ -166,7 +177,7 @@ Expansion hooks for later episodes (not in this cut): night markets on the middl
 
 ### 2.10 Base negative prompt (append shot-specific items)
 
-> text, letters, captions, subtitles, watermark, logos, brand logos, sponsor logos, real sports team logos, human characters, human hands, extra limbs, extra fingers, fused paws, duplicate characters, deformed ears, missing ear stitches, scar on wrong ear, changing jersey number, photorealistic humans, horizontal letterbox, black bars, low resolution, smeared motion, flicker, morphing faces, jitter
+> text, letters, captions, subtitles, watermark, logos, brand logos, sponsor logos, real sports team logos, human characters, human hands, extra limbs, extra fingers, fused paws, duplicate characters, deformed ears, missing ear stitches, scar on wrong ear, changing jersey number, team name lettering on jerseys, words on clothing, photorealistic humans, horizontal letterbox, black bars, low resolution, smeared motion, flicker, morphing faces, jitter
 
 If the Higgsfield model has no negative-prompt field (check in Higgsfield), add a final sentence to the prompt: "Avoid: no text, no logos, no humans, no extra limbs, no flicker, no black bars."
 
@@ -191,8 +202,8 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 | 9 | 0:34.0–0:38.0 | 4.0s | 5s | I2V | Tip-off |
 | 10 | 0:38.0–0:44.0 | 6.0s | 10s | I2V | Low tracking crossover; the defender stumbles |
 | 11 | 0:44.0–0:50.0 | 6.0s | 10s | I2V | Slow-mo dunk over Vale; buzzer |
-| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | Embers line up behind Rook |
-| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BUNNYVERSE end card |
+| 12 | 0:50.0–0:54.0 | 4.0s | 5s | I2V | BunnyGang teammates line up behind Rook |
+| 13 | 0:54.0–1:00.0 | 6.0s | 10s | I2V | Rook points up; BunnyVerse logo end card |
 
 **Total used:** 60.0s. **Total per pass:** 12 video renders (about 75s) plus about 12 keyframe stills. Variations and retakes are limited by the credit plan in Section 7.4. Where possible, make a variation by changing the keyframe rather than re-rolling the video, after checking the cost of each in Higgsfield.
 
@@ -204,7 +215,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Vertical framing:** the hoop sits at the upper-middle of the frame (around y=400–700) and Rook's body runs down the centre column.
 - **Source:** **trim the peak 2s of Shot 11 (no extra render).** Only if Shot 11 has no clean peak, make this as its own 5s I2V clip.
 - **Keyframe prompt (image, fallback only):**
-  > Extreme low-angle view from directly beneath a basketball hoop looking straight up. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce focused expression, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, hangs in mid-air above the rim with the ball raised. Giant jumbotron and deep red stage lights through haze behind, cool blue rim light on his fur. Vertical 9:16 frame, subject centered, generous headroom, key action in the middle of the frame, lower quarter of frame kept to simple background. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
+  > Extreme low-angle view from directly beneath a basketball hoop looking straight up. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce focused expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, hangs in mid-air above the rim with the ball raised. Giant jumbotron and deep red stage lights through haze behind, cool blue rim light on his fur. Vertical 9:16 frame, subject centered, generous headroom, key action in the middle of the frame, lower quarter of frame kept to simple background. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
 - **Video prompt (fallback only):**
   > Slow motion. ROOK, the tan rabbit with the stitched right ear in the black number 18 jersey with red trim, slams the basketball down through the net, which whips upward, his ears and fur rippling. Camera: static extreme low angle from beneath the hoop, 18mm lens. Deep red stage lights through haze, cool blue rim light. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, rich contrast.
 - **Negative:** base negative + `camera shake, blurry ball, multiple balls`
@@ -219,7 +230,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Keyframe prompt:**
   > Dusk on a cracked outdoor street basketball court at the bottom of a vertical city. ROOK, an anthropomorphic rabbit basketball player: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, lean athletic build, wearing a faded charcoal hoodie with sleeves pushed up, black shorts, black wristbands with red and white stripes, worn red-and-black unbranded high-top sneakers, stands alone mid-shot releasing a jump shot toward a chain-net hoop. Chain-link fence, amber streetlights, teal dusk sky, glowing tiered burrow-towers rising above. Vertical 9:16 frame, subject centered full body, generous headroom, lower quarter of frame kept to empty cracked court. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, light haze, rich contrast.
 - **Video prompt:**
-  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Burrowpeak: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
+  > ROOK, the tan rabbit with the stitched right ear in a charcoal hoodie and striped black wristbands, finishes his jump shot and the ball rattles through the chain-net hoop. Camera: crane up and tilt up, rising past the hoop and the chain-link fence to reveal Verse Capital: glowing burrow-towers carved in tiers up a giant cliff, bridges and stair-ramps between levels, warm windows, and a crown-shaped glass arena glowing red at the very top. Amber streetlights, teal dusk sky. Vertical 9:16, smooth rising move. Premium stylized 3D feature-animation look, cinematic lighting, light haze, rich contrast.
 - **Negative:** base negative + `daylight, crowds on the street court, cars, readable signs`
 - **On-screen text:** the AI label continues to 0:03. Card **"FROM THE ROOTS"** 0:04.0–0:06.5, centre of the safe band (around y=1150–1300).
 
@@ -309,7 +320,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Mode:** I2V. The keyframe has both characters, so use the Rook character plus the Vale reference.
 - **Gen:** 5s. **Trim:** use 0.5s–4.5s.
 - **Keyframe prompt:**
-  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black jersey with red trim and a red number 18 outlined in white, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Low angle at center court of a packed indoor arena, glossy red-lacquered court with glowing blue lines, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels, black wristbands with red and white stripes, crouched for a jump ball facing VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1. A basketball hangs in the air above them. Vertical 9:16 frame, both players centered, ball near the top. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, and VALE, the silver-white hare number 1, leap for the tip-off. Rook reaches higher and taps the ball away first. Camera: low angle, slight dolly in, 24mm lens. Vertical 9:16, subjects centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `human referee, two balls, characters merging, grey fur on rival`
@@ -323,7 +334,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Mode:** I2V.
 - **Gen:** 10s. **Trim:** use 2.0s–8.0s. If the model caps at 5s, make two clips and cut at the crossover.
 - **Keyframe prompt:**
-  > Low view at ball height on a glossy red-lacquered basketball court with glowing blue lines in a packed arena, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, dribbling low toward the viewer, facing a silver-white hare defender with black-tipped ears in a white jersey with ice-blue trim who is crouched to guard him. Vertical 9:16 frame, Rook centered, generous headroom. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
+  > Low view at ball height on a glossy red-lacquered basketball court with glowing blue lines in a packed arena, deep red stage lights through haze, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, dribbling low toward the viewer, facing a silver-white hare defender with black-tipped ears in a white jersey with ice-blue trim who is crouched to guard him. Vertical 9:16 frame, Rook centered, generous headroom. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, hits a lightning-fast crossover dribble. The silver-white hare defender lunges the wrong way and stumbles to the floor. Rook drives past toward the camera and the camera whips to follow him. Camera: low tracking shot at ball height, 18mm lens, motion blur on limbs. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze.
 - **Negative:** base negative + `ball stuck to paw, ball changing size, defender injured, blood, grey fur on defender`
@@ -337,7 +348,7 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 - **Mode:** I2V.
 - **Gen:** 10s. **Trim:** use 1.5s–7.5s. Its peak 2s also becomes Shot 1. If the model caps at 5s, make two clips: takeoff, then a second clip from the takeoff clip's last frame for the slam.
 - **Keyframe prompt:**
-  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Rook centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
+  > Extreme low angle from beneath a basketball hoop in a packed indoor arena, giant jumbotron with blank glowing screens and deep red stage lights through haze above, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, fierce expression, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, red-and-black unbranded high-top sneakers, rising toward the rim with the ball cocked back, VALE, a tall silver-white hare with black-tipped ears in a white jersey with ice-blue trim and an ice-blue number 1, leaping to block from below. Vertical 9:16 frame, hoop top-center, Rook centered. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, rich contrast.
 - **Video prompt:**
   > Slow motion. ROOK, the tan rabbit number 18 with the stitched right ear, soars over VALE, the silver-white hare number 1, who leaps to block and misses. Rook slams the ball through the hoop, net whipping, rim shaking, crowd erupting in camera flashes. Camera: static extreme low angle from beneath the hoop, 18mm lens. Vertical 9:16, subject centered. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, rich contrast.
 - **Negative:** base negative + `ball missing the hoop, broken backboard, glass shards, readable scoreboard, grey fur on rival`
@@ -345,35 +356,44 @@ If the Higgsfield model has no negative-prompt field (check in Higgsfield), add 
 
 ### Shot 12 — 0:50.0–0:54.0 (4.0s)
 
-- **Description:** matches the teaser lineup, rebuilt for vertical. Rook walks toward the camera with Embers teammates falling in close behind him, stacked in depth rather than side by side. A Frostline player is blurred in the background.
+- **Description:** matches the teaser lineup, rebuilt for vertical. Rook walks toward the camera with BunnyGang teammates falling in close behind him, stacked in depth rather than side by side. A Frostline player is blurred in the background.
 - **Vertical framing:** Rook is centred, framed from the knees up. Teammates sit over each shoulder in depth.
 - **Camera:** slow dolly back, 35mm, at chest height.
 - **Mode:** I2V.
 - **Gen:** 5s. **Trim:** use 0.5s–4.5s.
 - **Keyframe prompt:**
-  > On a glossy red-lacquered basketball court in a packed arena, hoop and deep red stage lights through haze behind, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black shorts with red side panels and white piping, black wristbands with red and white stripes, walking toward the viewer, three brown rabbit teammates in matching black jerseys with red trim close behind his shoulders in depth, a silver-white hare in a white jersey with ice-blue trim blurred far behind. Vertical 9:16 frame, Rook centered knees-up, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
+  > On a glossy red-lacquered basketball court in a packed arena, hoop and deep red stage lights through haze behind, cool blue rim light. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black shorts with red side panels and white piping, black wristbands with red and white stripes, walking toward the viewer, three brown rabbit teammates in matching black jerseys with red trim, small white crown emblems and plain red numbers, no lettering close behind his shoulders in depth, a silver-white hare in a white jersey with ice-blue trim blurred far behind. Vertical 9:16 frame, Rook centered knees-up, generous headroom. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, shallow depth of field, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, walks toward camera with swagger as his three teammates in black and red jerseys fall in behind him, chests out. Camera: slow dolly back, 35mm lens, chest height. Vertical 9:16, Rook centered. Premium stylized 3D feature-animation look, cinematic lighting, shallow depth of field.
 - **Negative:** base negative + `teammates with number 18, teammates with scarred ears, identical clones, grey rabbit rival`
 - **On-screen text:** caption "Watch me."
 
-### Shot 13 — 0:54.0–1:00.0 (6.0s) — BUNNYVERSE end card
+### Shot 13 — 0:54.0–1:00.0 (6.0s) — BunnyVerse logo end card
 
-- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BUNNYVERSE card is composited in the edit.
-- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=900–1150). His finger reaches up into clean dark space at y=300–700, where the logo sits.
+- **Description:** matches the teaser end frame. Rook raises one finger straight up and holds it while the crowd roars. The BunnyVerse logo card is composited in the edit.
+- **Vertical framing:** Rook is framed chest-up in the lower-middle of the frame (head around y=950–1200). His finger points up toward the logo. Keep the fingertip below the tagline (about y=860), or let it pass behind the logo layer. The upper frame (y=300–850) stays clean dark space for the logo and tagline.
 - **Camera:** slow dolly in, 50mm.
 - **Mode:** I2V. The teaser end frame is the best reference for the pose, so build the 9:16 keyframe from the Rook character with that pose.
 - **Gen:** 10s. **Trim:** use 2.0s–8.0s. The point-up lands at about 0:54.5 in the cut and the hold runs under the card. If the model caps at 5s, use 5s and freeze the last 1s under the card.
 - **Keyframe prompt:**
-  > Chest-up shot in a packed indoor arena, glowing hoop and deep red stage lights through haze far behind, cool blue rim light, cheering anthropomorphic rabbit fans out of focus. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim and a red number 18 outlined in white, black wristbands with red and white stripes, looking at the viewer with his arm starting to rise. Vertical 9:16 frame, Rook centered in the lower-middle of frame, large clean dark space in the upper third. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
+  > Chest-up shot in a packed indoor arena, glowing hoop and deep red stage lights through haze far behind, cool blue rim light, cheering anthropomorphic rabbit fans out of focus. ROOK, an anthropomorphic rabbit basketball star: tan-golden fur, cream muzzle and chest, tall upright ears, his right ear torn with a pink scar closed by black cross-stitches, amber eyes, confident smirk, lean athletic build, wearing a black basketball jersey with red trim, a small white crown emblem on the chest above a red number 18 outlined in white, no lettering on the jersey, black wristbands with red and white stripes, looking at the viewer with his arm starting to rise. Vertical 9:16 frame, Rook centered in the lower-middle of frame, large clean dark space in the upper third. Premium stylized 3D feature-animation look, soft fur with fine strand detail, cinematic lighting, volumetric haze, shallow depth of field, rich contrast.
 - **Video prompt:**
   > ROOK, the tan rabbit number 18 with the stitched right ear, slowly raises one index finger straight up toward the rafters and holds the pose, breathing hard, as the crowd roars behind him. Camera: slow dolly in, 50mm lens. Vertical 9:16, Rook centered low in frame, clean dark space in the upper third. Premium stylized 3D feature-animation look, cinematic lighting, volumetric haze, shallow depth of field.
 - **Negative:** base negative + `two fingers, peace sign, fist, rude gesture, title text`
-- **On-screen text: one BUNNYVERSE card, 0:55.0–1:00.0:**
-  - From 0:55.0: the **BUNNYVERSE** logo (founder's existing teaser lettering, crown over the Y) at y about 300–650.
-  - From 0:56.5: the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked line under the logo, at y about 680–740, as in the teaser lockup.
+- **On-screen text: one BunnyVerse logo card, 0:55.0–1:00.0:**
+  - **0:55.0–0:56.4, animated logo reveal** (done in the edit):
+    - 0:55.0: the red chrome orbit swoosh draws on (about 0.4s).
+    - 0:55.2: the basketball spins in and scales up from about 80%, with motion blur.
+    - 0:55.5: chrome "BUNNY" slides in from the left and red "VERSE" from the right. They lock at 0:55.8, with a chrome glint sweep.
+    - 0:56.0: the bunny ears pop up with a squash-and-stretch bounce, settling by 0:56.4.
+    - After that, a slow glint idles until 1:00.
+  - **Logo size and position:** about **900px wide** (about 450px tall at the file's 2:1 ratio), centred horizontally (x about 90–990). Top at about y=300, so the ear tips sit near y=300 and the base near y=750.
+  - **From 0:56.5:** the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked white line under the logo, at y about 780–840.
   - From 0:58.0: **"Follow @bunny___gang"** and **"AI-generated animation"** at y about 1150–1400.
-- **Lettering:** use the founder's existing BUNNYVERSE logo from the teaser. Ask the founder for the clean source file on a transparent background, so it isn't lifted from the 848x478 teaser frame. If no clean file exists, re-export it from Higgsfield at 1080px or wider. It is composited in the edit; don't ask the video generator to render it in-shot.
+- **Logo file:** use the **founder's logo file** (transparent PNG, 1774x887, RGBA). It is a separate brand's asset. **Don't copy it into this repo**; the editor gets it directly from the founder.
+  - The animated reveal needs the swoosh, ball, ears and the two words on separate layers. Ask the founder for a layered source file if one exists. Otherwise the editor cuts mattes from the flat PNG. The fallback is a simple scale-in punch with a light flash and glint sweep.
+  - Don't ask the video generator to render the logo in-shot.
+- **Safe-zone note:** 900px is wider than the 720px safe band (x=180–900), so about 90px of the logo extends into each side margin. At this height (y about 300–750) the platform side rails usually sit lower down the frame, but **check the end card against a TikTok/Reels/Shorts overlay**. If the "E" of VERSE is covered, scale the logo to about 720px wide (about 360px tall).
 
 ---
 
@@ -392,7 +412,7 @@ The VO is sparse so the trailer works muted, and every line is captioned. All vo
 | 0:25.0–0:28.0 | VALE | "Nobody climbs this high from the Roots." |
 | 0:29.0–0:44.0 | — | No VO. Music and crowd carry the arena section. |
 | 0:50.5–0:53.0 | ROOK | "Watch me." |
-| 0:56.5–0:59.0 | ROOK (closing line, over the BUNNYVERSE card) | "Bigger dreams. Higher levels." |
+| 0:56.5–0:59.0 | ROOK (closing line, over the BunnyVerse logo card) | "Bigger dreams. Higher levels." |
 
 I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rook's voice for it means only three voices to design and license.
 
@@ -433,7 +453,7 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | Arena | 0:29–0:38 | **BEAT DROP at 0:29.0** (full beat, brass stabs) | Crowd swell on the drop, PA reverb, whistle and ball toss at tip-off (0:35) |
 | Action | 0:38–0:44 | Beat continues; 808 slide on the crossover | **Sneaker squeaks 0:39–0:41**, defender thud, crowd "OHHH" (0:42) |
 | Dunk | 0:44–0:50 | Music cuts out at takeoff (0:45.0), leaving heartbeat and breath; **biggest hit on impact 0:46.5** | Rim shake, **buzzer at 0:48.5**, **crowd eruption 0:46.5–0:50** |
-| End card | 0:50–1:00 | Choir and brass outro; **final hit on the BUNNYVERSE logo slam (0:55.0)**; music ducks under the closing VO line (0:56.5); ring out to 1:00 | Crowd chant under, one logo whoosh |
+| End card | 0:50–1:00 | Choir and brass outro; **orbit swoosh SFX at 0:55.0, final hit as the logo locks (0:55.8), soft "pop" on the ears (0:56.0)**; music ducks under the closing VO line (0:56.5); ring out to 1:00 | Crowd chant under, one logo whoosh |
 
 ### 4.3 Text cards and labels (all added in the edit, 9:16 positions)
 
@@ -443,8 +463,8 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when the follow line uses that space |
 | 0:04.0–0:06.5 | **FROM THE ROOTS** | y around 1150–1300 |
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
-| 0:55.0–1:00 | **BUNNYVERSE** logo (teaser lettering) | y around 300–650 |
-| 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 680–740 |
+| 0:55.0–1:00 | **BunnyVerse logo** (founder's logo file), animated reveal 0:55.0–0:56.4 | About 900px wide, centred, y about 300–750 (720px fallback) |
+| 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 780–840 |
 | 0:58.0–1:00 | **Follow @bunny___gang** · **AI-generated animation** | y around 1150–1400 |
 
 The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The follow line is temporary; see the handle note in Section 6.
@@ -460,7 +480,7 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
   - Keep clear 220px at the top, 500px at the bottom, 180px on the left and 180px on the right.
   - All text and key action goes inside the **720x1200 band from x=180–900, y=220–1420**.
 - **Typical positions:**
-  - Logo: y about 300–650. Tagline: y about 680–740.
+  - Logo: about 900px wide, centred, y about 300–750 (the only element allowed past the 720px band; overlay check required). Tagline: y about 780–840.
   - Cards and captions: y about 1150–1400.
   - Faces and ball: the middle of the band.
 - **Bottom of the frame:** the lowest 500px is covered by the caption, music and CTA stack on all three apps. The vertical composition lock keeps that area to floor or background only.
@@ -477,16 +497,16 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
 | 0:05.5–0:07.0 | Shot 7 (1.5s) | Vale's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BUNNYVERSE** card: logo from 0:12.0, tagline from 0:12.8, "Follow @bunny___gang" and the AI label from 0:13.5 |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BunnyVerse logo** with a compressed reveal (swoosh and ball 0:12.0–0:12.3, words lock at 0:12.5, ears pop 0:12.5–0:12.8). Tagline from 0:12.8; "Follow @bunny___gang" and the AI label from 0:13.5. Same size and position as the 60s card. |
 
-VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the logo hit at 0:12.0. The cutdown reuses the 60s renders and costs no extra credits.
+VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the logo hit at 0:12.5. The cutdown reuses the 60s renders and costs no extra credits.
 
 ### 5.3 Optional 16:9 secondary cut (YouTube, X, web)
 
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
 - **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
 - **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Rook character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
-- The 16:9 end card is the same single BUNNYVERSE card, with the logo and tagline centred and the follow line and AI label below.
+- The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and the follow line and AI label below.
 
 ---
 
@@ -532,7 +552,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 6. [ ] Rough cut with temp music. **The founder reviews the draft cut.**
 7. [ ] **Founder approves final-resolution (HD) renders per clip.** HD credits come out of the same 350 cap. If HD won't fit, stop and ask the founder.
 8. [ ] **The founder confirms that the AI voice tool's licence** covers commercial use on social platforms (4.1). Music confirmed as founder-created on Higgsfield or licensed. T&S checks both.
-9. [ ] Founder supplies the clean BUNNYVERSE logo file (teaser lettering). Final edit:
+9. [ ] **Founder's logo file is in hand** (transparent PNG, 1774x887). Get the layered source if one exists. Don't commit it to this repo. Final edit:
    - labels, captions and a safe-zone overlay check;
    - exports for the 9:16 master and the 15s cutdown (plus the optional 16:9).
 10. [ ] **T&S pre-publish verdict** (CLEAR / CLEAR WITH CHANGES / BLOCKED), then **the founder approves publishing.**
@@ -552,15 +572,17 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - T&S still reviews the overall concept.
 2. **Red/black kit compared with a real NBA team.** A black jersey with red trim and red numbers on a red-themed court resembles a real NBA franchise's colour identity.
    - Don't copy any real team's striping, pinstripes, wordmark style or animal-head logo.
-   - Consider an original Embers chest mark.
+   - The BunnyGang chest mark is only a small white crown above #18. No team-name lettering (item 10).
    - Prompts say "unbranded" and the negatives block team logos.
 3. **Rabbit-head emblem on the teaser's jumbotron** (and possibly at centre court). A rabbit-head silhouette mark could be confused with a well-known adult-entertainment brand's rabbit logo.
    - Shot 8's negatives block it.
    - Any team or league marks should be designed on purpose, and T&S reviews them.
-4. **BUNNYVERSE logo lettering (existing teaser lettering, crown over the Y):** founder-created on Higgsfield.
+4. **BunnyVerse logo (founder's logo file, 2026-11-29)** replaces the teaser's brush lettering.
+   - **Ownership:** the founder hasn't said which tool made the new logo. **T&S check:** confirm the founder owns it and that the tool's terms allow commercial and trademark use. If it was made on Higgsfield, confirm the founder's Higgsfield plan grants that.
+   - **Comparison risk (new):** a basketball with an orbit ring, combined with rabbits playing basketball, invites comparison with a famous rabbit-basketball film's logo. Item 1 already covers the concept-level overlap; the logo makes it more direct. **T&S and the attorney should look at the logo before any merch or paid promotion.** Possible mitigations, if advised: change the orbit swoosh, the ball placement or the overall lockup.
    - **T&S check:** confirm that the founder's Higgsfield plan grants commercial use, including use as a logo or trademark.
-   - Check that the crown-over-the-Y motif doesn't closely resemble an existing crown mark.
-   - The BunnyVerse game below uses "Wizard Kings" royalty language, so the attorney should see the crown motif alongside the name.
+   - **Crown:** the crown is no longer in the logo. It remains a story motif (the crown-shaped Summit arena and the small jersey emblem). Check it doesn't closely resemble an existing crown mark.
+   - The BunnyVerse game in item 5 uses "Wizard Kings" royalty language, so the attorney should see the crown motif alongside the name.
 5. **The BunnyVerse name (brand chosen by founder decision, 2026-11-29).** The preliminary knockout in `../marketing/bunnygang-name-options.md`, Section 3A, found **no BUNNYVERSE registration**. It did find **three known prior unregistered users**:
    - **Psycho Bunny**: its "Bunnyverse" NFT-holder community and shop (apparel and NFT). The newest source found is from 2023; current status unknown.
    - **The BunnyVerse NFT game developer**: *The Search For Warren* (NFT tower-battle game, "BNV" tokens). Single third-party source; current status unknown.
@@ -568,7 +590,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
    Further notes:
    - **Shared lead word.** "BunnyVerse" shares its lead word with the registered BUNNY GANG mark, whose owner enforces it. Section 3A rates the risk of a "BUNNY-" family argument in classes 9/25/41 as low to moderate.
-   - **Story overlap.** Story names have been moved away from the BunnyVerse game: "Warren City" became "Burrowpeak", and "Leporia" is not used (it sits near that game's "Leporiad").
+   - **Story overlap.** Story names have been moved away from the BunnyVerse game: "Warren City" became "Verse Capital" (via the interim "Burrowpeak"), and "Leporia" is not used (it sits near that game's "Leporiad").
    - **Recommendation: attorney review before merch, any trademark filing or paid promotion** under BunnyVerse. Organic posting is the founder's call, with this risk on record.
    - The social handle `@bunny___gang` still contains "gang". Move to `[BUNNYVERSE HANDLE]` once the name is cleared (Section 6). Check handle availability manually.
 6. **Teaser, Rook character and teaser audio:** founder-created on Higgsfield.
@@ -580,6 +602,12 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
    - The founder confirms the voice tool's commercial-use licence (4.1).
    - Any new music is founder-made on Higgsfield or licensed, with no sound-alikes.
 9. **Disclosure.** T&S signs off on the "AI-generated animation" label wording.
+10. **"BunnyGang" as the in-story team name (T&S note).** It overlaps the registered **BUNNY GANG** mark (Reg. 6542666, classes 9/25/41), which its owner enforces. Using the name in-story in the trailer is the founder's call. Rules:
+    - **Don't print "BunnyGang" as a wordmark on jerseys** in any way that could read as merch. Generation prompts keep jersey text generic: only the small crown and #18, with team-name lettering in the negatives.
+    - **Don't sell BunnyGang-branded goods.**
+    - **Don't use #BunnyGang** (Section 6).
+    - **Get attorney review before any merch or paid promotion** that features the team name.
+    - The name may appear in VO or captions only as story dialogue; none of the current lines use it.
 
 ### 7.4 Credit plan (cap: about 350 Higgsfield credits)
 
@@ -661,5 +689,5 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 ## 8. Open questions for the founder
 
-1. **Names:** what are your names for the hero #18, the rival captain #1, the coach, the hero's team, the rival team, the city, the lower district and the top arena? Fill them in under "Names to fill in".
+1. **Names:** what are your names for the hero #18 ("Rook" stays until you send it), the rival captain #1, the coach, the rival team, the lower district and the top arena? The city (Verse Capital) and the hero's team (BunnyGang) are set. Fill the rest in under "Names to fill in".
 2. **BunnyVerse handle:** once the attorney clears BunnyVerse, which handle replaces `@bunny___gang` (`[BUNNYVERSE HANDLE]`) on the end card, the 15s cut, the caption and the pinned comment? (7.3, item 5.)
