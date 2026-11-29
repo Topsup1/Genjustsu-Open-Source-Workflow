@@ -433,6 +433,18 @@ I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rey
 - Create each character with **Voice Design** (voice from a text description, below). It's your own voice and can't be pulled. Don't use Voice Library/community voices for recurring characters, and don't clone anyone.
 - Generate final lines on a non-beta model. Save the voice ID, plan screenshot and the terms page (PDF) in the project folder.
 
+**VO takes generated 2026-11-29** (ElevenLabs flow "BunnyVerse trailer VO", model eleven_v4, 2 takes per line, 448 credits total). Founder picks one take per line; the editor trims to the slot.
+
+| Line | Slot | Take A | Take B | Fit |
+|---|---|---|---|---|
+| REYO "Down here, they tell you to keep your ears low." | 3.0s | 2.96s | 3.04s | fits |
+| REYO "Mine never listened." | 3.0s | 1.60s | 1.60s | fits |
+| GORRICK "Every level up costs something, kid. You ready to pay?" | 3.5s | 3.68s | 3.68s | 0.2s long: start at 0:12.3 or tighten the beat after "kid" |
+| REYO (out of breath) "Every day." | 1.5s | 1.92s | 2.08s | 0.4–0.6s long: let it run to 0:23.6 under the sprint, or trim the breath |
+| SEVERIN "Nobody climbs this high from the Roots." | 3.0s | 2.48s | 2.56s | fits |
+| REYO "Watch me." | 2.5s | 0.96s | 0.88s | fits |
+| REYO "Bigger dreams. Higher levels." | 2.5s | 2.64s | 2.72s | 0.2s long: start at 0:56.3 |
+
 **Saved voices:** REYO = ElevenLabs voice **"Reyo (BunnyVerse #18)"**, voice ID `h2oVQKM3hVvQuSLCpoqy` (Voice Design, model eleven_ttv_v3, preview 3 of 3, chosen by founder 2026-11-29; Creator plan). GORRICK = **"Coach (BunnyVerse)"**, voice ID `78u0aO7lq5veicfcqXG0` (preview 3 of 3). SEVERIN = **"Rival Captain (BunnyVerse)"**, voice ID `hivnDOFKSuoeqBVIkQPs` (preview 2 of 3). Both Voice Design, eleven_ttv_v3, chosen by founder 2026-11-29; character names are now set (Gorrick, Severin). **The voice IDs and the saved voice names "Coach (BunnyVerse)" and "Rival Captain (BunnyVerse)" stay unchanged.**
 
 **Voice-design brief (paste one description per voice into ElevenLabs Voice Design):**

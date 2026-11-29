@@ -223,3 +223,19 @@ Needs legal counsel: **yes.** Trademark conflict and clearance before use or fil
 - [S2] Search for the bunnyverse handles (no account identified); example result: https://beacons.ai/i/blog/bunny-hedaya-bio
 - [S3] Search "@bunnygang" (no platform account identified): https://rugdoc.io/project/the-bunny-gang/
 - [S4] Hemifran artist page (lists facebook.com/BunnyGangBand): https://hemifran.com/artist/The%20Bunny%20Gang/
+
+---
+## Update 2026-11-29 (Chief of Staff, from founder screenshots)
+
+**Gate 2, Higgsfield plan: CLEAR for new generation.** Founder's Higgsfield account "bunnyverse" is on the **Ultra Plan** (paid), 387 credits left. Still open: confirm the original teaser, Rook character images, logo and audio were made while on a paid plan (check generation dates against billing history).
+
+**Instagram @bunny___gang (founder screenshot): facts for the attorney and T&S**
+- Display name **"BUNNY VERSE"**; bio "STRIVE TO BE GREAT / BUNNY VERSE COMING SOON / STAY TUNED"; category "Community"; Instagram shows the "AI-generated profile" label.
+- **472 posts, 1,831 followers, 61 following.** Linked: Threads (bunny__gang handle) and a Facebook page "Greatness4u".
+- Profile image: the #18 hero rabbit in a red/black kit. A story highlight is named **"BG"**.
+- So both "bunny gang" (handle) and "BUNNY VERSE" (display name, bio) are already in public use.
+
+**New T&S flags (review before the trailer posts to this account):**
+1. A pinned post appears to show a photo and quote of a well-known real basketball player. Using a real person's image in a brand account's posts needs rights (photo licence) and must not imply endorsement. Founder to confirm the source; consider unpinning until checked.
+2. Some posts/highlights appear to show real people training (e.g. "Shooting flat: before/after"). If these are not the founder or people who agreed, get permission or remove.
+T&S did not identify anyone from their face; these are descriptions of what is visible.

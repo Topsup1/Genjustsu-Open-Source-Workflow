@@ -24,7 +24,10 @@ Marketing 600,000 · Media Studio 500,000 · HQ Monitor 450,000 · Trust & Safet
 | Tool | Plan | Monthly cost | Renewal | Used for | Owner |
 |---|---|---|---|---|---|
 | ElevenLabs | Creator (active) | founder to confirm | 2026-12-28 (credit reset) | BunnyVerse voices | Founder |
-| Higgsfield | founder to confirm | | | BunnyVerse video/images | Founder |
+| Higgsfield | **Ultra** (account "bunnyverse"; founder screenshot 2026-11-29) | | | BunnyVerse video/images | Founder |
 | Enhancor | | | | Genjustsu Seedance generation | Founder |
 | Replicate | | | | Genjustsu Demucs/depth/SAM | Founder |
 | Claude (Anthropic) | Pro | founder to confirm (check billing) | | All HQ agents (TEIN and BunnyVerse) | Founder |
+
+## Higgsfield balance (founder screenshot, 2026-11-29 21:19)
+Account **bunnyverse**, **Ultra Plan**, **387 credits left**. Trailer cap ~350 credits, so the cap uses about 90% of the current balance; plan a top-up before retakes or HD.
