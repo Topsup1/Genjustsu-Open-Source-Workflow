@@ -290,3 +290,107 @@ Why rename: Instagram username changes keep followers, posts and insights, so yo
 - Prior context: `headquarters/out/trust-safety/bunnyverse-clearance.md` (BUNNY GANG Reg. 6542666; Bunnyverse uses)
 - Bunnyverse fresh knockout (Section 3A): https://trademarks.justia.com/979/29/bunny-97929553.html ; https://www.psychobunny.com/blogs/psycho-bunny-blog/bunnyverse ; https://www.prweb.com/releases/2022/9/prweb18884367.htm ; https://prnewswire.com/news-releases/menswear-brand-psycho-bunny-drops-exclusive-hero-bunny-nft-collection-301730930.html ; https://skich.app/games/search-for-warren ; https://itch.io/event/17167547 ; https://apps.apple.com/app/id6448896091 ; https://trademark.justia.com/984/43/bunny-98443621.html ; https://toybook.com/firefly-brand-licensing-agent-sunny-bunnies/ ; https://www.favikon.com/blog/who-is-bunny-hedaya
 - Variant searches: https://www.themarysue.com/tag/burrows-end/ ; https://en.wikipedia.com/wiki/Burrow
+
+---
+
+## Hero name
+
+> **DRAFT - not approved for publishing.** Founder request 2026-11-29: name the #18 hero (placeholder "Rook", rejected because it's an everyday word that could render as a bird). Target: catchy, less common on the web, 1-2 syllables, chantable, works in VO and on a jersey back.
+> **This is a search-crowding check, not a trademark clearance.** Character names are rarely trademarks on their own, but if the hero's name will go on merch or a game title, the attorney should check it with the brand.
+
+**Brief update and a flag.** The brief now names the brand **BunnyVerse**, the city **"Verse Capital"** and the hero's team **"BunnyGang"**. I've written the hero names to work with that setup. But two points still stand from earlier in this file and from T&S:
+- **"BunnyGang" as the team name is still the live registered mark BUNNY GANG (Reg. 6542666)**, which covers class 41 entertainment, and the owner enforces it. Putting it on the hero's jersey in an animated series is still use in entertainment, and later on merch.
+- **BunnyVerse** has three prior unregistered users (Section 3A).
+
+T&S's "BLOCKED for publishing" verdict on the Bunny Gang name hasn't changed. I recommend the founder sees this before the team name gets locked into renders, VO or jersey art. "Verse Capital" has not been searched.
+
+### H1. Exclusions applied
+
+- **From the brief:** Warren, Leporia, Leporiad, Wizard Kings, Hop/Hoppers, Bugs, Lola, Buster, Roger, Peter, Thumper, Judy, Max, Jack.
+- **Famous rabbits, also out:** Babs, Hazel, Fiver, Bigwig, Miffy, Oswald, Br'er, Harvey, Usagi, Bonnie, Snowball, Stitch, Remy-likes.
+- **Real NBA names and nicknames, also out:** Zion, Ja, Dame, Klay, Kobe, Bron, Melo, Luka, Zeke, Trey, Dray and similar.
+- **Words a generator might draw literally, also out:** Blaze, Dash, Rex (dinosaur), Oro (gold), Ace, Jet, Brick.
+
+### H2. Candidates (24) with catchiness scores
+
+Catchiness is three 1-5 scores, totalled out of 15:
+- **Chant:** two clean beats with hard consonants, so a crowd can shout it.
+- **One-hear:** remembered after hearing it once.
+- **Pairs:** sounds good as "#18 ___" in VO, on a jersey back, and next to the team name.
+
+Web-uniqueness is shown only for the 10 names I scanned (see H3).
+
+| # | Name | Say it | Type | Chant | One-hear | Pairs | Catchy /15 | Web-unique | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Reyo** | REY-oh | Invented (Spanish *rey* = king) | 5 | 5 | 5 | **15** | **High** | The crown motif is hidden in the name. Avoid "Rey" as the nickname (Star Wars, Rey Mysterio). |
+| 2 | **Zavi** | ZAH-vee | Invented / rare | 5 | 4 | 5 | **14** | **High** | The Z gives it snap on a jersey. |
+| 3 | **Kazo** | KAH-zoh | Rare (Japanese place name) | 5 | 5 | 4 | **14** | Med | Some people will hear "kazoo". |
+| 4 | Tavo | TAH-voh | Real nickname (Gustavo) | 4 | 4 | 4 | 12 | Med | Grounded and street, but common as a nickname. |
+| 5 | Vexo | VEX-oh | Invented | 4 | 4 | 3 | 11 | Med | "Vex" reads negative, and there's a tech brand of the same name. |
+| 6 | Zaro | ZAR-oh | Rare surname | 4 | 4 | 4 | 12 | Med | An *Arknights* character, and close to Zoro (*One Piece*). |
+| 7 | Jalo | JAH-loh | Real Finnish name | 3 | 3 | 3 | 9 | Med | English readers may say "J.Lo". |
+| 8 | Kyro | KY-roh | Invented / existing | 4 | 4 | 4 | 12 | Low | Crowded: a game, a GPU line, a distillery. |
+| 9 | Royo | ROY-oh | Spanish surname | 4 | 4 | 4 | 12 | Low | Crowded: actor Andre Royo, painter Luis Royo, Royo Group. |
+| 10 | Rakai | rah-KY | Place name | 3 | 3 | 3 | 9 | Med | **Avoid:** best known as the Ugandan district at the centre of the early AIDS epidemic. |
+| 11 | Kito | KEE-toh | Rare name | 4 | 4 | 4 | 12 | not scanned | A music producer uses Kito. |
+| 12 | Tavi | TAH-vee | Rare name | 4 | 3 | 3 | 10 | not scanned | Tavi Gevinson (writer). |
+| 13 | Oryn | OR-in | Invented | 3 | 3 | 3 | 9 | not scanned | Soft. Weak chant. |
+| 14 | Riko | REE-koh | Name | 4 | 4 | 4 | 12 | not scanned | Common in anime. |
+| 15 | Talo | TAH-loh | Invented | 3 | 3 | 3 | 9 | not scanned | Flat. |
+| 16 | Davo | DAH-voh | Nickname | 4 | 3 | 3 | 10 | not scanned | Australian slang for "Dave". |
+| 17 | Kasho | KAH-shoh | Invented | 4 | 3 | 4 | 11 | not scanned | Sounds like "cash-o". |
+| 18 | Zoren | ZOR-en | Invented | 3 | 3 | 4 | 10 | not scanned | Two beats but a soft ending. |
+| 19 | Ezo | EH-zoh | Rare | 3 | 3 | 3 | 9 | not scanned | Also an old name for Hokkaido. |
+| 20 | Kairo | KY-roh | Name | 4 | 3 | 4 | 11 | not scanned | Sounds like Cairo/Kyro. |
+| 21 | Dax | DAX | Name | 5 | 4 | 4 | 13 | not scanned | Crowded (Star Trek, Dax Shepard). |
+| 22 | Jett | JET | Name | 5 | 5 | 4 | 14 | not scanned | Literal "jet" render risk, and a Valorant agent. Not recommended. |
+| 23 | Rexo | REX-oh | Invented | 4 | 4 | 4 | 12 | not scanned | "Rex" may render as a dinosaur. Not recommended. |
+| 24 | Kazi | KAH-zee | Rare (Swahili for "work") | 4 | 4 | 4 | 12 | not scanned | A hard-worker meaning suits the underdog. |
+
+### H3. Web-crowding scan: top 10 (accessed 2026-11-29 via search results)
+
+**Method:**
+- For each name, one exact-phrase search, plus one search combining it with "character", "rabbit" and "basketball".
+- The combined searches mostly returned generic Space Jam and rabbit pages that **didn't mention the name at all**. I read that as no rabbit or basketball character found under any of these names.
+- The ratings below come mainly from the exact-name searches.
+- **High** = no dominant meaning. **Med** = several mid-size uses. **Low** = one or more well-known uses.
+
+| Name | Rating | What the exact search showed | Evidence |
+|---|---|---|---|
+| **Reyo** | **High** | No entity uses the exact name. Results drifted to the near-spellings Reo and Ryo (REO Speedwagon, the Bakugan and Ōkami characters). Some GitHub users. | [Wikipedia: Reo](https://en.wikipedia.com/wiki/Reo), [Bakugan wiki: Ryo](https://bakugan.wiki/wiki/Ryo) |
+| **Zavi** | **High** | Only a fan-made World Anvil clan and Iranian place names spelled "Zaviyeh". | [World Anvil: Zavi](https://www.worldanvil.com/w/dalnaes-kaari13/a/zavi-organization), [Wikipedia: Zaviyeh](https://en.wikipedia.org/wiki/Zaviyeh,_Jolfa) |
+| **Kazo** | Med | A Japanese city (Saitama), a Ugandan town, and the KAZO airport code. No character. | [Wikipedia: Kazo](https://en.wikipedia.org/wiki/Kazo) |
+| Tavo | Med | Nickname for Gustavo, the Latin Grammy-nominated artist Tavo Man, an Italian river. | [Wikipedia: Tavo](https://en.wikipedia.com/wiki/Tavo), [Tavo Man](https://codamusic.me/artists/tavo-man) |
+| Vexo | Med | Vexo Analytics (React Native SDK), Vexos (electronics), a Hexo blog theme. | [npm: vexo-analytics](https://www.npmjs.com/package/vexo-analytics), [CB Insights: Vexos](https://www.cbinsights.com/investor/vexos) |
+| Zaro | Med | An *Arknights* game character (a "Wolf Lord"), a surname, a Croatian village. Close to Zoro. | [Moegirl: Zaro](https://zh.moegirl.org.cn/%E6%89%8E%E7%BD%97), [Wikipedia: Zoro](https://en.wikipedia.org/wiki/Zoro) |
+| Jalo | Med | A Finnish given name and surname, the Jalo Oasis in Libya, footballers named Jaló. | [Wikipedia: Jalo](https://en.wikipedia.org/wiki/Jalo) |
+| Rakai | Med (avoid) | The Ugandan district known for the early AIDS epidemic, a Fijian rugby player, an Indonesian king. | [Wikipedia: Rakai](https://en.wikipedia.org/wiki/Rakai) |
+| Kyro | Low | The *Kyro* puzzle game, PowerVR Kyro GPUs, Kyrö Distillery, the Kyro Studios indie developer. | [Wikipedia: Kyro](https://en.wikipedia.org/wiki/Kyro), [RAWG: Kyro](https://rawg.io/games/kyro) |
+| Royo | Low | Actor Andre Royo, painter Luis Royo, Royo Group (bathroom furniture). | [Wikipedia: Luis Royo](https://en.wikipedia.org/wiki/Luis_Royo), [Royo Group](https://royogroup.com/en/us) |
+
+### H4. Top 3
+
+| Rank | Name | Story reason | Crowd chant | Short nickname |
+|---|---|---|---|---|
+| **#1** | **Reyo** (REY-oh) | *Rey* means "king", so the street kid from the bottom tier carries the crown in his name before he earns it. The crown motif and "Higher levels" both point upward. | **"REY-O! REY-O!"**: two hard beats, stomp-clap. It also echoes the familiar "Day-O" call-and-response, so crowds pick it up instantly. | **"Ro"** for teammates and the coach. The arena calls him **"King Eighteen"**. Don't shorten it to "Rey" (Star Wars, Rey Mysterio). |
+| #2 | **Zavi** (ZAH-vee) | A sharp, unfamiliar name for a kid nobody up top has heard of. By the finals, everyone knows it. | **"ZA-VI! ZA-VI!"**, or "Z! Z! Z!" on defense. | **"Z"**. It looks great on a jersey: "Z 18". |
+| #3 | **Kazo** (KAH-zoh) | Kazo, Japan is famous for carp streamers. The carp that swims up the waterfall and becomes a dragon is the classic underdog-climb legend. That's an optional easter egg for lore fans. | **"KA-ZO! KA-ZO!"**: the punchiest consonants of the three. | **"Kaz"**. Watch for jokes about the "kazoo" sound. |
+
+**#1 pick: Reyo.**
+- It's the most catchy (15/15) and the most unique on the web (High).
+- Its meaning ties directly to the crown motif and the climb.
+- It's not an everyday English word, so it shouldn't render literally.
+
+**In VO and on the jersey:**
+- Rook's lines work with a straight swap.
+- Vale's line: "Nobody climbs this high from the Roots, Reyo."
+- Jersey back: "REYO 18".
+
+**Production note:** per the trailer bible's name-swap rules, use the name only as a label in Higgsfield prompts and keep the full lock-text description. Rename the Higgsfield character and reference files to match.
+
+**Before locking:**
+1. Founder says "Reyo" aloud in the ElevenLabs Rook voice to test the sound.
+2. Check the handles manually if the hero will get his own account (e.g. `reyo18`).
+3. If the name goes on merch or a game title, add it to the attorney's search.
+
+Hero-name sources (all accessed 2026-11-29 via search results): https://en.wikipedia.com/wiki/Reo ; https://bakugan.wiki/wiki/Ryo ; https://www.worldanvil.com/w/dalnaes-kaari13/a/zavi-organization ; https://en.wikipedia.org/wiki/Zaviyeh,_Jolfa ; https://en.wikipedia.org/wiki/Kazo ; https://en.wikipedia.com/wiki/Tavo ; https://codamusic.me/artists/tavo-man ; https://www.npmjs.com/package/vexo-analytics ; https://www.cbinsights.com/investor/vexos ; https://zh.moegirl.org.cn/%E6%89%8E%E7%BD%97 ; https://en.wikipedia.org/wiki/Zoro ; https://en.wikipedia.org/wiki/Jalo ; https://en.wikipedia.org/wiki/Rakai ; https://en.wikipedia.org/wiki/Kyro ; https://rawg.io/games/kyro ; https://en.wikipedia.org/wiki/Luis_Royo ; https://royogroup.com/en/us
