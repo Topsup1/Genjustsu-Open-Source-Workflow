@@ -564,7 +564,7 @@ On every platform, turn on the **AI / synthetic content toggle**: TikTok "AI-gen
 
 | Shot | Real person? / consent | Mask review | Keyframe | Draft video | HD | Publish |
 |---|---|---|---|---|---|---|
-| 1–13 | No real person on screen; N/A. AI voice licence confirmation **pending** (founder) | N/A (not a person-replacement job) | Not started: budget approved (about 350 credits), waiting on T&S review (gate 2) | Not started | Not approved | **DRAFT - not approved for publishing** |
+| 1–13 | No real person on screen; N/A. AI voice licence **verified** (ElevenLabs Creator, paid, 2026-11-29) | N/A (not a person-replacement job) | Not started: budget approved (about 350 credits), waiting on T&S review (gate 2) | Not started | Not approved | **DRAFT - not approved for publishing** |
 
 ### 7.3 IP and brand risks for Trust & Safety
 
