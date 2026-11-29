@@ -421,7 +421,7 @@ I moved the last line to 0:56.5 so it starts when the tagline appears. Using Rey
 - Create each character with **Voice Design** (voice from a text description, below). It's your own voice and can't be pulled. Don't use Voice Library/community voices for recurring characters, and don't clone anyone.
 - Generate final lines on a non-beta model. Save the voice ID, plan screenshot and the terms page (PDF) in the project folder.
 
-**Saved voices:** REYO = ElevenLabs voice **"Reyo (BunnyVerse #18)"**, voice ID `h2oVQKM3hVvQuSLCpoqy` (Voice Design, model eleven_ttv_v3, preview 3 of 3, chosen by founder 2026-11-29; Creator plan). HOLLIS and VALE: not designed yet.
+**Saved voices:** REYO = ElevenLabs voice **"Reyo (BunnyVerse #18)"**, voice ID `h2oVQKM3hVvQuSLCpoqy` (Voice Design, model eleven_ttv_v3, preview 3 of 3, chosen by founder 2026-11-29; Creator plan). HOLLIS = **"Coach (BunnyVerse)"**, voice ID `78u0aO7lq5veicfcqXG0` (preview 3 of 3). VALE = **"Rival Captain (BunnyVerse)"**, voice ID `hivnDOFKSuoeqBVIkQPs` (preview 2 of 3). Both Voice Design, eleven_ttv_v3, chosen by founder 2026-11-29; character names are still placeholders.
 
 **Voice-design brief (paste one description per voice into ElevenLabs Voice Design):**
 
