@@ -17,7 +17,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 | # | Decision | Where it's applied |
 |---|---|---|
-| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. The end card says **"CHAPTER 1 · COMING SOON"**; no handle appears until the attorney clears one (Section 6). | Sections 4.3, 5, 6 |
+| 1 | A standalone brand. Remove TEIN, tein.ai and Genjustsu. The end card says **"BUNNYVERSE · MORE SOON"**; no handle appears until the attorney clears one (Section 6). | Sections 4.3, 5, 6 |
 | 2 | **The brand is BunnyVerse** (2026-11-29; this supersedes the 2026-11-28 end-card decision). The ending is a single BunnyVerse logo card (logo per decision 12). | Shot 13, Sections 4.3, 5, 6 and 7 |
 | 3 | The generator is **Higgsfield**. Consistency comes from the founder's existing Higgsfield character for the hero. | Section 2.1, all prompts, Section 7 |
 | 4 | The character, teaser, logo lettering and audio are founder-created on Higgsfield. | Section 7.3, items 4 and 6 |
@@ -32,7 +32,7 @@ Teaser beats: jumbotron establishing, wide court, tip-off, low tracking crossove
 
 **Ending:**
 - One **BunnyVerse** end card runs 0:55–1:00, built around the **founder's new logo file**: chrome-silver "BUNNY", glossy red "VERSE" with a big red V, an orange basketball behind the centre with white-and-red fluffy bunny ears rising from it, and a red chrome orbit swoosh. The logo gets a short animated reveal in the edit (Shot 13).
-- The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the line **"CHAPTER 1 · COMING SOON"** and the AI label. There is no handle on the card.
+- The card carries the logo, the tagline **"Bigger dreams. Higher levels."**, the line **"BUNNYVERSE · MORE SOON"** and the AI label. There is no handle on the card.
 - The tagline sits as one short line under the logo, inside the vertical safe band, set in caps: "BIGGER DREAMS. HIGHER LEVELS."
 
 ---
@@ -401,7 +401,7 @@ Until a crest is approved, kits keep the current rule: the hero's team has only 
     - After that, a slow glint idles until 1:00.
   - **Logo size and position:** about **900px wide** (about 450px tall at the file's 2:1 ratio), centred horizontally (x about 90–990). Top at about y=300, so the ear tips sit near y=300 and the base near y=750.
   - **From 0:56.5:** the tagline **"BIGGER DREAMS. HIGHER LEVELS."** as one wide-tracked white line under the logo, at y about 780–840.
-  - From 0:58.0: **"CHAPTER 1 · COMING SOON"** and **"AI-generated animation"** at y about 1150–1400. No handle.
+  - From 0:58.0: **"BUNNYVERSE · MORE SOON"** and **"AI-generated animation"** at y about 1150–1400. No handle.
 - **Logo file:** use the **founder's logo file** (transparent PNG, 1774x887, RGBA). It is a separate brand's asset. **Don't copy it into this repo**; the editor gets it directly from the founder.
   - The animated reveal needs the swoosh, ball, ears and the two words on separate layers. Ask the founder for a layered source file if one exists. Otherwise the editor cuts mattes from the flat PNG. The fallback is a simple scale-in punch with a light flash and glint sweep.
   - Don't ask the video generator to render the logo in-shot.
@@ -474,14 +474,14 @@ The founder made the teaser audio on Higgsfield. Media Studio hasn't heard it. I
 | Time | Text | Position (1080x1920) |
 |---|---|---|
 | 0:00–0:03 | **AI-generated animation** (small, white at 80% opacity) | Top-left inside the safe band, around x=200, y=240 |
-| 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when "CHAPTER 1 · COMING SOON" uses that space |
+| 0:03–0:59 | Captions for each VO line (white fill, black outline, static, no background pill) | y around 1150–1400; none during 0:58–1:00, when "BUNNYVERSE · MORE SOON" uses that space |
 | 0:04.0–0:06.5 | **FROM THE ROOTS** | y around 1150–1300 |
 | 0:25.0–0:28.0 | **TO THE SUMMIT** | y around 1150–1300 |
 | 0:55.0–1:00 | **BunnyVerse logo** (founder's logo file), animated reveal 0:55.0–0:56.4 | About 900px wide, centred, y about 300–750 (720px fallback) |
 | 0:56.5–1:00 | **BIGGER DREAMS. HIGHER LEVELS.** | y around 780–840 |
-| 0:58.0–1:00 | **CHAPTER 1 · COMING SOON** · **AI-generated animation** | y around 1150–1400 |
+| 0:58.0–1:00 | **BUNNYVERSE · MORE SOON** · **AI-generated animation** | y around 1150–1400 |
 
-The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The end card carries no handle; see Section 6. "COMING SOON" is a public commitment: T&S reviews it, and the founder confirms Chapter 1 is a real plan. If it isn't, use the Council's softer fallback (e.g. "BUNNYVERSE · MORE SOON").
+The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, the caption for that line sits at y 1150–1400 under the tagline; the editor can drop that caption if it looks redundant on screen, since the tagline already shows the words. T&S to confirm that "AI-generated animation" is the right label wording for this asset. The end card carries no handle; see Section 6. "BUNNYVERSE · MORE SOON" is the founder's choice (2026-11-29), the Council's softer fallback: it promises no specific chapter or date. T&S still reviews the end card at gate 10.
 
 ---
 
@@ -511,7 +511,7 @@ The closing VO line and the tagline say the same words. From 0:56.5 to 0:58.0, t
 | 0:05.5–0:07.0 | Shot 7 (1.5s) | Severin's head tilt. Caption "TO THE SUMMIT" |
 | 0:07.0–0:09.0 | Shot 10 (2s) | Crossover, with the beat drop at 0:07.0 |
 | 0:09.0–0:12.0 | Shot 11 (3s) | Dunk and buzzer |
-| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BunnyVerse logo** with a compressed reveal (swoosh and ball 0:12.0–0:12.3, words lock at 0:12.5, ears pop 0:12.5–0:12.8). Tagline from 0:12.8; "CHAPTER 1 · COMING SOON" and the AI label from 0:13.5. Same size and position as the 60s card. |
+| 0:12.0–0:15.0 | Shot 13 (3s) | Point up. **BunnyVerse logo** with a compressed reveal (swoosh and ball 0:12.0–0:12.3, words lock at 0:12.5, ears pop 0:12.5–0:12.8). Tagline from 0:12.8; "BUNNYVERSE · MORE SOON" and the AI label from 0:13.5. Same size and position as the 60s card. |
 
 VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Higher levels." (0:12.8–0:14.8). Music uses the same hits, re-timed, with the logo hit at 0:12.5. The cutdown reuses the 60s renders and costs no extra credits.
 
@@ -520,7 +520,7 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 - A 16:9 crop from the 1080x1920 master would only be about 1080x608, which is too soft.
 - **Option A (no extra credits):** place the 9:16 master in the centre of a 1920x1080 canvas over a blurred, darkened copy of itself. Move the cards to 16:9 positions.
 - **Option B (extra credits; only if the 350-credit plan still has room after the vertical master, and the founder approves):** re-generate the key shots (2, 3, 8, 10, 11, 13) at 16:9. Make 16:9 keyframes with the same Reyo character and change the composition line to "Horizontal 16:9 frame, rule-of-thirds, wide negative space". The remaining shots use the Option A treatment.
-- The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and "CHAPTER 1 · COMING SOON" and the AI label below.
+- The 16:9 end card is the same BunnyVerse logo card. Centre the logo at about 900–1000px wide, with the tagline under it and "BUNNYVERSE · MORE SOON" and the AI label below.
 
 ---
 
@@ -535,7 +535,7 @@ VO in the cutdown: "Watch me." (0:08.5) and the closing line "Bigger dreams. Hig
 (Don't use league, team or player hashtags. Don't use #BunnyGang or #Bunnygang. No team-name hashtags: no #Cinders, no #Highcourt.)
 
 **Pinned comment CTA:**
-> Reyo or Severin? Pick a side. Chapter 1 is coming.
+> Reyo or Severin? Pick a side. More soon.
 
 **Handle note:** no handle appears in any copy (end card, 15s cut, caption, pinned comment) until the attorney clears a destination. **Publishing is held** until the attorney answers whether the trailer can be posted from `@bunny___gang`, and T&S gives its gate-10 verdict (Section 7.1).
 
