@@ -4,6 +4,7 @@ Newest first. One entry per decision. The Chief of Staff records it; the founder
 
 | Date | Decision | Options considered | Why | Council? | Revisit |
 |------|----------|--------------------|-----|----------|---------|
+| 2026-11-29 | Trailer VO takes locked: A, B, A, A, B, A, B (one per line, in script order) | Retakes | Founder | No | If the edit timing fails |
 | 2026-11-29 | Trailer VO generated in ElevenLabs (7 lines x 2 takes, 448 credits); Higgsfield gate 2 cleared (Ultra plan, 387 credits left) | — | Founder request; founder screenshot | No | Founder picks takes |
 | 2026-11-29 | BunnyVerse districts keep their names: **the Roots** (bottom) and **the Summit** (top); Rootcrowns becomes the first backup for Cinders | Rename | Founder | No | — |
 | 2026-11-29 | Fact recorded: only public BunnyVerse/BunnyGang item is the Instagram page @bunny___gang (founder) | — | For the attorney brief | No | Before any new public post |
