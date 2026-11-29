@@ -1,0 +1,269 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HQ Token Vault</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: a bank vault. Door + coin hero with the running total, then meters (what's left), then where the tokens went, then what to do about it. Deliberately one dark "vault" look. */
+:root{
+  --bg:#0f0d0a; --panel:#18150f; --panel2:#1f1b13; --line:#352d1e; --steel:#8b8f96;
+  --ink:#f4ecd8; --text:#d9cfb8; --muted:#9a8f78;
+  --gold:#e8b53a; --gold-hi:#ffd978; --gold-lo:#9c6f14; --gold-soft:#3a2d12;
+  --ok:#5fb37a; --warn:#e0a100; --crit:#e0605a;
+  --display:'Space Grotesk',ui-sans-serif,system-ui,sans-serif; --body:'Hanken Grotesk',ui-sans-serif,system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 var(--body)}
+.wrap{max-width:1100px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;letter-spacing:-.02em;text-wrap:balance}
+.label{font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.num{font-variant-numeric:tabular-nums;font-family:var(--mono)}
+section{min-width:0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center;background:radial-gradient(120% 140% at 20% 0%,#2a2214 0%,var(--panel) 55%);border:1px solid var(--line);border-radius:20px;padding:28px}
+.door{position:relative;width:100%;max-width:300px;aspect-ratio:1}
+.door svg{width:100%;height:100%;display:block}
+.wheel{transform-origin:150px 150px;animation:turn 24s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.coin{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);perspective:600px}
+.coin .face{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,var(--gold-hi),var(--gold) 45%,var(--gold-lo) 100%);
+  box-shadow:inset 0 0 0 6px #c08f22,inset 0 0 0 9px #f3cd6a,0 0 40px rgba(232,181,58,.45);
+  font:700 64px/1 var(--display);color:#6b4a0a;text-shadow:0 1px 0 #ffe59c;animation:spin 6s ease-in-out infinite}
+@keyframes spin{0%,40%{transform:rotateY(0)}50%,90%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.hero h1{font-size:clamp(28px,4.5vw,40px)}
+.big{font:600 clamp(40px,7vw,68px)/1 var(--mono);color:var(--gold-hi);margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.hero p{margin:0;color:var(--muted);max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font:500 12px var(--mono);padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--text);background:var(--panel2)}
+.chip b{color:var(--gold-hi);font-weight:600}
+
+/* meters */
+.meters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.meter h3{font-size:16px;margin:8px 0 2px}
+.meter .val{font:600 26px/1.2 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+.meter .val small{font-size:13px;color:var(--muted);font-weight:500}
+.track{height:12px;border-radius:999px;background:#2a2419;margin:12px 0 8px;overflow:hidden;border:1px solid var(--line)}
+.fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold-lo),var(--gold),var(--gold-hi));min-width:6px}
+.fill.unknown{width:100%;background:repeating-linear-gradient(135deg,#2f281a 0 8px,#3a3121 8px 16px)}
+.meter p{margin:0;font-size:13px;color:var(--muted)}
+.state{display:inline-flex;align-items:center;gap:6px;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+.state.ok{color:var(--ok);background:rgba(95,179,122,.12)}.state.unk{color:var(--warn);background:rgba(224,161,0,.12)}
+
+/* charts */
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.two>*{min-width:0}
+.chart-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.chart-h h2{font-size:19px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:150px 1fr 92px;gap:10px;align-items:center;position:relative;cursor:default;padding:2px 0}
+.bar .n{font-size:13.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .t{height:18px;border-radius:0 4px 4px 0;background:var(--gold);transition:filter .15s}
+.bar:hover .t,.bar:focus-visible .t{filter:brightness(1.18)}
+.bar:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.bar .v{font:500 13px var(--mono);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.bar .v small{display:block;color:var(--muted);font-size:11px}
+.bar.unk .t{background:repeating-linear-gradient(135deg,#2f281a 0 6px,#3a3121 6px 12px);width:100%!important}
+.tip{position:fixed;pointer-events:none;background:#000;color:var(--ink);border:1px solid var(--gold-lo);border-radius:8px;padding:8px 10px;font:12.5px/1.4 var(--body);max-width:280px;z-index:5;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.tip b{color:var(--gold-hi);font-family:var(--mono)}
+svg text{font-family:var(--mono)}
+.note{font-size:12.5px;color:var(--muted);margin:12px 0 0}
+
+/* lists */
+.recs{display:grid;gap:10px;counter-reset:r;margin:0;padding:0;list-style:none}
+.recs li{counter-increment:r;display:grid;grid-template-columns:30px 1fr;gap:12px;padding:12px 14px;background:var(--panel2);border:1px solid var(--line);border-radius:10px}
+.recs li::before{content:counter(r);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--gold-soft);color:var(--gold-hi);font:600 12px var(--mono)}
+.recs b{color:var(--ink)}
+.recs span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.cos{border-color:var(--gold-lo);background:linear-gradient(180deg,#221b0e,var(--panel))}
+.cos h2{color:var(--gold-hi)}
+.cos ol{margin:12px 0 0;padding-left:20px;display:grid;gap:8px}
+.cos li b{color:var(--ink)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--panel2)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--mono)}
+tr:last-child td{border-bottom:0}
+details summary{cursor:pointer;color:var(--gold);font:500 13px var(--mono)}
+details summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:820px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}.hero p{margin-inline:auto}.chips{justify-content:center}.meters,.two{grid-template-columns:1fr}}
+@media (max-width:480px){.bar{grid-template-columns:110px 1fr 76px}}
+@media (prefers-reduced-motion:reduce){.wheel,.coin .face{animation:none}}
+</style>
+</head><body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="door" aria-hidden="true">
+      <svg viewBox="0 0 300 300">
+        <defs>
+          <radialGradient id="steel" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#5b5f66"/><stop offset=".6" stop-color="#2f3237"/><stop offset="1" stop-color="#1b1d21"/></radialGradient>
+          <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd978"/><stop offset=".5" stop-color="#9c6f14"/><stop offset="1" stop-color="#e8b53a"/></linearGradient>
+        </defs>
+        <circle cx="150" cy="150" r="146" fill="url(#rim)"/>
+        <circle cx="150" cy="150" r="136" fill="url(#steel)" stroke="#111" stroke-width="2"/>
+        <g class="wheel">
+          <circle cx="150" cy="150" r="112" fill="none" stroke="#8b8f96" stroke-width="3" stroke-dasharray="4 10"/>
+          <g stroke="#c9ccd1" stroke-width="7" stroke-linecap="round">
+            <line x1="150" y1="40" x2="150" y2="75"/><line x1="150" y1="225" x2="150" y2="260"/>
+            <line x1="40" y1="150" x2="75" y2="150"/><line x1="225" y1="150" x2="260" y2="150"/>
+            <line x1="72" y1="72" x2="97" y2="97"/><line x1="203" y1="203" x2="228" y2="228"/>
+            <line x1="228" y1="72" x2="203" y2="97"/><line x1="72" y1="228" x2="97" y2="203"/>
+          </g>
+          <g fill="#e8b53a">
+            <circle cx="150" cy="22" r="6"/><circle cx="150" cy="278" r="6"/><circle cx="22" cy="150" r="6"/><circle cx="278" cy="150" r="6"/>
+            <circle cx="60" cy="60" r="5"/><circle cx="240" cy="240" r="5"/><circle cx="240" cy="60" r="5"/><circle cx="60" cy="240" r="5"/>
+          </g>
+        </g>
+      </svg>
+      <div class="coin"><div class="face">T</div></div>
+    </div>
+    <div>
+      <span class="label">Finance &amp; Accounting · HQ Vault · as of Nov 29, 2026</span>
+      <h1>Token Vault</h1>
+      <div class="big num" id="total">2,142,567</div>
+      <p>Claude tokens processed by HQ agents across 21 runs, as reported by the agent runtime per run. The Chief of Staff's own session isn't measurable from inside and isn't included. No dollar figures: the Claude plan's limit and cost aren't on file.</p>
+      <div class="chips">
+        <span class="chip">BunnyVerse <b>83%</b></span>
+        <span class="chip">TEIN <b>11%</b></span>
+        <span class="chip">HQ setup &amp; finance <b>6%</b></span>
+        <span class="chip">Resumed runs <b>51%</b> of all tokens</span>
+      </div>
+    </div>
+  </header>
+
+  <section aria-label="Paid meters">
+    <div class="chart-h"><h2>What's left in the vault</h2><span class="label">paid usage meters</span></div>
+    <div class="meters">
+      <article class="panel meter">
+        <span class="state ok">● Live · verified</span>
+        <h3>ElevenLabs characters</h3>
+        <div class="val num">567 <small>/ 131,000</small></div>
+        <div class="track" role="img" aria-label="0.43 percent used"><div class="fill" style="width:.43%"></div></div>
+        <p><b class="num" style="color:var(--ink)">130,433 left</b> (99.6%). Resets Dec 28. Creator plan, $0 overage, 3 of 30 voice slots. Name test: 208 credits ≈ $0.04.</p>
+      </article>
+      <article class="panel meter">
+        <span class="state unk">▲ Unknown</span>
+        <h3>Higgsfield credits · BunnyVerse trailer</h3>
+        <div class="val num">? <small>/ ~350 cap</small></div>
+        <div class="track" role="img" aria-label="usage unknown"><div class="fill unknown"></div></div>
+        <p>HQ hasn't generated anything. Share your Higgsfield usage screen to fill this in.</p>
+      </article>
+      <article class="panel meter">
+        <span class="state unk">▲ Unknown</span>
+        <h3>Claude plan</h3>
+        <div class="val num">2.14M <small>tokens measured</small></div>
+        <div class="track" role="img" aria-label="plan limit unknown"><div class="fill unknown"></div></div>
+        <p>Plan limit and cost aren't on file, so there's no "left" yet. Add them to set budgets.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="two">
+    <section class="panel" aria-labelledby="dept-h">
+      <div class="chart-h"><h2 id="dept-h">Tokens by department</h2><span class="label">hover for runs</span></div>
+      <div class="bars" id="dept"></div>
+      <p class="note">One series, so no legend. Striped = not measurable from inside the session.</p>
+    </section>
+    <section class="panel" aria-labelledby="res-h">
+      <div class="chart-h"><h2 id="res-h">Why Media Studio cost the most</h2><span class="label">tokens per run</span></div>
+      <svg id="spark" viewBox="0 0 360 200" role="img" aria-label="Media Studio tokens per run rising from 62,327 to 233,827 over six resumed runs"></svg>
+      <p class="note">The same agent was resumed 6 times, re-reading everything before each job. Run 6 was a small edit: <b style="color:var(--ink)">233,827</b> tokens as a resume vs about <b style="color:var(--ink)">80,000</b> fresh (estimate).</p>
+    </section>
+  </div>
+
+  <section class="panel" aria-labelledby="rec-h">
+    <div class="chart-h"><h2 id="rec-h">Finance findings: how to spend fewer tokens</h2><span class="label">savings are estimates</span></div>
+    <ol class="recs">
+      <li><div><b>Allow one resume, then start a fresh agent from a short handoff</b><span>≈ 380k–530k tokens saved on a day like today (18–25%)</span></div></li>
+      <li><div><b>One brief per decision; use the Council once per real decision</b><span>≈ 150k–300k per naming-style decision. BunnyVerse naming took 8 runs, about 1M tokens.</span></div></li>
+      <li><div><b>Point agents to exact sections; split the two biggest files</b><span>Trailer script (74 KB) and name options (60 KB) are re-read in full. ≈ 50k–150k per day.</span></div></li>
+      <li><div><b>Cap report length (~1,500 words, details in an appendix)</b><span>≈ 30k–100k per day, mostly from downstream re-reads</span></div></li>
+      <li><div><b>Save web-search findings once and reuse them</b><span>≈ 10k–50k per research cycle</span></div></li>
+      <li><div><b>Measure the ~60k startup cost of each run</b><span>Unknown until measured; possibly the biggest lever</span></div></li>
+    </ol>
+  </section>
+
+  <section class="panel cos" aria-labelledby="cos-h">
+    <span class="label">Chief of Staff recommendation</span>
+    <h2 id="cos-h" style="margin-top:8px">How I'll approach it</h2>
+    <ol>
+      <li><b>Start today, no approval needed:</b> I'll stop long resumes. Any department resumed once gets a fresh agent with a short handoff next time, and briefs will name exact file sections.</li>
+      <li><b>One decision, one round:</b> Marketing and the Council get a single combined brief per decision, as I did for the four BunnyVerse questions, instead of drip-feeding questions.</li>
+      <li><b>Split the big files this week:</b> Media Studio breaks the trailer script into a short master plus shot and prompt files; Marketing archives settled naming sections.</li>
+      <li><b>Track every run:</b> I'll keep a run log (<span class="num">board/token-log.csv</span>) and the 7:46 pm daily report gets a Usage table per department.</li>
+      <li><b>Budgets as soft limits for one week:</b> run Finance's proposed weekly budgets as alerts only (75% / 100%), then you approve real numbers next Sunday with a week of data.</li>
+      <li><b>From you:</b> share the Higgsfield usage screen; tell me your Claude plan and any monthly limit; and since BunnyVerse used most tokens, ask a CPA whether to bill it separately from TEIN.</li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="bud-h">
+    <div class="chart-h"><h2 id="bud-h">Proposed weekly budgets</h2><span class="label">proposal · not approved</span></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Department</th><th class="r">Weekly tokens</th><th class="r">Alert at 75%</th><th class="r">Used so far (Nov 28–29)</th></tr></thead>
+      <tbody id="budgets"></tbody>
+    </table></div>
+  </section>
+
+  <details>
+    <summary>All 21 runs (table view)</summary>
+    <div class="tbl" style="margin-top:12px"><table>
+      <thead><tr><th>Department</th><th>Task</th><th>Project</th><th class="r">Tokens</th></tr></thead>
+      <tbody id="runs"></tbody>
+    </table></div>
+  </details>
+
+  <footer>Sources: agent runtime per-run usage (collected by the Chief of Staff), connected ElevenLabs account (Nov 29, ~19:03 UTC), Finance audit <span class="num">headquarters/out/finance/token-usage-2026-11-29.md</span>. Tokens processed are not billed dollars. Not tax or accounting advice.</footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+const RUNS=[
+ ["Trust & Safety","Consent policy + examples review","TEIN",62760],["Trust & Safety","BunnyVerse rights & name clearance","BunnyVerse",88021],
+ ["Growth & Analytics","Scorecard + unit economics","TEIN",67761],
+ ["Marketing","Launch plan","TEIN",95550],["Marketing","Name options","BunnyVerse",105169],["Marketing","BunnyVerse comparison (resume)","BunnyVerse",124298],["Marketing","Hero names (resume)","BunnyVerse",161348],["Marketing","Rival team names","BunnyVerse",110761],["Marketing","Open-questions memo","BunnyVerse",141994],
+ ["Media Studio","Trailer script v1","BunnyVerse",62327],["Media Studio","Resume 2: brand + Higgsfield","BunnyVerse",90120],["Media Studio","Resume 3: names, voice, credits","BunnyVerse",124592],["Media Studio","Resume 4: BunnyVerse brand","BunnyVerse",164169],["Media Studio","Resume 5: city, team, logo","BunnyVerse",204140],["Media Studio","Resume 6: Council decisions","BunnyVerse",233827],
+ ["Advisory Council","BunnyGang review","BunnyVerse",75733],["Advisory Council","Final decisions","BunnyVerse",95341],
+ ["HQ Monitor","First daily report","HQ",63135],
+ ["Finance & Accounting","Token audit","HQ",57652],
+ ["Web fetch helper","Reel lookups","HQ",6842],["Web fetch helper","Reel lookups","HQ",7027]
+];
+const fmt=n=>n.toLocaleString("en-US");
+const byDept={};RUNS.forEach(([d,t,p,n])=>{(byDept[d]=byDept[d]||[]).push([t,n])});
+const total=RUNS.reduce((s,r)=>s+r[3],0);
+document.getElementById("total").textContent=fmt(total);
+const depts=Object.entries(byDept).map(([d,r])=>[d,r.reduce((s,x)=>s+x[1],0),r]).sort((a,b)=>b[1]-a[1]);
+const max=depts[0][1];const host=document.getElementById("dept");const tip=document.getElementById("tip");
+function showTip(e,html){tip.innerHTML=html;tip.hidden=false;const x=Math.min(e.clientX+14,innerWidth-300),y=e.clientY+14;tip.style.left=x+"px";tip.style.top=y+"px"}
+depts.forEach(([d,n,r])=>{const row=document.createElement("div");row.className="bar";row.tabIndex=0;
+  row.innerHTML=`<span class="n">${d}</span><span class="t" style="width:${Math.max(1.5,n/max*100)}%"></span><span class="v">${fmt(n)}<small>${(n/total*100).toFixed(1)}%</small></span>`;
+  const html=`<b>${d}</b> · ${r.length} run${r.length>1?"s":""}<br>`+r.map(([t,v])=>`${t}: ${fmt(v)}`).join("<br>");
+  row.addEventListener("mousemove",e=>showTip(e,html));row.addEventListener("mouseleave",()=>tip.hidden=true);
+  row.addEventListener("focus",()=>{const b=row.getBoundingClientRect();showTip({clientX:b.left,clientY:b.bottom},html)});row.addEventListener("blur",()=>tip.hidden=true);
+  host.appendChild(row)});
+const cos=document.createElement("div");cos.className="bar unk";cos.innerHTML=`<span class="n">Chief of Staff</span><span class="t"></span><span class="v">unknown<small>not measured</small></span>`;host.appendChild(cos);
+
+/* sparkline: Media Studio runs */
+(function(){const v=byDept["Media Studio"].map(x=>x[1]);const s=document.getElementById("spark");const W=360,H=200,L=44,R=14,T=14,B=30;const ymax=250000;
+ const X=i=>L+i*(W-L-R)/(v.length-1),Y=n=>T+(1-n/ymax)*(H-T-B);let g="";
+ [0,100000,200000].forEach(t=>{g+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#352d1e" stroke-width="1"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end" font-size="10" fill="#9a8f78">${t/1000}k</text>`});
+ const pts=v.map((n,i)=>`${X(i)},${Y(n)}`).join(" ");
+ g+=`<polygon points="${X(0)},${Y(0)} ${pts} ${X(v.length-1)},${Y(0)}" fill="#e8b53a" fill-opacity=".14"/>`;
+ g+=`<polyline points="${pts}" fill="none" stroke="#e8b53a" stroke-width="2" stroke-linejoin="round"/>`;
+ v.forEach((n,i)=>{g+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-size="10" fill="#9a8f78">${i+1}</text><circle class="pt" data-i="${i}" cx="${X(i)}" cy="${Y(n)}" r="${i===v.length-1?6:4.5}" fill="${i===v.length-1?"#ffd978":"#e8b53a"}" stroke="#18150f" stroke-width="2"/><circle class="hit" data-i="${i}" cx="${X(i)}" cy="${Y(n)}" r="14" fill="transparent"/>`});
+ g+=`<text x="${X(5)-8}" y="${Y(v[5])-10}" text-anchor="end" font-size="11" fill="#f4ecd8">${fmt(v[5])}</text><text x="${X(0)+8}" y="${Y(v[0])-10}" font-size="11" fill="#f4ecd8">${fmt(v[0])}</text>`;
+ s.innerHTML=g;const names=byDept["Media Studio"].map(x=>x[0]);
+ s.querySelectorAll(".hit").forEach(c=>{c.addEventListener("mousemove",e=>showTip(e,`<b>Run ${+c.dataset.i+1}</b> · ${names[c.dataset.i]}<br>${fmt(v[c.dataset.i])} tokens`));c.addEventListener("mouseleave",()=>tip.hidden=true)});
+})();
+
+/* budgets */
+const BUD=[["Marketing",600000],["Media Studio",500000],["HQ Monitor",450000],["Trust & Safety",300000],["Growth & Analytics",200000],["Advisory Council",200000],["Legal Counsel",200000],["Product & Engineering",200000],["Finance & Accounting",150000],["Business Advisor",150000],["Community & Partnerships",100000],["Web fetch helper",50000]];
+document.getElementById("budgets").innerHTML=BUD.map(([d,w])=>{const used=(byDept[d]||[]).reduce((s,x)=>s+x[1],0);const pct=used/w*100;const flag=pct>=100?' <span style="color:var(--crit)">▲ over</span>':pct>=75?' <span style="color:var(--warn)">▲ 75%+</span>':'';
+  return `<tr><td>${d}</td><td class="r">${fmt(w)}</td><td class="r">${fmt(w*.75)}</td><td class="r">${used?fmt(used):"—"}${flag}</td></tr>`}).join("");
+document.getElementById("runs").innerHTML=RUNS.map(([d,t,p,n])=>`<tr><td>${d}</td><td>${t}</td><td>${p}</td><td class="r">${fmt(n)}</td></tr>`).join("");
+</script>
+</body></html>

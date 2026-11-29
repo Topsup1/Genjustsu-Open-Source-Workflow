@@ -1,0 +1,22 @@
+date,department,task,project,tokens,run_type,source
+2026-11-28,Trust & Safety,Consent policy + examples review,TEIN,62760,fresh,agent runtime
+2026-11-28,Growth & Analytics,Scorecard + unit economics,TEIN,67761,fresh,agent runtime
+2026-11-28,Marketing,Launch plan,TEIN,95550,fresh,agent runtime
+2026-11-28,Media Studio,Trailer script v1,BunnyVerse,62327,fresh,agent runtime
+2026-11-28,Media Studio,Resume 2: brand + Higgsfield,BunnyVerse,90120,resume,agent runtime
+2026-11-28,Media Studio,Resume 3: names voice credits,BunnyVerse,124592,resume,agent runtime
+2026-11-28,Trust & Safety,BunnyVerse rights & name clearance,BunnyVerse,88021,fresh,agent runtime
+2026-11-29,Marketing,Name options,BunnyVerse,105169,fresh,agent runtime
+2026-11-29,Marketing,BunnyVerse comparison,BunnyVerse,124298,resume,agent runtime
+2026-11-29,Media Studio,Resume 4: BunnyVerse brand,BunnyVerse,164169,resume,agent runtime
+2026-11-29,Marketing,Hero names,BunnyVerse,161348,resume,agent runtime
+2026-11-29,Media Studio,Resume 5: city team logo,BunnyVerse,204140,resume,agent runtime
+2026-11-29,Marketing,Rival team names,BunnyVerse,110761,fresh,agent runtime
+2026-11-29,Advisory Council,BunnyGang review,BunnyVerse,75733,fresh,agent runtime
+2026-11-29,Marketing,Open-questions memo,BunnyVerse,141994,fresh,agent runtime
+2026-11-29,Advisory Council,Final decisions,BunnyVerse,95341,fresh,agent runtime
+2026-11-29,HQ Monitor,First daily report,HQ,63135,fresh,agent runtime
+2026-11-29,Media Studio,Resume 6: Council decisions,BunnyVerse,233827,resume,agent runtime
+2026-11-29,Finance & Accounting,Token audit,HQ,57652,fresh,agent runtime
+2026-11-28,Web fetch helper,Reel lookup,HQ,6842,fresh,agent runtime
+2026-11-29,Web fetch helper,Reel lookup,HQ,7027,fresh,agent runtime

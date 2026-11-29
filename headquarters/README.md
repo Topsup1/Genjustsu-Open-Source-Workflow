@@ -112,6 +112,7 @@ headquarters/
 ├── README.md            this file
 ├── island.html          3D animated HQ island (open in a browser)
 ├── index.html           visual org chart (open in a browser)
+├── vault.html           Finance's token & credit vault (open in a browser)
 ├── board/
 │   ├── priorities.md    the founder's current goals (edit this first)
 │   ├── board.md         task board: backlog → in progress → review → done
