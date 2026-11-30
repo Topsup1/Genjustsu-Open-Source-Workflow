@@ -22,7 +22,8 @@ Cap check 2026-11-30: ElevenLabs 0.77% (below the 75% alert). Higgsfield: Ultra 
 | HQ agent tokens since HQ start | 2,084,915 across 20 runs (BunnyVerse 85.5%, TEIN 10.8%, HQ setup 3.7%). Excludes the CoS main session and the Finance run (unknown). | tokens processed | Agent runtime per-run reports collected by CoS. See `headquarters/out/finance/token-usage-2026-11-29.md` | 2026-11-29 |
 | Claude plan limit / USD cost | Claude **Pro** (founder, 2026-11-29). Usage limits reset in rolling windows plus weekly caps; Anthropic does not publish them as a fixed token number, so "remaining" is read from Claude Settings → Usage, not computed here | n/a | Founder | 2026-11-29 |
 
-## Proposed weekly token budgets (proposal, NOT approved; founder decides)
+## Weekly token soft limits: **APPROVED by founder 2026-11-29**
+Week = Monday 00:00 to Sunday 23:59 ET; first week starts Mon 2026-11-30 (usage before that is the baseline, not counted). Soft limits: at 75% the HQ Monitor flags it in the daily report; at 100% no new runs for that department without the founder's OK.
 
 Marketing 600,000 · Media Studio 500,000 · HQ Monitor 450,000 · Trust & Safety 300,000 · Growth & Analytics 200,000 · Advisory Council 200,000 · Legal Counsel 200,000 · Product & Engineering 200,000 · Finance & Accounting 150,000 · Business Advisor 150,000 · Community & Partnerships 100,000 · CoS tooling 50,000. Total 3,100,000 tokens/week. Alert at 75%, no new runs without the founder's OK at 100%. Details are in `headquarters/out/finance/token-usage-2026-11-29.md` §4. Move rows into the ledger above only after founder approval.
 

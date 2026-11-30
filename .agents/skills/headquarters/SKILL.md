@@ -80,6 +80,16 @@ Existing explicit approval for a specific item counts. Do not ask again for the 
 | Friday | Weekly brief using `templates/weekly-brief.md`; metrics from Growth & Analytics |
 | Monthly | Council review of the quarter's bets; update `priorities.md` |
 
+## Token rules (approved by the founder, 2026-11-29)
+
+- **One resume maximum.** An agent may be resumed once. After that, start a fresh agent with a handoff of 300 words or less that points to exact files and sections.
+- **One brief per decision.** Bundle related questions into one brief; convene the Council once per real decision.
+- **Point, don't dump.** Briefs name the exact files and sections to read; agents don't read whole large files unless needed.
+- **Short reports.** About 900–1,500 words; details go in an appendix or separate file.
+- **Reuse research.** Save web findings in the relevant file and reuse them.
+- **Log every run** in `headquarters/board/token-log.csv` (date, department, task, project, tokens, fresh/resume).
+- **Weekly soft limits** per department are in `headquarters/board/budget.md` (week = Mon–Sun ET). At 75%: flag in the daily report. At 100%: no new runs for that department without the founder's OK.
+
 ## Rules
 
 - One owner per item. If two departments share work, name a lead.
