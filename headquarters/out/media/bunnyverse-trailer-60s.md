@@ -2,7 +2,7 @@
 
 > **STATUS: DRAFT - not approved for publishing.**
 > Internal production document. Owner: Head of Media Studio. Requested by the founder via Chief of Staff, 2026-11-28. Revised with the founder's decisions of 2026-11-28 and 2026-11-29 (Section 0).
-> Nothing has been generated, paid for, published or committed. Every clip below is at "script only".
+> Status 2026-11-29: voiceover generated and takes locked (ElevenLabs, 448 credits). No video or images generated, nothing published. Every clip below is at "script only".
 
 **Brand:** **BunnyVerse** (capital B and V) is the founder's own brand (founder decision, 2026-11-29). It replaces the earlier working brand name everywhere. The end card uses the **founder's new BunnyVerse logo file** (decision 12). No TEIN or Genjustsu branding, links or mentions appear anywhere in the trailer, captions, posts or end card.
 

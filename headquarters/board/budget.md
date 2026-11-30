@@ -5,9 +5,9 @@ Maintained by Finance & Accounting. One row per founder-approved budget. Real fi
 | Project | Budget | Cap | Unit | Approved | Spent | Remaining | Spent source | Updated |
 |---|---|---|---|---|---|---|---|---|
 | BunnyVerse trailer | Higgsfield generation | ~350 | credits | Founder, 2026-11-28 (decision log) | | | Founder to share Higgsfield usage. HQ has generated nothing (CoS, 2026-11-29). | 2026-11-29 |
-| BunnyVerse voices | ElevenLabs (Creator plan) | 131,000 | characters / month (resets 2026-12-28) | Plan already paid by founder | 567 (0.43%): 3 Voice Design rounds (359, derived) + 3-line name test on eleven_v4 (208; about $0.038 per ElevenLabs price report). Overage $0. Voice slots 3 of 30. | 130,433 | ElevenLabs connected account, read by CoS 2026-11-29 ~19:03 UTC. Attributed to Media Studio / BunnyVerse. | 2026-11-29 |
+| BunnyVerse voices | ElevenLabs (Creator plan) | 131,000 | characters / month (resets 2026-12-28) | Plan already paid by founder | **1,015 (0.77%)**: Voice Design rounds (359, derived) + name test (208) + trailer VO, 14 takes (448). Overage $0. Voice slots 3 of 30. | 129,985 | ElevenLabs connected account, read by CoS 2026-11-30 00:47 UTC | 2026-11-30 |
 
-Cap check 2026-11-29: ElevenLabs 0.43% (below the 75% alert). Higgsfield can't be checked until the founder shares usage.
+Cap check 2026-11-30: ElevenLabs 0.77% (below the 75% alert). Higgsfield: Ultra plan, 387 credits left (founder screenshot 2026-11-29); trailer cap ~350 = 90% of balance.
 
 ## Pending (proposed, NOT approved; founder decides)
 

@@ -4,9 +4,9 @@ Newest first. One entry per decision. The Chief of Staff records it; the founder
 
 | Date | Decision | Options considered | Why | Council? | Revisit |
 |------|----------|--------------------|-----|----------|---------|
-| 2026-11-29 | HQ advice on sequencing: attorney consult first, then LLC (neutral legal name), then free IRS EIN, then business bank account, then trademark filing in the LLC's name | LLC first | Legal + Finance + CoS | No | After attorney consult |
+| 2026-11-29 | **HQ advice, not a founder decision:** attorney consult first, then LLC (neutral legal name), then free IRS EIN, then business bank account, then trademark filing in the LLC's name | LLC first | Legal + Finance + CoS | No | After attorney consult |
 | 2026-11-29 | Trailer VO takes locked: A, B, A, A, B, A, B (one per line, in script order) | Retakes | Founder | No | If the edit timing fails |
-| 2026-11-29 | Trailer VO generated in ElevenLabs (7 lines x 2 takes, 448 credits); Higgsfield gate 2 cleared (Ultra plan, 387 credits left) | — | Founder request; founder screenshot | No | Founder picks takes |
+| 2026-11-29 | Trailer VO generated in ElevenLabs (7 lines x 2 takes, 448 credits); Higgsfield **plan check** passed (Ultra, paid, 387 credits left; CoS from founder screenshot). Gate 2 is NOT fully cleared: T&S script IP review still open | — | Founder request; founder screenshot | No | Founder picks takes |
 | 2026-11-29 | BunnyVerse districts keep their names: **the Roots** (bottom) and **the Summit** (top); Rootcrowns becomes the first backup for Cinders | Rename | Founder | No | — |
 | 2026-11-29 | Fact recorded: only public BunnyVerse/BunnyGang item is the Instagram page @bunny___gang (founder) | — | For the attorney brief | No | Before any new public post |
 | 2026-11-29 | BunnyVerse end card softened to **"BUNNYVERSE · MORE SOON"**; pinned comment "Reyo or Severin? Pick a side. More soon." | "CHAPTER 1 · COMING SOON" | Founder: avoid a public promise of a specific chapter | No | When Chapter 1 is scheduled |
