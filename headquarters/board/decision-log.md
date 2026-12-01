@@ -4,6 +4,7 @@ Newest first. One entry per decision. The Chief of Staff records it; the founder
 
 | Date | Decision | Options considered | Why | Council? | Revisit |
 |------|----------|--------------------|-----|----------|---------|
+| 2026-12-01 | Fact recorded (founder): **G.Labs** is the planned parent/holding company with divisions G.Labs Intelligence (newsletter, academy, education), GLabs AI (AI products, SaaS) and BunnyVerse (media). Consult scope widened to G.Labs + BunnyVerse. Flag: pending G LABS application SN 99721297 (classes 9, 42) by another company | — | Founder | No | Attorney consult |
 | 2026-11-29 | **Approved token rules** (one resume max then fresh agent with short handoff; one brief per decision; point to sections; short reports; log every run) and **weekly soft limits** per department (Mon–Sun ET, alerts at 75%, stop at 100% without founder OK; total 3.1M/week) | Hard caps; no limits | Finance audit + CoS recommendation | No | Sun 2026-12-06 with first week's data |
 | 2026-11-29 | **HQ advice, not a founder decision:** attorney consult first, then LLC (neutral legal name), then free IRS EIN, then business bank account, then trademark filing in the LLC's name | LLC first | Legal + Finance + CoS | No | After attorney consult |
 | 2026-11-29 | Trailer VO takes locked: A, B, A, A, B, A, B (one per line, in script order) | Retakes | Founder | No | If the edit timing fails |
